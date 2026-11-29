@@ -6112,13 +6112,104 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
  <div class="art" aria-hidden="true" style="background:var(--lab-s)"><svg viewBox="0 0 200 200" width="190"><path id="l4art" fill="none" stroke="var(--lab)" stroke-width="1.8"/></svg></div>
 </header>
 
+<section class="blk concept" id="l4-intro">
+ <h2><span class="tag">Concept</span>What is FM, and why do we call it angle modulation?</h2>
+ <p><b>Definition.</b> <b>Frequency modulation (FM)</b> is the process in which the <b>instantaneous frequency</b> of a high-frequency carrier is varied in proportion to the instantaneous value of the message signal, while the <b>amplitude of the carrier is kept constant</b>.</p>
+ <div class="key">\[ f_i(t)=f_c+k_f\,m(t),\qquad s_{FM}(t)=A_c\cos\!\Big[2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau\Big] \]<small>Loud message → large frequency swing (deviation). Fast message → fast swing (rate). Amplitude A<sub>c</sub> never changes.</small></div>
+
+ <h3>Step 1 · A carrier has three knobs</h3>
+ <p>Every carrier is \(c(t)=A_c\cos(2\pi f_ct+\phi)\). There are only three things the message can change:</p>
+ <div class="grid3">
+  <div class="card"><h4>① Amplitude \(A_c\)</h4><p>Change it → <b>amplitude modulation</b>: AM (DSB-FC), DSB-SC, SSB, VSB.</p></div>
+  <div class="card"><h4>② Frequency \(f_c\)</h4><p>Change it → <b>frequency modulation (FM)</b>.</p></div>
+  <div class="card"><h4>③ Phase \(\phi\)</h4><p>Change it → <b>phase modulation (PM)</b>.</p></div>
+ </div>
+
+ <h3>Step 2 · Why FM is called “angle modulation”</h3>
+ <p>The whole argument of the cosine is called the <b>angle</b>: \(\theta(t)=2\pi f_ct+\phi(t)\). Changing the frequency or the phase both change this angle, so FM and PM are the two members of one family, <b>angle modulation</b>:</p>
+ \[ s(t)=A_c\cos\theta(t),\qquad \theta(t)=2\pi f_ct+\phi(t) \]
+ <ul><li><b>PM:</b> the extra phase follows the message: \(\phi(t)=k_p\,m(t)\).</li><li><b>FM:</b> the extra phase follows the <i>integral</i> of the message: \(\phi(t)=2\pi k_f\int_0^t m(\tau)d\tau\), so the <i>frequency</i> (rate of change of the angle) follows the message.</li><li>In both, the message sits <b>inside the cosine</b>, not in front of it. That is the difference from AM, where the message multiplies the cosine.</li></ul>
+ <div class="svgbox"><svg viewBox="0 0 900 250" role="img" aria-label="Classification of continuous-wave modulation: amplitude modulation (AM, DSB-SC, SSB, VSB) and angle modulation (FM with narrowband and wideband types, and PM)" font-family="var(--f-body)">
+  <g font-weight="700" text-anchor="middle" font-size="15">
+   <rect x="330" y="10" width="240" height="44" rx="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="450" y="37" fill="var(--ink)">Continuous-wave modulation</text>
+   <rect x="90" y="92" width="250" height="44" rx="10" fill="var(--exa-s)" stroke="var(--exa)" stroke-width="2"/><text x="215" y="119" fill="var(--exa)">Amplitude modulation (linear)</text>
+   <rect x="560" y="92" width="250" height="44" rx="10" fill="var(--con-s)" stroke="var(--con)" stroke-width="2"/><text x="685" y="119" fill="var(--con)">Angle modulation (non-linear)</text>
+   <g font-size="14">
+    <rect x="10" y="180" width="90" height="40" rx="9" fill="var(--paper)" stroke="var(--exa)" stroke-width="1.8"/><text x="55" y="205" fill="var(--ink)">AM</text>
+    <rect x="112" y="180" width="90" height="40" rx="9" fill="var(--paper)" stroke="var(--exa)" stroke-width="1.8"/><text x="157" y="205" fill="var(--ink)">DSB-SC</text>
+    <rect x="214" y="180" width="90" height="40" rx="9" fill="var(--paper)" stroke="var(--exa)" stroke-width="1.8"/><text x="259" y="205" fill="var(--ink)">SSB</text>
+    <rect x="316" y="180" width="90" height="40" rx="9" fill="var(--paper)" stroke="var(--exa)" stroke-width="1.8"/><text x="361" y="205" fill="var(--ink)">VSB</text>
+    <rect x="490" y="180" width="240" height="40" rx="9" fill="var(--con-s)" stroke="var(--con)" stroke-width="2.4"/><text x="610" y="205" fill="var(--con)">FM: narrowband (β ≪ 1) · wideband (β &gt; 1)</text>
+    <rect x="760" y="180" width="90" height="40" rx="9" fill="var(--paper)" stroke="var(--con)" stroke-width="1.8"/><text x="805" y="205" fill="var(--ink)">PM</text>
+   </g>
+  </g>
+  <g stroke="var(--muted)" stroke-width="1.8" fill="none"><path d="M450 54V74H215V92M450 74H685V92"/><path d="M215 136V158H55V180M215 158H361V180M157 158V180M259 158V180"/><path d="M685 136V158H610V180M685 158H805V180"/></g>
+ </svg></div>
+
+ <h3>Step 3 · How we came to FM</h3>
+ <ol class="steps">
+  <li><div><p><b>AM came first</b> (1900s–1920s): simple to make and to receive with an envelope detector.</p></div></li>
+  <li><div><p><b>Its weakness:</b> noise from lightning, motors and ignition adds directly to the <b>amplitude</b>, and in AM the amplitude <i>is</i> the message. So every crackle is heard. AM also wastes ≥ 2/3 of its power in the carrier.</p></div></li>
+  <li><div><p><b>DSB-SC and SSB</b> fixed the power waste (and SSB halves the bandwidth), but the message is still in the amplitude, so noise and fading still hit it directly, and they need complex coherent receivers.</p></div></li>
+  <li><div><p><b>The idea:</b> put the message where amplitude noise cannot reach it, in the <b>frequency</b>. Early (narrowband) FM gave no benefit, and in 1922 J. R. Carson concluded FM could not save bandwidth.</p></div></li>
+  <li><div><p><b>Armstrong's step (1933):</b> use a <b>large</b> deviation (wideband FM). The receiver then clips (limits) all amplitude variations away, and the noise in the output drops sharply: bandwidth is traded for signal quality. This became FM broadcasting (88–108 MHz).</p></div></li>
+ </ol>
+
+ <h3>Step 4 · FM compared with AM, DSB-SC and SSB</h3>
+ <div class="tbl"><table>
+  <tr><th>Feature</th><th>AM (DSB-FC)</th><th>DSB-SC</th><th>SSB</th><th>FM</th></tr>
+  <tr><td><b>What the message changes</b></td><td>amplitude</td><td>amplitude</td><td>amplitude</td><td>frequency (angle)</td></tr>
+  <tr><td><b>Equation</b></td><td>\(A_c[1+\mu m(t)]\cos\omega_ct\)</td><td>\(A_cm(t)\cos\omega_ct\)</td><td>one sideband only</td><td>\(A_c\cos[\omega_ct+2\pi k_f\!\int m]\)</td></tr>
+  <tr><td><b>Bandwidth</b></td><td>2W</td><td>2W</td><td>W</td><td>2(Δf + W), e.g. 180 kHz</td></tr>
+  <tr><td><b>Power efficiency</b></td><td>≤ 33 %</td><td>100 %</td><td>100 %</td><td>100 % (constant power \(A_c^2/2\))</td></tr>
+  <tr><td><b>Envelope</b></td><td>varies</td><td>varies</td><td>varies</td><td><b>constant</b></td></tr>
+  <tr><td><b>Noise immunity</b> (tone, figure of merit)</td><td>poor (≤ 1/3)</td><td>1</td><td>1</td><td><b>\(\tfrac32\beta^2\)</b> = 37.5 at β = 5</td></tr>
+  <tr><td><b>Receiver</b></td><td>simple envelope detector</td><td>coherent (carrier recovery)</td><td>coherent, exact filters</td><td>limiter + discriminator / PLL</td></tr>
+  <tr><td><b>Linear?</b></td><td>yes</td><td>yes</td><td>yes</td><td>no (one tone → many sidebands)</td></tr>
+  <tr><td><b>Used in</b></td><td>MW broadcast, airband</td><td>stereo sub-channel, QAM</td><td>HAM, marine, military HF</td><td>FM radio, TV sound, two-way radio</td></tr>
+ </table></div>
+
+ <h3>Step 5 · Why FM is better (and what it costs)</h3>
+ <div class="grid2">
+  <div class="card"><h4>Advantages</h4><ul><li><b>Noise immunity:</b> a limiter removes amplitude noise; output SNR grows as β².</li><li><b>Constant envelope:</b> efficient class-C power amplifiers can be used.</li><li><b>Capture effect:</b> the stronger station is received, the weaker suppressed.</li><li><b>High fidelity:</b> 15 kHz audio and stereo in broadcast FM.</li><li><b>Power can be traded for bandwidth</b> (more Δf → better quality at the same power).</li></ul></div>
+  <div class="card"><h4>Disadvantages</h4><ul><li><b>Wide bandwidth:</b> 180–200 kHz per station vs 9–10 kHz for AM.</li><li><b>Threshold effect:</b> below about 10 dB carrier-to-noise the advantage collapses.</li><li><b>Line-of-sight range</b> at VHF (no ground-wave like MW AM).</li><li><b>More complex</b> transmitter and receiver than AM.</li></ul></div>
+ </div>
+
+ <h3>Step 6 · FM versus PM</h3>
+ <div class="tbl"><table>
+  <tr><th></th><th>FM</th><th>PM</th></tr>
+  <tr><td><b>Message controls</b></td><td>instantaneous frequency</td><td>instantaneous phase</td></tr>
+  <tr><td><b>Equation</b></td><td>\(A_c\cos[\omega_ct+2\pi k_f\!\int_0^t m(\tau)d\tau]\)</td><td>\(A_c\cos[\omega_ct+k_pm(t)]\)</td></tr>
+  <tr><td><b>Frequency deviation</b></td><td>\(k_f\,m(t)\): set by the message amplitude</td><td>\(\frac{k_p}{2\pi}\frac{dm}{dt}\): grows with message frequency</td></tr>
+  <tr><td><b>Index for a tone</b></td><td>\(\beta=k_fA_m/f_m\)</td><td>\(\beta=k_pA_m\) (independent of \(f_m\))</td></tr>
+  <tr><td><b>Make one from the other</b></td><td>integrate m(t), then phase-modulate</td><td>differentiate m(t), then frequency-modulate</td></tr>
+  <tr><td><b>Typical use</b></td><td>analog broadcast, two-way radio</td><td>digital PSK; Armstrong FM transmitters</td></tr>
+ </table></div>
+ <div class="analogy"><b class="t">One-line summary for students</b>AM writes the message in the <b>height</b> of the wave; FM writes it in the <b>spacing</b> of the wave crests. Noise mostly changes the height, so FM keeps the message safe, at the cost of using more bandwidth.</div>
+</section>
 <section class="blk concept" id="l4-c">
  <h2><span class="tag">Concept</span>Instantaneous frequency</h2>
- <p>For any angle-modulated wave \(s(t)=A_c\cos\theta(t)\), the <b>instantaneous frequency</b> is the rate at which the angle turns:</p>
- \[ f_i(t)=\frac1{2\pi}\frac{d\theta(t)}{dt} \]
- <p>In FM we make that frequency follow the message:</p>
- \[ f_i(t)=f_c+k_f\,m(t)\quad\Longrightarrow\quad \theta(t)=2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau \]
- \[ s_{FM}(t)=A_c\cos\!\Big[2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau\Big] \]
+ <p>Any angle-modulated wave can be written \(s(t)=A_c\cos\theta(t)\): the amplitude stays fixed and the message lives inside the angle \(\theta(t)\). Six short steps take us from that angle to the FM equation.</p>
+ <ol class="steps">
+  <li><div><p><b>Start with a plain carrier.</b> Its angle grows at a steady rate:</p>\[ \theta(t)=2\pi f_ct\quad\Rightarrow\quad\frac{d\theta}{dt}=2\pi f_c\quad\Rightarrow\quad f_c=\frac{1}{2\pi}\frac{d\theta}{dt} \]<p class="why"><b>Picture it:</b> \(\theta\) is how far a wheel has turned (radians). One full turn is \(2\pi\) rad, so turns per second = (rad per second) ÷ \(2\pi\). That is the frequency.</p></div></li>
+  <li><div><p><b>Let the speed change with time.</b> If the angle does not grow steadily, the same rule gives the frequency at each instant, the <b>instantaneous frequency</b>:</p><div class="result">\[ f_i(t)=\frac{1}{2\pi}\frac{d\theta(t)}{dt} \]</div></div></li>
+  <li><div><p><b>FM rule: make the frequency follow the message.</b></p>\[ f_i(t)=f_c+k_f\,m(t) \]<p class="why"><b>Read each term:</b> \(f_c\) is the resting frequency (Hz); \(m(t)\) is the message (V); \(k_f\) is the frequency sensitivity (Hz/V). When \(m=0\) the frequency is \(f_c\); a positive message raises it, a negative one lowers it.</p></div></li>
+  <li><div><p><b>Equate steps 2 and 3, and multiply both sides by \(2\pi\):</b></p>\[ \frac{1}{2\pi}\frac{d\theta}{dt}=f_c+k_fm(t)\quad\Rightarrow\quad \frac{d\theta}{dt}=2\pi f_c+2\pi k_f\,m(t) \]</div></li>
+  <li><div><p><b>Integrate both sides from 0 to t</b> to undo the derivative (take \(\theta(0)=0\)):</p>\[ \theta(t)=\int_0^{t}2\pi f_c\,d\tau+\int_0^{t}2\pi k_f\,m(\tau)\,d\tau=2\pi f_ct+2\pi k_f\int_0^{t}m(\tau)\,d\tau \]<p class="why"><b>Why \(\tau\)?</b> \(t\) is the upper limit, so the variable that runs inside the integral needs another name; \(\tau\) is a dummy variable. The first integral is simple: \(2\pi f_c\) is a constant, so it integrates to \(2\pi f_c\,t\).</p></div></li>
+  <li><div><p><b>Put \(\theta(t)\) into \(s(t)=A_c\cos\theta(t)\):</b></p><div class="result">\[ s_{FM}(t)=A_c\cos\!\Big[2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau\Big] \]</div><p class="why"><b>Check by differentiating back:</b> \(\frac{1}{2\pi}\frac{d}{dt}\big[2\pi f_ct+2\pi k_f\!\int_0^t m\,d\tau\big]=f_c+k_fm(t)\) ✓ (the derivative of \(\int_0^t m\,d\tau\) is \(m(t)\)).</p></div></li>
+ </ol>
+ <details class="ex"><summary>Substitute real numbers <em>f<sub>c</sub> = 100 MHz, k<sub>f</sub> = 15 kHz/V</em></summary><div class="exb">
+  <p class="given"><b>Case 1: a constant message</b> \(m(t)=2\) V.</p>
+  \[ f_i=f_c+k_fm=100\text{ MHz}+15\tfrac{\text{kHz}}{\text{V}}\times2\text{ V}=100.030\text{ MHz} \]
+  \[ \theta(t)=2\pi(100\times10^6)t+2\pi(15\times10^3)(2t)=2\pi(100.030\times10^6)\,t \]
+  <p>A constant message just moves the carrier to a new fixed frequency.</p>
+  <p class="given"><b>Case 2: a tone</b> \(m(t)=5\cos(2\pi\cdot15\times10^3\,t)\) V.</p>
+  \[ f_i(t)=100\text{ MHz}+\underbrace{15\times5}_{\Delta f=75\text{ kHz}}\cos(2\pi\cdot15\times10^3t) \]
+  <p>The frequency swings between <b>99.925 MHz and 100.075 MHz</b>, 15 000 times a second.</p>
+  \[ 2\pi k_f\int_0^t5\cos(\omega_m\tau)\,d\tau=2\pi(15\times10^3)(5)\frac{\sin\omega_mt}{2\pi(15\times10^3)}=5\sin(2\pi\cdot15\times10^3t) \]
+  \[ s_{FM}(t)=A_c\cos\big[2\pi(100\times10^6)t+5\sin(2\pi\cdot15\times10^3t)\big] \]
+  <p class="ans">The 5 in front of the sine is β = Δf/f<sub>m</sub> = 75/15. The derivation block below works this out in general.</p>
+ </div></details>
  <div class="grid3">
   <div class="card"><h4>Frequency sensitivity \(k_f\)</h4><p>Hz per volt. How far the frequency moves per volt of message.</p></div>
   <div class="card"><h4>Peak deviation \(\Delta f\)</h4><p>\(\Delta f=k_f\max|m(t)|\). Broadcast FM: 75 kHz.</p></div>
@@ -6140,8 +6231,22 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
 <section class="blk derive" id="l4-d">
  <h2><span class="tag">Derivation</span>The spectrum of tone FM</h2>
  <ol class="steps">
-  <li><div><p>Let \(m(t)=A_m\cos\omega_mt\). Integrate:</p>\[ 2\pi k_f\!\int A_m\cos\omega_m\tau\,d\tau=\frac{k_fA_m}{f_m}\sin\omega_mt=\beta\sin\omega_mt,\qquad \beta=\frac{\Delta f}{f_m} \]</div></li>
-  <li><div>\[ s(t)=A_c\cos(\omega_ct+\beta\sin\omega_mt)=\mathrm{Re}\{A_c\,e^{j\omega_ct}\,e^{j\beta\sin\omega_mt}\} \]<p class="why"><b>Why complex:</b> the hard part, \(e^{j\beta\sin\omega_mt}\), is periodic in \(t\) with period \(1/f_m\), so it has a Fourier series.</p></div></li>
+  <li><div><p><b>Start from the FM definition.</b> The phase carries the integral of the message (\(k_f\) in Hz/V):</p>\[ s(t)=A_c\cos\!\Big(\omega_ct+2\pi k_f\int_0^{t}m(\tau)\,d\tau\Big),\qquad \phi(t)=2\pi k_f\int_0^{t}m(\tau)\,d\tau \]</div></li>
+  <li><div><p><b>Substitute the tone</b> \(m(\tau)=A_m\cos\omega_m\tau\):</p>\[ \phi(t)=2\pi k_f\int_0^{t}A_m\cos\omega_m\tau\,d\tau \]</div></li>
+  <li><div><p><b>Take the constants outside</b> (\(2\pi\), \(k_f\), \(A_m\) do not depend on \(\tau\)):</p>\[ \phi(t)=2\pi k_fA_m\int_0^{t}\cos\omega_m\tau\,d\tau \]</div></li>
+  <li><div><p><b>Integrate</b> using \(\int\cos a\tau\,d\tau=\dfrac{\sin a\tau}{a}\), then apply the limits:</p>\[ \int_0^{t}\cos\omega_m\tau\,d\tau=\left[\frac{\sin\omega_m\tau}{\omega_m}\right]_0^{t}=\frac{\sin\omega_mt-\sin0}{\omega_m}=\frac{\sin\omega_mt}{\omega_m} \]<p class="why"><b>Why the lower limit vanishes:</b> \(\sin 0=0\), so no constant term is left over.</p></div></li>
+  <li><div><p><b>Put it back</b> and substitute \(\omega_m=2\pi f_m\); the \(2\pi\) cancels:</p>\[ \phi(t)=2\pi k_fA_m\cdot\frac{\sin\omega_mt}{2\pi f_m}=\frac{k_fA_m}{f_m}\sin\omega_mt \]</div></li>
+  <li><div><p><b>Identify the peak deviation.</b> The instantaneous frequency is \(f_i(t)=f_c+k_fm(t)=f_c+k_fA_m\cos\omega_mt\). Its largest swing (when \(\cos\omega_mt=\pm1\)) is</p>\[ \Delta f=k_fA_m\quad\Rightarrow\quad \phi(t)=\frac{\Delta f}{f_m}\sin\omega_mt=\beta\sin\omega_mt \]<div class="result">\[ \beta=\frac{\Delta f}{f_m}=\frac{k_fA_m}{f_m}\quad\text{(radians: the peak phase deviation)} \]</div></div></li>
+  <li><div><p><b>Write the tone-FM signal:</b></p><div class="result">\[ s(t)=A_c\cos(\omega_ct+\beta\sin\omega_mt) \]</div></div></li>
+  <li><div><p><b>Write it as a complex exponential.</b> Euler: \(\cos\theta=\mathrm{Re}\{e^{j\theta}\}\) with \(\theta=\omega_ct+\beta\sin\omega_mt\); then split with \(e^{j(a+b)}=e^{ja}e^{jb}\):</p>\[ s(t)=\mathrm{Re}\{A_c\,e^{j(\omega_ct+\beta\sin\omega_mt)}\}=\mathrm{Re}\{A_c\,e^{j\omega_ct}\,e^{j\beta\sin\omega_mt}\} \]<p class="why"><b>Why complex:</b> the hard part, \(e^{j\beta\sin\omega_mt}\), is periodic in \(t\) with period \(1/f_m\), so it has a Fourier series.</p>
+  <details class="ex"><summary>Numerical check with substitutions <em>k<sub>f</sub> = 15 kHz/V, A<sub>m</sub> = 5 V, f<sub>m</sub> = 15 kHz</em></summary><div class="exb">
+   <div class="tbl"><table><tr><th>Quantity</th><th>Substitution</th><th>Result</th></tr>
+   <tr><td>\(\Delta f\)</td><td>\(k_fA_m=15\text{ kHz/V}\times5\text{ V}\)</td><td class="num">75 kHz</td></tr>
+   <tr><td>\(\beta\)</td><td>\(\Delta f/f_m=75/15\)</td><td class="num">5</td></tr>
+   <tr><td>\(\phi(t)\)</td><td>\(\beta\sin\omega_mt\)</td><td class="num">5 sin(2π·15×10³ t) rad</td></tr>
+   <tr><td>\(s(t)\)</td><td>step 7</td><td class="num">A<sub>c</sub> cos(ω<sub>c</sub>t + 5 sin 2π·15×10³ t)</td></tr>
+   <tr><td>Carson \(B_T\)</td><td>\(2(\Delta f+f_m)=2(75+15)\)</td><td class="num">180 kHz</td></tr></table></div>
+   <p class="why"><b>Check the units:</b> \(k_fA_m\) is in Hz, divided by \(f_m\) in Hz, so \(\beta\) is dimensionless (radians of phase).</p></div></details></div></li>
   <li><div><p>Its Fourier coefficients are, by definition, Bessel functions of the first kind:</p>\[ e^{j\beta\sin x}=\sum_{n=-\infty}^{\infty}J_n(\beta)\,e^{jnx},\qquad J_n(\beta)=\frac1{2\pi}\int_{-\pi}^{\pi}e^{j(\beta\sin x-nx)}dx \]</div></li>
   <li><div><p>Substitute and take the real part:</p><div class="result">\[ s(t)=A_c\sum_{n=-\infty}^{\infty}J_n(\beta)\cos\big[(\omega_c+n\omega_m)t\big] \]</div><p class="why"><b>Read it:</b> a carrier line \(J_0(\beta)\) and <b>infinitely many</b> sideband pairs at \(f_c\pm nf_m\), with amplitudes \(J_n(\beta)\). FM is <b>non-linear</b>: one tone gives many lines, unlike AM's two.</p></div></li>
   <li><div><p><b>Power is constant.</b> Use the identity \(\sum_n J_n^2(\beta)=1\):</p>\[ P=\frac{A_c^2}{2}\sum_nJ_n^2(\beta)=\frac{A_c^2}{2} \]<p class="why"><b>Meaning:</b> modulation only redistributes the unmodulated carrier's power among the lines. When \(J_0(\beta)=0\) (β = 2.405, 5.520, 8.654…) all of it is in the sidebands.</p></div></li>
