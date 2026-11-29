@@ -6116,6 +6116,51 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
  <h2><span class="tag">Concept</span>What is FM, and why do we call it angle modulation?</h2>
  <p><b>Definition.</b> <b>Frequency modulation (FM)</b> is the process in which the <b>instantaneous frequency</b> of a high-frequency carrier is varied in proportion to the instantaneous value of the message signal, while the <b>amplitude of the carrier is kept constant</b>.</p>
  <div class="key">\[ f_i(t)=f_c+k_f\,m(t),\qquad s_{FM}(t)=A_c\cos\!\Big[2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau\Big] \]<small>Loud message → large frequency swing (deviation). Fast message → fast swing (rate). Amplitude A<sub>c</sub> never changes.</small></div>
+ <details class="ex" open><summary>How to read this equation <em>5 steps · about 10 min</em></summary><div class="exb">
+  <h4>1 · Read the first equation word by word</h4>
+  <p>\(f_i(t)=f_c+k_f\,m(t)\) says: <b>the frequency right now = the resting frequency + (sensitivity × message right now).</b></p>
+  <div class="tbl"><table><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr>
+   <tr><td>\(f_i(t)\)</td><td>instantaneous frequency</td><td>the frequency at this exact moment; it keeps changing</td></tr>
+   <tr><td>\(f_c\)</td><td>carrier frequency</td><td>the resting (centre) frequency when there is no message</td></tr>
+   <tr><td>\(k_f\)</td><td>frequency sensitivity (Hz/V)</td><td>how many Hz the frequency moves for every 1 V of message</td></tr>
+   <tr><td>\(m(t)\)</td><td>message voltage</td><td>the microphone signal</td></tr></table></div>
+  <p><b>Substitute numbers</b> (\(f_c=100\) MHz, \(k_f=15\) kHz/V):</p>
+  <div class="tbl"><table><tr><th>Message m(t)</th><th>Calculation</th><th>f<sub>i</sub></th></tr>
+   <tr><td class="num">0 V (silence)</td><td>100 MHz + 15 kHz × 0</td><td class="num"><b>100.000 MHz</b></td></tr>
+   <tr><td class="num">+5 V</td><td>100 MHz + 15 kHz × 5</td><td class="num"><b>100.075 MHz</b></td></tr>
+   <tr><td class="num">−5 V</td><td>100 MHz − 15 kHz × 5</td><td class="num"><b>99.925 MHz</b></td></tr></table></div>
+  <p>The frequency moves up and down <b>around</b> 100 MHz; it never jumps to a new station.</p>
+
+  <h4>2 · Why the second equation has an integral</h4>
+  <p>Students often ask: <i>if the frequency is \(f_c+k_fm(t)\), why not just write \(\cos[2\pi(f_c+k_fm)t]\)?</i></p>
+  <div class="analogy"><b class="t">The car odometer</b>The cosine needs an <b>angle</b>, not a frequency. Frequency is the <b>speed</b> at which the angle turns. When a car's speed keeps changing, distance is not speed × time; you <b>add up</b> the speed over time, which is what the odometer does. In the same way, the angle is the running total (integral) of the frequency.</div>
+  \[ \theta(t)=\underbrace{2\pi f_ct}_{\text{steady carrier angle}}+\underbrace{2\pi k_f\int_0^tm(\tau)\,d\tau}_{\text{extra angle added by the message}},\qquad s_{FM}(t)=A_c\cos\theta(t) \]
+  <p class="why"><b>Full derivation:</b> see “Instantaneous frequency” below, steps 5a–5e.</p>
+
+  <h4>3 · The caption, line by line</h4>
+  <ul><li><b>Loud message → large frequency swing (deviation).</b> The message amplitude \(A_m\) decides <b>how far</b> the frequency moves: \(\Delta f=k_fA_m\). Whisper (1 V): ±15 kHz. Shout (5 V): ±75 kHz.</li>
+  <li><b>Fast message → fast swing (rate).</b> The message frequency \(f_m\) decides <b>how often</b> the frequency swings each second. A 1 kHz tone gives 1 000 swings per second; a 15 kHz tone gives 15 000. The <i>size</i> of the swing does not change with \(f_m\) in FM (it does in PM, Lecture 6).</li>
+  <li><b>Amplitude \(A_c\) never changes.</b> \(A_c\) sits <b>outside</b> the cosine and is constant; the message is <b>inside</b>. The envelope is flat and the power is always \(A_c^2/2\). Noise mostly disturbs the amplitude, so the receiver can clip (limit) it flat without losing any message.</li></ul>
+  <div class="tbl"><table><tr><th>Property of the message</th><th>Controls in FM</th><th>Formula</th></tr>
+   <tr><td>Loudness \(A_m\)</td><td>how far the frequency moves</td><td>\(\Delta f=k_fA_m\)</td></tr>
+   <tr><td>Pitch \(f_m\)</td><td>how often it moves</td><td>swings per second \(=f_m\)</td></tr></table></div>
+
+  <h4>4 · See it</h4>
+  <div class="svgbox"><svg viewBox="0 0 900 300" role="img" aria-label="Message sine wave, plain carrier with evenly spaced crests, and FM wave whose crests bunch together where the message is high and spread apart where it is low, at constant height" font-family="var(--f-body)">
+   <g font-size="14" font-weight="700"><text x="8" y="55" fill="var(--con)">Message</text><text x="8" y="150" fill="var(--exa)">Carrier</text><text x="8" y="245" fill="var(--der)">FM wave</text></g>
+   <path fill="none" stroke="var(--con)" stroke-width="2.4" d="M100 50 C160 10, 220 10, 280 50 S400 90, 460 50 S580 10, 640 50 S760 90, 820 50 L880 50"/>
+   <path fill="none" stroke="var(--exa)" stroke-width="1.8" d="M100 150 q9 -30 18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0 t18 0"/>
+   <path fill="none" stroke="var(--der)" stroke-width="1.8" d="M100 245 q7 -30 14 0 t12 0 t11 0 t11 0 t11 0 t11 0 t12 0 t14 0 t17 0 t21 0 t26 0 t29 0 t26 0 t21 0 t17 0 t14 0 t12 0 t11 0 t11 0 t11 0 t11 0 t12 0 t14 0 t17 0 t21 0 t26 0 t29 0 t26 0 t21 0 t17 0 t14 0 t12 0 t11 0 t11 0"/>
+   <g font-size="13" fill="var(--muted)"><text x="150" y="290">crests bunch: message high → f above fᴄ</text><text x="520" y="290">crests spread: message low → f below fᴄ</text></g>
+  </svg></div>
+  <p><b>Ask the class:</b> “Where is the information?” In the <b>spacing</b> of the crests, not their height. <b>Analogy:</b> an ambulance siren keeps the same loudness while its pitch slides up and down; how far it slides is Δf, how often it slides is f<sub>m</sub>.</p>
+
+  <h4>5 · Common mistakes</h4>
+  <ul><li>“FM changes the carrier frequency permanently.” No: it swings around \(f_c\) and comes back.</li>
+  <li>“A higher \(f_m\) gives a larger deviation.” Not in FM: \(\Delta f\) depends only on \(A_m\). (In PM it does grow with \(f_m\).)</li>
+  <li>“\(\Delta f\) is the bandwidth.” No: bandwidth ≈ \(2(\Delta f+f_m)\) by Carson's rule, 180 kHz for FM radio.</li></ul>
+  <p class="ans">One line: in FM the message's loudness decides how far the frequency moves, its pitch decides how often it moves, and the carrier's height never changes.</p>
+ </div></details>
 
  <h3>Step 1 · A carrier has three knobs</h3>
  <p>Every carrier is \(c(t)=A_c\cos(2\pi f_ct+\phi)\). There are only three things the message can change:</p>
