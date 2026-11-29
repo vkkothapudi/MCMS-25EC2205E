@@ -6560,9 +6560,28 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
 
 <section class="blk concept" id="l6-c">
  <h2><span class="tag">Concept</span>Let the phase follow the message</h2>
- \[ s_{PM}(t)=A_c\cos\big[2\pi f_ct+k_p\,m(t)\big] \]
- <p>\(k_p\) is the <b>phase sensitivity</b> in rad/V. The instantaneous frequency follows the <b>slope</b> of the message:</p>
- \[ f_i(t)=f_c+\frac{k_p}{2\pi}\,\frac{dm}{dt} \]
+ <p><b>Definition.</b> <b>Phase modulation (PM)</b> is the process in which the <b>instantaneous phase</b> of a high-frequency carrier is varied in proportion to the instantaneous value of the message signal, while the <b>amplitude is kept constant</b>. Like FM, it is a type of <b>angle modulation</b>: the message sits inside the cosine's angle.</p>
+ <div class="key">\[ s_{PM}(t)=A_c\cos\big[2\pi f_ct+k_p\,m(t)\big] \]<small>\(k_p\) = phase sensitivity in rad/V: how many radians the phase moves per volt of message.</small></div>
+ <ol class="steps">
+  <li><div><p><b>Start from the angle of a carrier.</b> Any angle-modulated wave is \(s(t)=A_c\cos\theta(t)\) with</p>\[ \theta(t)=\underbrace{2\pi f_ct}_{\text{carrier angle}}+\underbrace{\phi(t)}_{\text{extra phase}} \]</div></li>
+  <li><div><p><b>PM rule: make the extra phase follow the message directly.</b></p>\[ \phi(t)=k_p\,m(t) \]<p class="why"><b>Compare FM:</b> in FM the extra phase follows the <i>area</i> of the message, \(\phi=2\pi k_f\int_0^tm\,d\tau\). In PM there is no integral: the phase copies the message itself.</p></div></li>
+  <li><div><p><b>Substitute into \(\theta(t)\) and then into \(s(t)\):</b></p>\[ \theta(t)=2\pi f_ct+k_p\,m(t)\quad\Rightarrow\quad s_{PM}(t)=A_c\cos\big[2\pi f_ct+k_p\,m(t)\big] \]</div></li>
+  <li><div><p><b>Find the instantaneous frequency</b> with \(f_i=\frac{1}{2\pi}\frac{d\theta}{dt}\) (Lecture 4). Differentiate each term:</p>\[ \frac{d}{dt}\big(2\pi f_ct\big)=2\pi f_c,\qquad \frac{d}{dt}\big(k_p\,m(t)\big)=k_p\,\frac{dm}{dt} \]\[ f_i(t)=\frac{1}{2\pi}\Big[2\pi f_c+k_p\frac{dm}{dt}\Big]=f_c+\frac{k_p}{2\pi}\,\frac{dm}{dt} \]<div class="result">\[ f_i(t)=f_c+\frac{k_p}{2\pi}\,\frac{dm}{dt}\qquad\text{(the frequency follows the }\textbf{slope}\text{ of the message)} \]</div></div></li>
+  <li><div><p><b>Read what this means.</b></p><ul><li>Message <b>constant</b> (slope 0): the phase is shifted by a fixed amount, but the frequency stays \(f_c\).</li><li>Message <b>rising</b>: frequency above \(f_c\). Message <b>falling</b>: frequency below \(f_c\).</li><li>Message changing <b>fast</b> (high \(f_m\)): large slope, so a large frequency swing.</li></ul></div></li>
+ </ol>
+ <details class="ex"><summary>Substitute real numbers <em>f<sub>c</sub> = 1 MHz, k<sub>p</sub> = 2 rad/V</em></summary><div class="exb">
+  <p class="given"><b>Case 1: constant message</b> \(m(t)=0.5\) V.</p>
+  \[ \phi=k_pm=2\times0.5=1\text{ rad }(57.3^\circ),\qquad \frac{dm}{dt}=0\Rightarrow f_i=f_c=1\text{ MHz} \]
+  <p>The wave is just the carrier shifted by 57.3°. Frequency unchanged.</p>
+  <p class="given"><b>Case 2: a tone</b> \(m(t)=1.5\sin(2\pi\cdot2000\,t)\) V.</p>
+  \[ \phi(t)=k_pm(t)=2\times1.5\sin(2\pi\cdot2000t)=3\sin(2\pi\cdot2000t)\ \text{rad} \]
+  \[ \frac{dm}{dt}=1.5\times(2\pi\cdot2000)\cos(2\pi\cdot2000t) \]
+  \[ f_i(t)=10^6+\frac{2}{2\pi}\times1.5\times2\pi\cdot2000\cos(2\pi\cdot2000t)=10^6+6000\cos(2\pi\cdot2000t)\ \text{Hz} \]
+  \[ s_{PM}(t)=A_c\cos\big(2\pi\cdot10^6t+3\sin2\pi\cdot2000t\big) \]
+  <p class="ans">Phase swings ±3 rad (±172°); frequency swings ±6 kHz. β<sub>p</sub> = k<sub>p</sub>A<sub>m</sub> = 3 and Δf = β<sub>p</sub>f<sub>m</sub> = 3 × 2 kHz = 6 kHz. This is exactly the waveform in the hook above: from the waveform alone you cannot tell FM from PM.</p>
+  <p class="given"><b>Case 3: double the tone frequency</b> to 4 kHz, same amplitude.</p>
+  <p>The phase swing stays ±3 rad, but Δf = 3 × 4 kHz = <b>12 kHz</b>. In PM the deviation grows with message frequency; in FM it would stay fixed at k<sub>f</sub>A<sub>m</sub>.</p>
+ </div></details>
  <div class="grid2">
   <div class="card"><h4>FM</h4><p>Frequency ∝ m(t). Phase ∝ ∫m(t). A step in m makes a step in frequency.</p></div>
   <div class="card"><h4>PM</h4><p>Phase ∝ m(t). Frequency ∝ dm/dt. A step in m makes a sudden jump in phase (and an impulse in frequency).</p></div>
@@ -6574,10 +6593,10 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
  <h2><span class="tag">Derivation</span>One family, two members</h2>
  <ol class="steps">
   <li><div><p>Both are angle modulation \(s(t)=A_c\cos[\omega_ct+\psi(t)]\):</p>\[ \psi_{FM}(t)=2\pi k_f\!\int_0^t\!m(\tau)d\tau,\qquad \psi_{PM}(t)=k_p\,m(t) \]</div></li>
-  <li><div><p><b>FM from a PM modulator:</b> integrate the message first, then phase-modulate with \(k_p=2\pi k_f\):</p>\[ m(t)\to\boxed{\int}\to\boxed{\text{PM}}\;=\;\text{FM} \]<p class="why"><b>History:</b> the Armstrong transmitter does exactly this. A crystal oscillator is easy to phase-modulate slightly but hard to frequency-modulate stably.</p></div></li>
-  <li><div><p><b>PM from an FM modulator:</b> differentiate the message first:</p>\[ m(t)\to\boxed{\tfrac{d}{dt}}\to\boxed{\text{FM}}\;=\;\text{PM} \]</div></li>
-  <li><div><p><b>Tone PM.</b> Let \(m(t)=A_m\sin\omega_mt\):</p>\[ s(t)=A_c\cos(\omega_ct+\beta_p\sin\omega_mt),\qquad \beta_p=k_pA_m \]<p class="why"><b>Same form as tone FM</b>, so the same Bessel spectrum and Carson's rule apply, with β = β_p.</p></div></li>
-  <li><div><p>Instantaneous frequency deviation:</p>\[ \Delta f_{PM}=\frac{k_pA_m\omega_m}{2\pi}=\beta_p\,f_m \]<div class="result">\[ \text{FM: }\beta=\frac{k_fA_m}{f_m}\ (\Delta f\text{ fixed}),\qquad \text{PM: }\beta=k_pA_m\ (\Delta f\propto f_m) \]</div><p class="why"><b>Consequence:</b> in PM, high message frequencies produce large deviation and wide bandwidth. In FM, high frequencies get a small β and therefore worse noise performance, which pre-emphasis partly fixes (pre-emphasis makes FM behave like PM at high audio frequencies).</p></div></li>
+  <li><div><p><b>FM from a PM modulator:</b> integrate the message first, then phase-modulate with \(k_p=2\pi k_f\):</p>\[ m(t)\to\boxed{\int}\to\boxed{\text{PM}}\;=\;\text{FM} \]<p><b>Substitution check.</b> Feed the PM modulator with \(g(t)=\int_0^tm(\tau)d\tau\) instead of \(m(t)\):</p>\[ s(t)=A_c\cos\big[\omega_ct+k_p\,g(t)\big]=A_c\cos\Big[\omega_ct+k_p\!\int_0^t\!m(\tau)d\tau\Big] \]<p>Compare with FM, \(A_c\cos[\omega_ct+2\pi k_f\int_0^tm\,d\tau]\): they are identical when \(k_p=2\pi k_f\).</p><p class="why"><b>History:</b> the Armstrong transmitter does exactly this. A crystal oscillator is easy to phase-modulate slightly but hard to frequency-modulate stably.</p></div></li>
+  <li><div><p><b>PM from an FM modulator:</b> differentiate the message first:</p>\[ m(t)\to\boxed{\tfrac{d}{dt}}\to\boxed{\text{FM}}\;=\;\text{PM} \]<p><b>Substitution check.</b> Feed the FM modulator with \(h(t)=\frac{dm}{dt}\):</p>\[ s(t)=A_c\cos\Big[\omega_ct+2\pi k_f\!\int_0^t\!\frac{dm}{d\tau}d\tau\Big]=A_c\cos\big[\omega_ct+2\pi k_f\,(m(t)-m(0))\big] \]<p>With \(m(0)=0\) this is PM with \(k_p=2\pi k_f\): integrating a derivative gives back the message.</p></div></li>
+  <li><div><p><b>Tone PM.</b> Let \(m(t)=A_m\sin\omega_mt\) and substitute into \(\phi(t)=k_pm(t)\):</p>\[ \phi(t)=k_p\big(A_m\sin\omega_mt\big)=\underbrace{k_pA_m}_{\beta_p}\sin\omega_mt \]\[ s(t)=A_c\cos(\omega_ct+\beta_p\sin\omega_mt),\qquad \beta_p=k_pA_m\ \text{(rad)} \]<p class="why"><b>No integral here:</b> unlike FM, there is no division by \(f_m\), so \(\beta_p\) depends only on the message amplitude.</p><p class="why"><b>Same form as tone FM</b>, so the same Bessel spectrum and Carson's rule apply, with β = β_p.</p></div></li>
+  <li><div><p><b>Instantaneous frequency deviation.</b> Differentiate the angle \(\theta(t)=\omega_ct+\beta_p\sin\omega_mt\):</p>\[ \frac{d\theta}{dt}=\omega_c+\beta_p\,\omega_m\cos\omega_mt\quad\Rightarrow\quad f_i(t)=\frac{1}{2\pi}\frac{d\theta}{dt}=f_c+\beta_p\,\frac{\omega_m}{2\pi}\cos\omega_mt=f_c+\beta_pf_m\cos\omega_mt \]<p>The largest swing is when \(\cos\omega_mt=\pm1\):</p>\[ \Delta f_{PM}=\frac{k_pA_m\omega_m}{2\pi}=\beta_p\,f_m \]<div class="result">\[ \text{FM: }\beta=\frac{k_fA_m}{f_m}\ (\Delta f\text{ fixed}),\qquad \text{PM: }\beta=k_pA_m\ (\Delta f\propto f_m) \]</div><p class="why"><b>Consequence:</b> in PM, high message frequencies produce large deviation and wide bandwidth. In FM, high frequencies get a small β and therefore worse noise performance, which pre-emphasis partly fixes (pre-emphasis makes FM behave like PM at high audio frequencies).</p></div></li>
   <li><div><p><b>Noise.</b> A phase detector outputs phase, so its output noise PSD is flat (not parabolic):</p>\[ \text{SNR}_{o,PM}=k_p^2P_m\,\gamma\;\xrightarrow{\text{tone}}\;\frac{\beta_p^2}{2}\gamma \]<p class="why"><b>Comparison:</b> FM gets \(\tfrac32\beta^2\gamma\), three times more for the same β, because its parabolic noise is mostly outside the low audio frequencies where the tone sits.</p></div></li>
   <li><div><p><b>Bridge to digital.</b> Let \(m(t)\) take only two values with \(k_pm=0\) or \(\pi\): the carrier phase jumps by 180° per bit. That is <b>BPSK</b>. Four values (0, 90°, 180°, 270°) give <b>QPSK</b>, the modulation of Practical P4.</p></div></li>
  </ol>
