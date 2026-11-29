@@ -6195,7 +6195,23 @@ if(!reduce&&'IntersectionObserver' in window){let started=false;new Intersection
   <li><div><p><b>Let the speed change with time.</b> If the angle does not grow steadily, the same rule gives the frequency at each instant, the <b>instantaneous frequency</b>:</p><div class="result">\[ f_i(t)=\frac{1}{2\pi}\frac{d\theta(t)}{dt} \]</div></div></li>
   <li><div><p><b>FM rule: make the frequency follow the message.</b></p>\[ f_i(t)=f_c+k_f\,m(t) \]<p class="why"><b>Read each term:</b> \(f_c\) is the resting frequency (Hz); \(m(t)\) is the message (V); \(k_f\) is the frequency sensitivity (Hz/V). When \(m=0\) the frequency is \(f_c\); a positive message raises it, a negative one lowers it.</p></div></li>
   <li><div><p><b>Equate steps 2 and 3, and multiply both sides by \(2\pi\):</b></p>\[ \frac{1}{2\pi}\frac{d\theta}{dt}=f_c+k_fm(t)\quad\Rightarrow\quad \frac{d\theta}{dt}=2\pi f_c+2\pi k_f\,m(t) \]</div></li>
-  <li><div><p><b>Integrate both sides from 0 to t</b> to undo the derivative (take \(\theta(0)=0\)):</p>\[ \theta(t)=\int_0^{t}2\pi f_c\,d\tau+\int_0^{t}2\pi k_f\,m(\tau)\,d\tau=2\pi f_ct+2\pi k_f\int_0^{t}m(\tau)\,d\tau \]<p class="why"><b>Why \(\tau\)?</b> \(t\) is the upper limit, so the variable that runs inside the integral needs another name; \(\tau\) is a dummy variable. The first integral is simple: \(2\pi f_c\) is a constant, so it integrates to \(2\pi f_c\,t\).</p></div></li>
+  <li><div><p><b>Integrate both sides from 0 to t</b> to undo the derivative. Step 4 tells us the <i>rate</i> at which the angle grows; integrating adds up all those small growths to give the angle itself. Five small sub-steps:</p>
+   <p><b>5a · Rename the time variable inside the integral.</b> We want \(\theta\) at the instant \(t\), so \(t\) becomes the upper limit. The variable that runs from 0 up to \(t\) inside the integral needs a different name, \(\tau\) (a <i>dummy</i> variable, like the loop counter in a program). Step 4 written in \(\tau\):</p>
+   \[ \frac{d\theta}{d\tau}=2\pi f_c+2\pi k_f\,m(\tau) \]
+   <p><b>5b · Integrate both sides from \(\tau=0\) to \(\tau=t\).</b></p>
+   \[ \int_0^{t}\frac{d\theta}{d\tau}\,d\tau=\int_0^{t}\big[2\pi f_c+2\pi k_f\,m(\tau)\big]\,d\tau \]
+   <p><b>5c · Left side.</b> Integrating a derivative gives back the function, evaluated at the two limits (fundamental theorem of calculus):</p>
+   \[ \int_0^{t}\frac{d\theta}{d\tau}\,d\tau=\theta(t)-\theta(0)=\theta(t)\qquad(\text{taking }\theta(0)=0) \]
+   <p class="why"><b>Why \(\theta(0)=0\)?</b> It only means we start the clock when the carrier's angle is zero. Any other starting angle \(\theta_0\) just adds a fixed phase to the cosine and carries no information.</p>
+   <p><b>5d · Right side, first term.</b> The integral of a sum is the sum of the integrals, so split it. \(2\pi f_c\) is a constant, so it comes outside and the integral of \(d\tau\) is just the length of the interval:</p>
+   \[ \int_0^{t}2\pi f_c\,d\tau=2\pi f_c\int_0^{t}d\tau=2\pi f_c\,\big[\tau\big]_0^{t}=2\pi f_c\,(t-0)=2\pi f_c\,t \]
+   <p class="why"><b>Meaning:</b> this is the plain carrier's angle, growing steadily at \(2\pi f_c\) radians every second.</p>
+   <p><b>5e · Right side, second term.</b> \(2\pi\) and \(k_f\) are constants, so they come outside. The message \(m(\tau)\) changes with time, so its integral stays as it is until we know \(m\):</p>
+   \[ \int_0^{t}2\pi k_f\,m(\tau)\,d\tau=2\pi k_f\int_0^{t}m(\tau)\,d\tau \]
+   <p class="why"><b>Meaning:</b> \(\int_0^t m(\tau)\,d\tau\) is the <b>area under the message</b> from 0 to \(t\), its running total. Positive message pushes the angle ahead of the plain carrier, negative message pulls it behind. That extra angle is where FM stores the message.</p>
+   <p><b>Put 5c, 5d and 5e together:</b></p>
+   <div class="result">\[ \theta(t)=\underbrace{2\pi f_c\,t}_{\text{carrier angle}}+\underbrace{2\pi k_f\int_0^{t}m(\tau)\,d\tau}_{\text{extra angle from the message}} \]</div>
+   <p class="why"><b>Quick check with numbers:</b> a constant message \(m=2\) V with \(k_f=15\) kHz/V gives an area \(\int_0^t2\,d\tau=2t\), so \(\theta(t)=2\pi f_ct+2\pi(15\times10^3)(2t)=2\pi(f_c+30\text{ kHz})\,t\): the carrier simply runs 30 kHz faster. For a tone \(m=A_m\cos\omega_m\tau\), the area is \(\frac{A_m}{\omega_m}\sin\omega_mt\) (worked in the derivation block below).</p></div></li>
   <li><div><p><b>Put \(\theta(t)\) into \(s(t)=A_c\cos\theta(t)\):</b></p><div class="result">\[ s_{FM}(t)=A_c\cos\!\Big[2\pi f_ct+2\pi k_f\!\int_0^t m(\tau)\,d\tau\Big] \]</div><p class="why"><b>Check by differentiating back:</b> \(\frac{1}{2\pi}\frac{d}{dt}\big[2\pi f_ct+2\pi k_f\!\int_0^t m\,d\tau\big]=f_c+k_fm(t)\) ✓ (the derivative of \(\int_0^t m\,d\tau\) is \(m(t)\)).</p></div></li>
  </ol>
  <details class="ex"><summary>Substitute real numbers <em>f<sub>c</sub> = 100 MHz, k<sub>f</sub> = 15 kHz/V</em></summary><div class="exb">
