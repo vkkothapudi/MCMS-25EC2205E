@@ -10,6 +10,15 @@ Course pages for **25EC2205E Modern Communication Systems**: lecture notes, deri
 
 Each module page has a START tab with a live simulation, one lecture per syllabus topic, the syllabus lab, verified programs, a quiz and assignment bank, a syllabus map with references, and a LABS tab.
 
+
+## Live pages
+
+- M1 Analog Modulation: https://vkkothapudi.github.io/MCMS-25EC2205E/
+- M2 Digital Modulation: https://vkkothapudi.github.io/MCMS-25EC2205E/m2_digital_modulation.html
+- M3 Pulse Shaping and ISI: https://vkkothapudi.github.io/MCMS-25EC2205E/m3_pulse_shaping_isi.html
+
+The three pages link to each other through the "Course modules" line at the top of each page.
+
 ## Opening the pages
 
 Open the HTML files in any modern browser. Keep the folder structure as it is: the pages load their figures from `img/` and `labs/`. An internet connection is needed for the equation renderer (MathJax) and fonts.
