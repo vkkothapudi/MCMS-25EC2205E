@@ -1,0 +1,425 @@
+{
+"reg": "2500040194",
+"project": "StealthLink: low-probability-of-intercept data link",
+"updated": "2026-12-21",
+"refs": [
+[
+"Intelligent Covert Communication: Recent Advances and Future Research Trends (GAN, DRL)",
+"Z. Li et al., Engineering",
+2025,
+"Journal",
+"https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2024.12.007"
+],
+[
+"A survey of covert UAV communications",
+"F. Yang, X. Qin, S. Gong, N. Deng, C. Xing, N. Zhao, Chinese Journal of Aeronautics 38(10)",
+2025,
+"Journal",
+"https://www.eurekalert.org/news-releases/1098993"
+],
+[
+"Physical Layer Covert Communication in B5G Wireless Networks—Its Research, Applications, and Challenges",
+"X. Jiang et al., Proceedings of the IEEE",
+2024,
+"Journal",
+"https://uwaterloo.ca/scholar/sites/ca.scholar/files/sshen/files/jiang2024physical.pdf"
+],
+[
+"LPI radar waveform design under joint entropy constraint",
+"Remote Sensing 16(11):2021",
+2024,
+"Journal",
+"https://www.mdpi.com/2072-4292/16/11/2021"
+],
+[
+"Low-interception radar waveform design survey context (ES systems)",
+"ProQuest 3067436066",
+2024,
+"Journal",
+"https://www.proquest.com/docview/3067436066"
+],
+[
+"Covert Communications: A Comprehensive Survey",
+"X. Chen, J. An, Z. Xiong, C. Xing, N. Zhao, F. R. Yu, A. Nallanathan, IEEE Comms Surveys & Tutorials 25(2):1173–1198",
+2023,
+"Journal",
+"https://unpaywall.org/10.1109%2FCOMST.2023.3263921"
+],
+[
+"Covert Communications: A Comprehensive Survey (QMUL repository)",
+"X. Chen et al.",
+2023,
+"Journal",
+"https://qmro.qmul.ac.uk/xmlui/handle/123456789/98109?show=full"
+],
+[
+"A comprehensive survey of covert communication techniques, limitations and future challenges",
+"Computers & Security 120",
+2022,
+"Journal",
+"https://opus.lib.uts.edu.au/handle/10453/166656"
+],
+[
+"Survey of capacity limits and implementation techniques in wireless covert communication",
+"W. Chen, J. Luo, F. Wang, H. Ding, S. Wang, G. Xia, Journal on Communications (Tongxin Xuebao)",
+2022,
+"Journal",
+"https://doaj.org/article/e08252e2427c44759e87457e96c78085"
+],
+[
+"Spatial Information-Theoretic Optimal LPI Radar Waveform Design",
+"J. Chen, J. Wang, Y. Zhang, F. Wang, J. Zhou, Entropy 24:1515",
+2022,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9689462/"
+],
+[
+"Low Probability of Detection Communication: Opportunities and Challenges",
+"S. Yan, X. Zhou, J. Hu, S. V. Hanly, IEEE Wireless Communications (arXiv:1906.07895)",
+2019,
+"Journal",
+"https://arxiv.org/pdf/1906.07895"
+],
+[
+"Covert Wireless Communications with Channel Inversion Power Control in Rayleigh Fading",
+"J. Hu, S. Yan, X. Zhou, F. Shu, J. Li, IEEE Trans. Vehicular Technology",
+2019,
+"Journal",
+"https://arxiv.org/pdf/1803.07812"
+],
+[
+"Delay-intolerant covert communications with either fixed or random transmit power",
+"S. Yan, B. He, X. Zhou, Y. Cong, A. L. Swindlehurst, IEEE Trans. Information Forensics & Security",
+2019,
+"Journal",
+"https://openresearch-repository.anu.edu.au/bitstream/1885/197192/4/finalized_manuscript_ANU.pdf"
+],
+[
+"Covert Communication Gains from Adversary's Ignorance of Transmission Time",
+"B. A. Bash, D. Goeckel, D. Towsley, IEEE Trans. Wireless Communications",
+2016,
+"Journal",
+"https://ar5iv.labs.arxiv.org/html/1403.1013"
+],
+[
+"Hiding Information in Noise: Fundamental Limits of Covert Wireless Communication",
+"B. A. Bash, D. Goeckel, S. Guha, D. Towsley, IEEE Communications Magazine 53(12)",
+2015,
+"Journal",
+"https://ar5iv.labs.arxiv.org/html/1506.00066"
+],
+[
+"Limits of Reliable Communication with Low Probability of Detection on AWGN Channels (square root law)",
+"B. A. Bash, D. Goeckel, D. Towsley, IEEE JSAC 31(9)",
+2013,
+"Journal",
+"https://arxiv.org/pdf/1202.6423v2"
+],
+[
+"SNR Walls for Signal Detection",
+"R. Tandra and A. Sahai, IEEE J. Selected Topics in Signal Processing 2(1)",
+2008,
+"Journal",
+"https://typeset.io/pdf/snr-walls-for-signal-detection-6373dgy1en.pdf"
+],
+[
+"Higher Order Cyclostationarity Detection for Spectrum Sensing",
+"Université libre de Bruxelles",
+null,
+"Journal",
+"https://dipot.ulb.ac.be/dspace/bitstream/2013/169604/3/Higher-Order-Cyclostationarity-Detection-for-Spectrum-Sensing.pdf"
+],
+[
+"On Covert Communication with Noise Uncertainty",
+"B. He, S. Yan, X. Zhou, V. K. N. Lau, IEEE Communications Letters",
+2017,
+"Letter",
+"https://arxiv.org/pdf/1612.09027"
+],
+[
+"Covert Communication with Finite Blocklength in AWGN Channels",
+"S. Yan, B. He, Y. Cong, X. Zhou, IEEE ICC",
+2017,
+"Conference",
+"https://arxiv.org/pdf/1701.08891v1"
+],
+[
+"Fundamental limits on detection in low SNR under noise uncertainty",
+"R. Tandra and A. Sahai",
+2005,
+"Conference",
+"https://typeset.io/pdf/fundamental-limits-on-detection-in-low-snr-under-noise-2r8shvwwov.pdf"
+],
+[
+"Toward Practical Two-Way Covert Communication",
+"arXiv:2605.29840",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2605.29840"
+],
+[
+"Covert communication with bounded uncertainty in Bob's channel and Willie's noise power",
+"arXiv:2604.13122",
+2026,
+"Preprint",
+"https://arxiv.org/html/2604.13122v1"
+],
+[
+"Experimental Validation of Provably Covert Communication Using Software-Defined Radio",
+"R. Bali, T. E. Bailey, M. S. Bullock, B. A. Bash, arXiv:2508.08380",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2508.08380v2"
+],
+[
+"Experimental Covert Communication Using Software-Defined Radio (USRP X310, ORBIT)",
+"R. Bali, T. E. Bailey, M. S. Bullock, B. A. Bash, arXiv:2506.02297",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2506.02297"
+],
+[
+"Covert communication over block-fading channels with radiometer warden: rate and power optimisation",
+"arXiv:2508.13555",
+2025,
+"Preprint",
+"https://arxiv.org/html/2508.13555v2"
+],
+[
+"Multi-discriminator GAN for covert signals against heterogeneous wardens",
+"arXiv:2505.00399",
+2025,
+"Preprint",
+"https://export.arxiv.org/pdf/2505.00399"
+],
+[
+"On Achievable Covert Communication Performance under CSI Estimation Error and Feedback Delay",
+"J. Bai et al., arXiv:2404.05983",
+2024,
+"Preprint",
+"https://arxiv.org/html/2404.05983v1"
+],
+[
+"Learning-based Power Control for Secure Covert Semantic Communication",
+"arXiv:2407.07475",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2407.07475"
+],
+[
+"Joint Power Allocation and Rate Control for RSMA Networks with Covert Communications",
+"arXiv:2203.16807",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2203.16807"
+],
+[
+"Physical Layer Security Techniques survey (directional modulation, covert communication, IRS)",
+"arXiv:2112.14469",
+2021,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2112.14469"
+],
+[
+"Covert communications under finite blocklength with artificial noise / multi-antenna warden",
+"arXiv:2009.13023",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2009.13023"
+],
+[
+"A Game-Theoretic Approach to Covert Communications",
+"arXiv:1911.00156",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1911.00156"
+],
+[
+"Covert communication in dense wireless networks: resolvability and density-based routing",
+"arXiv:1805.06182",
+2018,
+"Preprint",
+"https://www.arxiv.org/pdf/1805.06182"
+],
+[
+"SNR Wall for Cooperative Spectrum Sensing Using Generalized Energy Detector",
+"arXiv:1712.06905",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1712.06905"
+],
+[
+"Cyclostationary Spectrum Sensing in Cognitive Radios Using FRESH Filters",
+"arXiv:1312.5257",
+2013,
+"Preprint",
+"https://arxiv.org/pdf/1312.5257"
+],
+[
+"Moment based Spectrum Sensing for Cognitive Radio Networks with Noise Variance Uncertainty",
+"arXiv:1311.6454",
+2013,
+"Preprint",
+"https://arxiv.org/pdf/1311.6454"
+],
+[
+"Experimental Validation of Covert Communication on Software-Defined Radios (MS thesis)",
+"T. E. Bailey, University of Arizona",
+2025,
+"Thesis",
+"https://repository.arizona.edu/handle/10150/678288"
+],
+[
+"Fundamental Limits of Covert Communication (PhD dissertation)",
+"B. A. Bash, University of Massachusetts Amherst",
+2015,
+"Thesis",
+"https://web.cs.umass.edu/publication/docs/2015/UM-CS-PhD-2015-002.pdf"
+],
+[
+"Spectrum Sharing by Cognitive Radios: Opportunities and Challenges (PhD, SNR walls)",
+"R. Tandra, UC Berkeley EECS-2009-192",
+2009,
+"Thesis",
+"https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-192.pdf"
+],
+[
+"Detectability Models and Waveform Design for Multiple Access LPI Networks (PhD)",
+"R. F. Mills, Air Force Institute of Technology (DTIC)",
+1994,
+"Thesis",
+"https://apps.dtic.mil/sti/pdfs/ADA281864.pdf"
+],
+[
+"Limits of Reliable Communication with LPD on AWGN Channels (UMass TR)",
+"B. A. Bash, D. Goeckel, D. Towsley, UM-CS-2012-003",
+2012,
+"Report",
+"https://web.cs.umass.edu/publication/docs/2012/UM-CS-2012-003.pdf"
+],
+[
+"Performance Metrics for Low Probability of Intercept Communication Systems (radiometer intercept models)",
+"G. E. Prescott, AFOSR report",
+1993,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/ADA277346.pdf"
+],
+[
+"US 12,120,096: Private 5G connectivity through full-stack wireless steganography (USRP prototype)",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12120096"
+],
+[
+"US 8,976,837: Low probability of detection (LPD) waveform (3:1 communication-to-intercept range)",
+"USPTO",
+2015,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8976837"
+],
+[
+"US 8,576,940: Adaptively varying bandwidth/frequency content for LPI/LPD/LPE communications",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8576940"
+],
+[
+"US 8,615,211: Spectrum sensing (energy vs cyclostationary detection, SNR wall)",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8615211"
+],
+[
+"US 8,199,837: Sequential modulation of a single carrier by waveform elements (LPI/LPD/LPE)",
+"USPTO",
+2012,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8199837"
+],
+[
+"US 8,050,337: Communications devoid of cyclostationary features",
+"USPTO",
+2011,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8050337"
+],
+[
+"US 7,881,393: Featureless covert communication waveforms",
+"USPTO",
+2011,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7881393"
+],
+[
+"Best Readings in Covert Communication and Networking",
+"IEEE ComSoc",
+2025,
+"Article",
+"https://www.comsoc.org/publications/best-readings/covert-communication-and-networking"
+],
+[
+"Intelligent covert communication: a leap forward in wireless security",
+"EurekAlert (Higher Education Press)",
+2025,
+"Article",
+"https://www.eurekalert.org/news-releases/1076162"
+]
+],
+"gaps": [
+[
+"Self-monitoring detectability",
+"Covert theory sets power/rate offline; adaptive schemes assume the warden's channel is known.",
+"Run the adversary's energy detector at the transmitter side and adapt spreading gain to a target detectability (patent claim)."
+],
+[
+"Hardware validation",
+"Only a handful of SDR experiments of SRL covertness exist (2025).",
+"Two Plutos + a third as warden; measure Pd vs distance and rate."
+],
+[
+"Cyclostationary wardens",
+"DSSS has chip-rate cyclic features; most covert theory assumes a radiometer warden.",
+"Test against both energy and cyclostationary detectors."
+],
+[
+"Border sensor context",
+"Covert theory rarely tied to low-rate sensor reporting with long idle periods.",
+"Exploit transmission-time uncertainty for sensor bursts."
+],
+[
+"Ethics/regulation",
+"Covert links raise legal/spectrum questions.",
+"Operate in licensed/ISM bands within rules; lab-only stealth tests."
+]
+],
+"trends": [
+[
+"Square-root law and beyond",
+"Bash et al. (2013–2016); time/frequency uncertainty gains.",
+"Theoretical baseline."
+],
+[
+"Intelligent covert comms",
+"GAN/DRL-based covert signalling (2024–2025).",
+"Future-work direction."
+],
+[
+"Experimental covert RF",
+"USRP-based SRL validation (2025–2026).",
+"Your SDR testbed is timely."
+],
+[
+"SNR walls",
+"Noise uncertainty limits radiometers (2008+).",
+"Why low-SNR stealth works."
+],
+[
+"Covert UAV/B5G",
+"Surveys 2024–2025.",
+"Applications section."
+]
+]
+}

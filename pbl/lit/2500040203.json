@@ -1,0 +1,509 @@
+{
+"reg": "2500040203",
+"project": "LightCast: streetlight control on an FM subcarrier",
+"updated": "2026-12-21",
+"refs": [
+[
+"LoRaWAN smart street lighting with PIR/LDR and TTN",
+"Discover IoT (BCU open access)",
+2025,
+"Journal",
+"https://www.open-access.bcu.ac.uk/16883/1/s43926-025-00163-z.pdf"
+],
+[
+"Smart automated highway lighting system using IoT: a survey",
+"T. E. Achar, C. Rekha, J. Shreyas, Energy Informatics 7",
+2024,
+"Journal",
+"https://doaj.org/article/65e7ca4289ee454cb0880f76638bcb21"
+],
+[
+"A Retrofit Streetlamp Monitoring Solution Using LoRaWAN Communications (field trial)",
+"Eng (MDPI)",
+2024,
+"Journal",
+"https://doaj.org/article/d4894568b8fe4730852c2a10be2d2602"
+],
+[
+"The Energy-Efficient Control Solutions of Smart Street Lighting Systems: A Review, Issues, and Recommendations",
+"T. Abedin, C. T. Yaw, S. P. Koh, M. A. Hannan, Engineering and Technology Journal 41(8)",
+2023,
+"Journal",
+"https://doaj.org/article/b20ee0484f524103a42c833155fed09c"
+],
+[
+"Design and Implementation of a Real-Time Street Light Dimming System Based on a Hybrid Control Architecture",
+"M. Takruri et al., Int. J. Distributed Sensor Networks",
+2023,
+"Journal",
+"https://doaj.org/article/a879970776614596ad2f7df61adae516"
+],
+[
+"Smart Street Light Control: A Review on Methods, Innovations, and Extended Applications",
+"F. Agramelal, M. Sadik, Y. Moubarak, S. Abouzahir, Energies 16",
+2023,
+"Journal",
+"https://doi.org/10.3390/en16217415"
+],
+[
+"Smart street lighting with NB-IoT and LoRa and traffic-adaptive control",
+"Telecommunication Systems 79:83–93",
+2022,
+"Journal",
+"https://link.springer.com/content/pdf/10.1007/s11235-021-00847-1.pdf"
+],
+[
+"Microcontroller-based wireless communication system for smart streetlights (LoRa, fault detection)",
+"DergiPark journal",
+2022,
+"Journal",
+"https://dergipark.org.tr/en/download/article-file/2502792"
+],
+[
+"Smart regulation and efficiency energy system for street lighting with LoRa LPWAN",
+"Sustainable Cities and Society 70:102912",
+2021,
+"Journal",
+"https://doi.org/10.1016/j.scs.2021.102912"
+],
+[
+"Smart Public Lighting Control and Measurement System Using LoRa Network",
+"Electronics 9:124",
+2020,
+"Journal",
+"https://doi.org/10.3390/electronics9010124"
+],
+[
+"Design, Deployment and Evolution of Heterogeneous Smart Public Lighting Systems",
+"Applied Sciences 9(16):3281",
+2019,
+"Journal",
+"https://www.doi.org/10.3390/APP9163281"
+],
+[
+"Ambient Backscatterers using FM Broadcasting for Low Cost and Low Power Wireless Applications",
+"S. N. Daskalakis, J. Kimionis et al., IEEE Trans. MTT",
+2017,
+"Journal",
+"https://core.ac.uk/download/287498832.pdf"
+],
+[
+"Energy-Efficient Intelligent Street Lighting System Using Traffic-Adaptive Control",
+"IEEE Sensors Journal 16",
+2016,
+"Journal",
+"https://doi.org/10.1109/JSEN.2016.2557345"
+],
+[
+"Real-time demand response via broadcast low-rate signal for voltage control (GECN)",
+"K. Christakou et al., EPFL",
+2014,
+"Journal",
+"https://infoscience.epfl.ch/record/201611/files/2014%20-%20Christakou%20et%20al%20-%20GECN%20Storage_1.pdf?version=1"
+],
+[
+"Solid state ripple control systems for public lighting",
+"B. E. Eyre, J. W. Townsend, Public Lighting 38(163)",
+1973,
+"Journal",
+"https://swov.nl/en/publicatie/solid-state-ripple-control-systems-public-lighting"
+],
+[
+"Smart City: Recent Advances in Intelligent Street Lighting Systems Based on IoT",
+"Khalifa University (review)",
+null,
+"Journal",
+"https://khazna.ku.ac.ae/en/publications/smart-city-recent-advances-in-intelligent-street-lighting-systems/"
+],
+[
+"Wireless Quantization Index Modulation: Enabling Communication Through Existing Signals",
+"Z. Kapetanovic, V. Talla, A. Parks, J. Qian, J. R. Smith",
+2018,
+"Conference",
+"https://www.alphaxiv.org/abs/1804.09336"
+],
+[
+"The Radio Teleswitch: An historical perspective on the roll-out of domestic load control",
+"M. J. Fell, UCL Energy Institute (EEDAL)",
+2017,
+"Conference",
+"https://discovery-pp.ucl.ac.uk/10053062/1/Fell%20-%20The%20Radio%20Teleswitch%20-%20EEDAL%20paper%2047.pdf"
+],
+[
+"FM Backscatter: Enabling Connected Cities and Smart Fabrics",
+"A. Wang, V. Iyer, V. Talla, J. R. Smith, S. Gollakota, USENIX NSDI",
+2017,
+"Conference",
+"https://www.arxiv.org/pdf/1702.07044"
+],
+[
+"IoT-Enabled Smart Street Lighting: A Bibliometric-Driven Review",
+"Preprints.org 202604.2110",
+2026,
+"Preprint",
+"https://www.preprints.org/manuscript/202604.2110"
+],
+[
+"SONIC: Connect the Unconnected via FM Radio & SMS",
+"M. Varvello, Y. Zaki et al., arXiv:2407.01738",
+2024,
+"Preprint",
+"https://arxiv.org/html/2407.01738v1"
+],
+[
+"UMBRELLA: lab-to-real-world IoT experimentation (street light remote maintenance use case)",
+"arXiv:2401.14829",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2401.14829"
+],
+[
+"Safe Protocols for Generating Power Pulses with Heterogeneous Populations of TCLs (one-way broadcast DR)",
+"arXiv:1211.0248",
+2012,
+"Preprint",
+"https://arxiv.org/pdf/1211.0248"
+],
+[
+"LoRa-based IoT application for outdoor street lighting fault detection (thesis)",
+"E. Çelik, Kahramanmaraş Sütçü İmam University",
+2021,
+"Thesis",
+"https://avesis.ankara.edu.tr/advisingtheses/details/2e3b3a7f-0a7e-4ba9-b905-7033f87fceb9/developing-a-lora-based-iot-application-for-outdoor-street-lighting-fault-detection-in-smart-cities"
+],
+[
+"RDS: The Radio Data System (book)",
+"D. Kopitz, B. Marks, Artech House",
+1999,
+"Book",
+"https://www.worldradiohistory.com/BOOKSHELF-ARH/Technology/Technology-Radio/RDS-%20The-Radio-Data-System-Kopitz-Marks-1999.pdf"
+],
+[
+"IEC 62106-6:2023 RDS Part 6: Open Data Applications in the public domain",
+"IEC",
+2023,
+"Standard",
+"https://www.scc.ca/en/standardsdb/iec/52711"
+],
+[
+"IEC 62106-3:2018 RDS Part 3: Usage and registration of Open Data Applications",
+"IEC",
+2018,
+"Standard",
+"https://webstore.iec.ch/publication/60310"
+],
+[
+"IEC 62106-6:2018 RDS (RDS2 multiple data-streams)",
+"IEC",
+2018,
+"Standard",
+"https://webstore.iec.ch/en/publication/60315"
+],
+[
+"ITU-R BS.1194-2: FM sound broadcasting with a sub-carrier data channel (DARC etc.)",
+"ITU-R",
+1998,
+"Standard",
+"https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1194-2-199812-I!!PDF-E.pdf"
+],
+[
+"ITU-R BS.1350: System requirements for multiplexing FM with a large-capacity sub-carrier data channel",
+"ITU-R",
+1998,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1350-0-199802-S!!PDF-E.pdf"
+],
+[
+"ITU-R BS.1194 (DARC: 76 kHz subcarrier locked to 4th pilot harmonic, 16 kbit/s)",
+"ITU-R",
+1995,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1194-0-199510-S!!MSW-E.doc"
+],
+[
+"Radio teleswitching FOI response",
+"Ofcom",
+2024,
+"Report",
+"https://ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2024/october/radio-teleswitching.pdf"
+],
+[
+"PSRG Dynamic Switching Consultation (Appendix 2: Radio Teleswitch Service; ~1.8 M customers)",
+"Elexon",
+2014,
+"Report",
+"https://assets.elexon.co.uk/wp-content/uploads/2014/02/28164513/PSRG-Dynamic-Switching-Consultation-v0_3.pdf"
+],
+[
+"Radio Tele-switching Arrangements (CTCU, 198 kHz encoding)",
+"K. Larkin, Ofgem presentation",
+null,
+"Report",
+"https://www.ofgem.gov.uk/ofgem-publications/86257/rtspresentation.pdf"
+],
+[
+"LMS Load Management System: audio-frequency ripple control",
+"Elster",
+2008,
+"Whitepaper",
+"https://www.scribd.com/document/509444953/elster-lms"
+],
+[
+"Broadcast-based H2G Communication Solutions (FM for demand response)",
+"Smart Electric Power Alliance",
+null,
+"Whitepaper",
+"https://sepapower.org/resource/broadcast-based-h2g-communication-solutions"
+],
+[
+"Smart Grid System Stability with Broadcast Communications",
+"Smart Electric Power Alliance",
+null,
+"Whitepaper",
+"https://sepapower.org/resource/smart-grid-system-stability-broadcast-communications"
+],
+[
+"Si4704/05-B20 enhanced FM receiver datasheet",
+"Silicon Labs",
+2011,
+"Datasheet",
+"https://static6.arrow.com/aropdfconversion/1a8df0f90539c0f9a3d2732cb3572de4d043fa3a/si4704_05.pdf"
+],
+[
+"Si4704/05-C40 FM receiver datasheet",
+"Silicon Labs",
+2009,
+"Datasheet",
+"https://static6.arrow.com/aropdfconversion/7425483178eed5b8676f3a60bc7530976d5cb5ba/si4704-05-c40.pdf"
+],
+[
+"Si4702/03 broadcast FM radio tuner datasheet (RDS/RBDS processor)",
+"Silicon Labs",
+null,
+"Datasheet",
+"https://www.protechtrader.com/manuals/silicon-labs-si4703-broadcast-fm-radio-tuner-for-portable-applications.pdf"
+],
+[
+"Si4704/05-D50 FM/RDS receiver datasheet",
+"Skyworks",
+null,
+"Datasheet",
+"https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4704-05-D50.pdf"
+],
+[
+"Si4705 FM receiver product page",
+"Skyworks",
+null,
+"Datasheet",
+"https://www.skyworksinc.com/Products/Audio-and-Radio/Si4704-05-FM-Radio-Receivers/Si4705"
+],
+[
+"RDA5807M single-chip FM tuner with RDS/RBDS and MPX decoder",
+"RDA Microelectronics",
+null,
+"Datasheet",
+"https://www.radiolocman.com/datasheet/data.html?di=642795"
+],
+[
+"US 12,537,643: Detecting and status reporting system (NB-IoT dual-mode)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12537643"
+],
+[
+"US 9,729,012: Electric power grid and network management of grid elements",
+"USPTO",
+2017,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9729012"
+],
+[
+"US 8,386,087: Load shed system for demand response without AMI (FM-RDS)",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8386087"
+],
+[
+"US 2013/0274936: Broadcast energy demand systems and methods",
+"Google Patents",
+2013,
+"Patent",
+"https://patents.google.com/patent/US20130274936A1/enExample"
+],
+[
+"US 8,542,593: Error tolerant content delivery over multicast channels (FM SCA subcarrier)",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8542593"
+],
+[
+"US 8,571,501: Cellular handheld device with FM RDS receiver triggering actions",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8571501"
+],
+[
+"US 7,551,137: FM baseband allocation (19 kHz pilot, 57/67/92 kHz subcarriers)",
+"USPTO",
+2009,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7551137"
+],
+[
+"US 4,517,562: FM communication system (FM broadcast forward link, synchronized low-power return)",
+"USPTO",
+1985,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4517562"
+],
+[
+"US 4,322,842: Broadcast system for distribution automation and remote metering",
+"USPTO",
+1982,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4322842"
+],
+[
+"End of era as the BBC switches off Radio 4 Long Wave service",
+"The Register",
+2026,
+"Article",
+"https://theregister.com/networks/2026/06/29/end-of-era-as-the-bbc-switches-off-radio-4-long-wave-service/5263506"
+],
+[
+"Farewell Economy 7, a casualty of the long wave switch-off",
+"Hackaday",
+2025,
+"Article",
+"https://hackaday.com/2025/04/10/farewell-economy-7-a-casualty-of-the-long-wave-switch-off"
+],
+[
+"FM RDS appliance control for IoT (e-Radio field tests with Alpha Media)",
+"Radio World",
+2018,
+"Article",
+"https://www.radioworld.com/?p=115"
+],
+[
+"Radio teleswitch (overview; BS 7647:1993 radio teleswitches for tariff and load control)",
+"Wikipedia",
+null,
+"Article",
+"https://Www.Wikipedia.org/wiki/Radio_teleswitch"
+],
+[
+"Radio Teleswitch (RTS) information for tenants",
+"Southampton City Council",
+null,
+"Article",
+"https://www.southampton.gov.uk/housing/council-housing-tenants-and-leaseholders/repairs-maintenance-and-improvements/improvements-we-are-making/radio-teleswitch-rts"
+],
+[
+"Droitwich Transmitting Station (198 kHz phase-modulated data)",
+"Wikipedia",
+null,
+"Article",
+"https://www.Wikipedia.org/wiki/Droitwich_AM_transmitter"
+],
+[
+"Radio Data System (RDS/RBDS overview: 1187.5 bit/s on 57 kHz)",
+"Wikipedia",
+null,
+"Article",
+"https://www.Wikipedia.org/wiki/RBDS"
+],
+[
+"SCA System (67 kHz subcarrier for text data in FM)",
+"Academia.edu",
+null,
+"Article",
+"https://www.academia.edu/2101283/SCA_System"
+],
+[
+"Radio's Part in the 'Smart Grid'",
+"TV Technology",
+null,
+"Article",
+"https://www.tvtechnology.com/miscellaneous/radio39s-part-in-the-39smart-grid39"
+],
+[
+"RDS-delivered utility control (Utility Message Channel ODA)",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/?p=65327"
+],
+[
+"Load management and ripple control (history)",
+"Wikipedia",
+null,
+"Article",
+"https://wikipedia.com/wiki/Peak_shaving"
+],
+[
+"Si4703 SparkFun FM tuner module (pinout, I2C)",
+"Components101",
+null,
+"Article",
+"https://components101.com/modules/si4703-sparkfun-fm-tuner-module-pinout-datasheet"
+]
+],
+"gaps": [
+[
+"Closed loop over broadcast",
+"RTS and RDS load control are one-way; no confirmation that a light switched.",
+"Pilot-synchronised low-power uplink for fault reports — your patent claim."
+],
+[
+"Legacy replacement",
+"UK RTS ended with Radio 4 LW (2025–2026); replacements move to smart meters.",
+"Show FM-subcarrier control as a cheap alternative for small towns."
+],
+[
+"Group timing accuracy",
+"Load control papers rarely measure switching synchrony.",
+"Use the 19 kHz pilot as a shared clock; measure spread in switch times."
+],
+[
+"Coverage measurement",
+"Few town-scale measurements of RDS/ODA delivery rate.",
+"Map command success across the town with logged receivers."
+],
+[
+"Cost vs LPWAN",
+"Most smart-lighting reviews assume LoRa/NB-IoT/mesh.",
+"Per-pole cost comparison: FM receiver vs LoRa vs cellular."
+]
+],
+"trends": [
+[
+"LPWAN street lighting",
+"LoRa/NB-IoT systems dominate 2020–2026 literature.",
+"Baseline to compare against."
+],
+[
+"Broadcast demand response",
+"One-way open-loop DR for TCLs (2012+), SEPA broadcast H2G.",
+"Theory for group commands."
+],
+[
+"RDS2 and ODA",
+"IEC 62106 revisions (2018, 2023) add data streams.",
+"Register/define your own ODA group."
+],
+[
+"End of long-wave teleswitching",
+"RTS switch-off 2025–2026.",
+"Motivation section of your review."
+],
+[
+"Low-cost FM tuner ICs",
+"Si470x/RDA5807 with on-chip RDS decoding.",
+"Receiver per pole under a few dollars."
+]
+]
+}

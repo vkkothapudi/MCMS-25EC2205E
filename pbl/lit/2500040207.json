@@ -1,0 +1,411 @@
+{
+"reg": "2500040207",
+"project": "Fountain-OTA: one-to-many firmware broadcast",
+"updated": "2026-12-21",
+"refs": [
+[
+"Incremental firmware update over-the-air for low-power IoT devices over LoRaWAN (bpatch)",
+"A. De Simone, G. Turvani, F. Riente, Internet of Things 34",
+2025,
+"Journal",
+"https://iris.polito.it/retrieve/handle/11583/3003934/939252"
+],
+[
+"Firmware Updates over the Air via LoRa: Unicast and Broadcast Combination for Boosting Update Speed",
+"Sensors 24(7):2104",
+2024,
+"Journal",
+"https://pubmed.ncbi.nlm.nih.gov/38610314/"
+],
+[
+"Firmware Update Using Multiple Gateways in LoRaWAN Networks",
+"Sensors 21(19):6488",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8512896"
+],
+[
+"Remote firmware updates and ADR for LoRa cattle-monitoring devices",
+"Sensors (PMC8036830)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8036830"
+],
+[
+"Firmware over-the-air programming techniques for IoT networks – A survey",
+"K. Arakadakis, P. Charalampidis, A. Makrogiannakis, A. Fragkiadakis, ACM Computing Surveys (arXiv:2009.02260)",
+2021,
+"Journal",
+"https://arxiv.org/pdf/2009.02260"
+],
+[
+"SYNAPSE++: Code Dissemination in Wireless Sensor Networks Using Fountain Codes",
+"M. Rossi, N. Bui, G. Zanca et al., IEEE Trans. Mobile Computing",
+2010,
+"Journal",
+"https://www.dei.unipd.it/~rossi/papers/TMC_SYNAPSE_2010.pdf"
+],
+[
+"Raptor Codes",
+"A. Shokrollahi, IEEE Trans. Information Theory 52(6)",
+2006,
+"Journal",
+"https://people.ece.ubc.ca/janm/Papers_RG/Shokrollahi_IT_June06.pdf"
+],
+[
+"SYNAPSE++ demo",
+"M. Rossi et al., IEEE SECON demo",
+2009,
+"Conference",
+"https://www.dei.unipd.it/~rossi/papers/SECON_demo_2009.pdf"
+],
+[
+"Rateless coding with feedback",
+"Academia.edu",
+2009,
+"Conference",
+"https://www.academia.edu/3053731/Rateless_coding_with_feedback"
+],
+[
+"SYNAPSE: A Network Reprogramming Protocol for WSNs using Fountain Codes",
+"M. Rossi et al., IEEE SECON",
+2008,
+"Conference",
+"https://www.dei.unipd.it/~rossi/papers/SYNAPSE-SECON2008.pdf"
+],
+[
+"Rateless Deluge: Over-the-Air Programming of WSNs using Random Linear Codes",
+"A. Hagedorn, D. Starobinski, A. Trachtenberg, IPSN",
+2008,
+"Conference",
+"https://typeset.io/pdf/rateless-deluge-over-the-air-programming-of-wireless-sensor-gbjxl1l1u2.pdf"
+],
+[
+"Fountain Reprogramming Protocol (FRP)",
+"R. Crepaldi, A. Harris III, ACM SenSys demo",
+2007,
+"Conference",
+"https://www.dei.unipd.it/~rossi/papers/Sensys_demo_2007.pdf"
+],
+[
+"Raptor Codes (ITW 2007 version)",
+"A. Shokrollahi",
+2007,
+"Conference",
+"https://www.academia.edu/16719521/Raptor_Codes"
+],
+[
+"LT Codes",
+"M. Luby, Proc. 43rd IEEE FOCS",
+2002,
+"Conference",
+"https://cs.nyu.edu/home/people/in_memoriam/roweis/csc310-2006/extras/LT.pdf"
+],
+[
+"Accelerating Update Broadcasts Over LoRaWAN Downlink via D2D Cooperation",
+"arXiv:2601.18134",
+2026,
+"Preprint",
+"https://arxiv.org/html/2601.18134v1"
+],
+[
+"Time-Constrained Erasure Correction for Data Recovery in UAV-LoRa-WuR Networks",
+"K. Sistu, S. S. Borkotoky, arXiv:2403.09782v4",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2403.09782v4"
+],
+[
+"Balancing the Energy Consumption and Latency of Over-the-Air Firmware Updates in LoRaWAN",
+"arXiv:2508.10588",
+2025,
+"Preprint",
+"https://arxiv.org/html/2508.10588v1"
+],
+[
+"Redundancy Transmission in UAV-Aided LoRa Networks Featuring Wake-Up Radios (fountain-coded)",
+"S. S. Borkotoky, arXiv:2403.09782",
+2024,
+"Preprint",
+"https://arxiv.org/abs/2403.09782v2"
+],
+[
+"Firmware Update Over the Air in LoRaWAN: evaluation with FUOTASim",
+"arXiv:2002.08735",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2002.08735"
+],
+[
+"Cooperative Coded Data Dissemination for Wireless Sensor Networks",
+"D. Ahmed, J. Qureshi, arXiv:1702.02364",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1702.02364"
+],
+[
+"Application Layer Coding for IoT: Benefits, Limitations, and Implementation Aspects (DaRe)",
+"arXiv:1706.01271",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1706.01271"
+],
+[
+"Incremental Redundancy, Fountain Codes and Advanced Topics",
+"arXiv:1402.6016",
+2014,
+"Preprint",
+"https://arxiv.org/pdf/1402.6016"
+],
+[
+"Annotated Raptor Codes",
+"arXiv:1110.2343",
+2011,
+"Preprint",
+"https://arxiv.org/pdf/1110.2343"
+],
+[
+"Towards increasing diversity for the relaying of LT Fountain Codes in WSNs",
+"arXiv:1003.5105",
+2010,
+"Preprint",
+"https://arxiv.org/pdf/1003.5105"
+],
+[
+"Network Coded Transmission of Fountain Codes over Cooperative Relay Networks",
+"arXiv:1005.2443",
+2010,
+"Preprint",
+"https://arxiv.org/pdf/1005.2443"
+],
+[
+"LoRa Class B FUOTA implementation and power evaluation (MSc thesis, up to 100 devices)",
+"TU Delft",
+null,
+"Thesis",
+"https://repository.tudelft.nl/file/File_2967359a-7b16-44f9-88fe-d2e50cc3e0e2"
+],
+[
+"Coding for erasures and fountain codes (book chapter)",
+"Cambridge University Press",
+2022,
+"Book",
+"https://cambridge.org/core/services/aop-cambridge-core/content/view/847502FE868F73A48633D9287DF6BC4C/9781009283373c2_26-65.pdf/coding-for-erasures-and-fountain-codes.pdf"
+],
+[
+"Raptor Codes (monograph)",
+"A. Shokrollahi, M. Luby, Foundations and Trends in Communications and Information Theory 6(3–4)",
+2011,
+"Book",
+"https://nowpublishers.com/article/DownloadSummary/CIT-060"
+],
+[
+"RFC 9019: A Firmware Update Architecture for Internet of Things (friendly to broadcast delivery)",
+"B. Moran, H. Tschofenig, D. Brown, M. Meriac, IETF SUIT",
+2021,
+"Standard",
+"https://www.rfc-editor.org/rfc/rfc9019"
+],
+[
+"LoRaWAN Fragmented Data Block Transport Specification v1.0.0",
+"LoRa Alliance FUOTA WG",
+2018,
+"Standard",
+"https://lora-alliance.org/wp-content/uploads/2020/11/fragmented_data_block_transport_v1.0.0.pdf"
+],
+[
+"LoRaWAN Fragmented Data Block Transport Specification (resource page)",
+"LoRa Alliance",
+2018,
+"Standard",
+"https://resources.lora-alliance.org/document/lorawan-fragmented-data-block-transport-specification-v1-0-0"
+],
+[
+"LoRaWAN Remote Multicast Setup Specification v1.0.0",
+"LoRa Alliance",
+2018,
+"Standard",
+"https://lora-alliance.org/resource_hub/lorawan-remote-multicast-setup-specification-v1-0-0/"
+],
+[
+"RFC 6681: Raptor FEC Schemes for FECFRAME (and Raptor RFC index)",
+"IETF",
+2012,
+"Standard",
+"https://www.rfc-editor.org/subjects/raptor/"
+],
+[
+"RFC 6330: RaptorQ Forward Error Correction Scheme for Object Delivery",
+"M. Luby, A. Shokrollahi, M. Watson, T. Stockhammer, L. Minder, IETF",
+2011,
+"Standard",
+"https://www.rfc-editor.org/rfc/rfc6330"
+],
+[
+"Fountain Codes: tutorial survey (finite-length Raptor, distributed fountain codes)",
+"G. Joshi, CMU",
+null,
+"Report",
+"https://www.andrew.cmu.edu/user/gaurij/FountainCodes.pdf"
+],
+[
+"Firmware Updates Over-the-Air with LoRaWAN (multicast + fragmentation packages)",
+"Semtech LoRa Developer Portal",
+null,
+"Whitepaper",
+"https://lora-developers.semtech.com/library/tech-papers-and-guides/firmware-updates-over-the-air/"
+],
+[
+"Perform FUOTA for LoRaWAN devices and multicast groups (TS003/TS004/TS005-2.0.0)",
+"AWS IoT Wireless developer guide",
+null,
+"Whitepaper",
+"https://docs.aws.amazon.com/iot-wireless/latest/developerguide/lorawan-multicast-fuota.html"
+],
+[
+"Renesas RA + SX1261/2 LoRa solution with FUOTA support",
+"Renesas",
+null,
+"Whitepaper",
+"https://www.renesas.com/en/key-technologies/connectivity-solutions/lora-solutions/ra"
+],
+[
+"SX1261/SX1262 sub-GHz LoRa transceivers datasheet",
+"Semtech",
+null,
+"Datasheet",
+"https://www.semtech.com/uploads/documents/DS_SX1261-2_V1.1.pdf"
+],
+[
+"SX1262 product page (AN1200.28 MCU requirements for LoRaWAN)",
+"Semtech",
+null,
+"Datasheet",
+"https://www.semtech.com/products/wireless-rf/lora-core/sx1262"
+],
+[
+"SX1261 product page (LR-FHSS, LoRaWAN relay app notes)",
+"Semtech",
+null,
+"Datasheet",
+"https://semtech.com/products/wireless-rf/lora-core/sx1261"
+],
+[
+"Semtech SX1261/SX1262 LoRa transceivers (+22 dBm)",
+"Mouser India",
+null,
+"Datasheet",
+"https://www.mouser.in/new/semtech/semtech-sx1261-2-lora-transceivers/"
+],
+[
+"RM1262 DVK (EFR32BG22 + SX1262) in Zephyr",
+"Zephyr Project / Ezurio",
+null,
+"Datasheet",
+"https://docs.zephyrproject.org/latest/boards/ezurio/rm126x_dvk/doc/rm126x_dvk_rm1262.html"
+],
+[
+"US 10,140,114: Method for wirelessly updating firmware in a wide area network",
+"USPTO",
+2018,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10140114"
+],
+[
+"US 9,204,262: Fountain code-based cooperative multicast method",
+"USPTO",
+2015,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9204262"
+],
+[
+"Zephyr LoRaWAN FUOTA sample (MCUboot)",
+"Zephyr Project",
+null,
+"Software",
+"https://docs.zephyrproject.org/latest/samples/subsys/lorawan/fuota/README.html"
+],
+[
+"Rateless Deluge project and code",
+"Boston University NISLab",
+null,
+"Software",
+"https://sites.bu.edu/nislab/projects/rateless-deluge"
+],
+[
+"SX126x mbed component shield and library",
+"Arm Mbed",
+null,
+"Software",
+"https://os.mbed.com/components/SX126xMB2xAS/"
+],
+[
+"Fountain code (overview)",
+"Wikipedia",
+null,
+"Article",
+"https://Www.wikipedia.org/wiki/Fountain_code"
+],
+[
+"Luby transform code (overview)",
+"Wikipedia",
+null,
+"Article",
+"https://Www.wikipedia.org/wiki/LT_code"
+]
+],
+"gaps": [
+[
+"Cooperative coded re-broadcast in LPWAN",
+"LoRaWAN FUOTA is gateway-only; D2D cooperation for LoRaWAN only just proposed (2026).",
+"Finished devices emit fresh coded fragments to edge neighbours — your patent claim."
+],
+[
+"Stopping rule without ACKs",
+"Relays need to know when neighbours are done without feedback implosion.",
+"Probabilistic/timer-based stop with tiny 'done' beacons."
+],
+[
+"Duty-cycle limits",
+"EU 868 MHz duty-cycle caps limit relay airtime.",
+"Budget relay fragments within regulatory duty cycle; India 865–867 MHz rules."
+],
+[
+"MCU decoding cost",
+"Raptor/RaptorQ decoders are heavy for small MCUs.",
+"Compare LT with peeling vs LoRaWAN's FUOTA parity code on Cortex-M0+."
+],
+[
+"Real testbeds",
+"Most FUOTA studies are simulations (FUOTASim).",
+"20+ node campus testbed: time until 99 % nodes finish."
+]
+],
+"trends": [
+[
+"Standardised FUOTA",
+"LoRa Alliance TS003/TS004/TS005 v2 supported in AWS, Zephyr.",
+"Baseline implementation."
+],
+[
+"Delta/incremental updates",
+"bpatch and delta scripts shrink images (2025).",
+"Combine delta + fountain coding."
+],
+[
+"D2D-assisted broadcast",
+"2026 LoRaWAN D2D cooperation papers.",
+"Closest competitor work — compare directly."
+],
+[
+"Secure update architectures",
+"IETF SUIT RFC 9019 manifests.",
+"Sign the image; verify after decoding."
+],
+[
+"Fountain codes in LoRa uplink",
+"DaRe, UAV-LoRa erasure correction.",
+"Reuse the decoder for uplink logging."
+]
+]
+}

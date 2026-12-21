@@ -1,0 +1,425 @@
+{
+"reg": "2500040197",
+"project": "HopShield: jam-aware hopping control link for drones",
+"updated": "2026-12-21",
+"refs": [
+[
+"RF-aware predictive control with cognitive-radio hopping under barrage jamming for UAV swarms",
+"Drones 10:561",
+2026,
+"Journal",
+"https://mdpi-res.com/d_attachment/drones/drones-10-00561/article_deploy/drones-10-00561.pdf"
+],
+[
+"UAV Communication Against Intelligent Jamming: A Stackelberg Game Approach With Federated Reinforcement Learning",
+"IEEE journal (Xplore 10461115)",
+2024,
+"Journal",
+"https://ieeexplore.ieee.org/document/10461115"
+],
+[
+"Jamming and Spoofing Techniques for Drone Neutralization: An Experimental Study",
+"Drones 8(12):743",
+2024,
+"Journal",
+"https://www.mdpi.com/2504-446X/8/12/743"
+],
+[
+"Adaptive Spectrum Anti-Jamming in UAV-Enabled Air-to-Ground Networks: A Bimatrix Stackelberg Game Approach",
+"Electronics 12(20):4344",
+2023,
+"Journal",
+"https://mdpi.com/2079-9292/12/20/4344"
+],
+[
+"Jamming Attacks and Anti-Jamming Strategies in Wireless Networks: A Comprehensive Survey",
+"H. Pirayesh, H. Zeng, IEEE Comms Surveys & Tutorials (arXiv:2101.00292)",
+2022,
+"Journal",
+"https://arxiv.org/pdf/2101.00292"
+],
+[
+"Jamming Detection and Classification in OFDM-Based UAVs via Feature- and Spectrogram-Tailored Machine Learning",
+"Y. Li, J. Pawlak, J. Price, K. Al Shamaileh et al., IEEE Access",
+2022,
+"Journal",
+"https://core.ac.uk/download/519804751.pdf"
+],
+[
+"Cooperative Anti-Jamming for UAV Networks: A Local Altruistic Game Approach",
+"Y. Su, N. Qi, Z. Huang, R. Yao, L. Jia, Chinese Journal of Aeronautics",
+2021,
+"Journal",
+"https://arxiv.org/abs/2109.09467v1"
+],
+[
+"A One-Leader Multi-Follower Bayesian-Stackelberg Game for Anti-Jamming Transmission in UAV Communication Networks",
+"Y. Xu, G. Ren, J. Chen et al., IEEE Access 6",
+2018,
+"Journal",
+"https://doaj.org/article/a4504534a95b4517b813605b6b8ad142"
+],
+[
+"Multi-User Collaborative Jamming Deception for UAV Communications: A Multi-Agent RL Based Method",
+"G. Zhang, Z. Yang et al.",
+null,
+"Journal",
+"https://udspace.udel.edu/server/api/core/bitstreams/507b5420-f0c5-479c-ab93-c239f65ea3b2/content"
+],
+[
+"Return-to-Start: protecting drones against GPS jamming/spoofing (HackRF experiments)",
+"DergiPark journal article",
+null,
+"Journal",
+"https://dergipark.org.tr/tr/download/article-file/3824977"
+],
+[
+"Anti-jamming Communications Using Spectrum Waterfall: A Deep Reinforcement Learning Approach (sweep, random, intelligent jammers)",
+"X. Liu et al., IEEE Communications Letters (arXiv:1710.04830)",
+2018,
+"Letter",
+"https://arxiv.org/pdf/1710.04830"
+],
+[
+"ExpressLRS in GNU Radio: open-source implementation with frequency hopping",
+"G. Garcia, GRCon 2025",
+2025,
+"Conference",
+"https://events.gnuradio.org/event/26/contributions/771/attachments/238/622/GabrielGarcia-FAUCAAI-Grcon25.pdf"
+],
+[
+"SoK: Security and Privacy in the Age of Drones",
+"B. Nassi et al., arXiv:1903.05155 (IEEE S&P 2021)",
+2021,
+"Conference",
+"https://arxiv.org/pdf/1903.05155"
+],
+[
+"Avoiding Jammers: A Reinforcement Learning Approach (DQN/LSTM hopping)",
+"S. Ak, S. Brüggenwirth, IEEE RADAR",
+2020,
+"Conference",
+"https://ar5iv.arxiv.org/html/1911.08874"
+],
+[
+"Jamming and Classification of Drones Using Full-Duplex Radios and Deep Learning",
+"K. Pärlin, T. Riihonen, G. Karm, M. Turunen, IEEE PIMRC",
+2020,
+"Conference",
+"https://trepo.tuni.fi/bitstream/10024/130114/1/Jamming_and_classification_of_drones_2020.pdf"
+],
+[
+"Evaluating the Adaptive Frequency Hopping Mechanism to Enable Bluetooth–WLAN Coexistence",
+"J. S. Mander, D. Reading-Picopoulos, C. Todd, UCL LCS",
+2003,
+"Conference",
+"https://www.ee.ucl.ac.uk/lcs/previous/LCS2003/125.pdf"
+],
+[
+"Simulation and flight testing of an algorithm that uses RF distance to guide UAVs home in GNSS-denied environment",
+"F. E. Ölçer, S. Yazırlı Özcan, K. Doğan, NATO STO-MP-SCI-328",
+null,
+"Conference",
+"https://www.sto.nato.int/publications/STO Meeting Proceedings/STO-MP-SCI-328/MP-SCI-328-16.pdf"
+],
+[
+"On Adaptive Frequency Hopping to Combat Coexistence Interference between Bluetooth and IEEE 802.11b",
+"M. C.-H. Chek, Y.-K. Kwok, University of Hong Kong",
+null,
+"Conference",
+"https://hub.hku.hk/bitstream/10722/46464/1/91552.pdf"
+],
+[
+"A Survey of Security Challenges and Solutions for UTM and small UAS",
+"arXiv:2601.08229",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2601.08229"
+],
+[
+"A Survey of UAV Communication Networks: Roles, Power Sources, and Security",
+"arXiv:2604.17844",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2604.17844"
+],
+[
+"UAV-Mounted Aerial Relays in Military Communications: A Comprehensive Survey (jammer models: barrage, spot, swept)",
+"arXiv:2602.06061",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2602.06061"
+],
+[
+"Deep Q-Network Based Resilient Drone Communication: Neutralizing First-Order Markov Jammers",
+"arXiv:2601.06095",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2601.06095"
+],
+[
+"Agent-Based Anti-Jamming Techniques for UAV Communications in Adversarial Environments: A Comprehensive Survey",
+"J. Yang, M. Cui, H. Zhang, F. Ji, Z. Lai, Y. Wang, arXiv:2508.11687",
+2025,
+"Preprint",
+"https://arxiv.org/abs/2508.11687"
+],
+[
+"Radiation Pattern Reconfigurable FAS-Empowered Interference-Resilient UAV Communication (FHSS control link)",
+"arXiv:2510.00581",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2510.00581"
+],
+[
+"Fast Adaptive Anti-Jamming Channel Access via Deep Q Learning and Coarse-Grained Spectrum Prediction",
+"J. Zhang et al., arXiv:2502.04963",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2502.04963.pdf"
+],
+[
+"Achieving Hiding and Smart Anti-Jamming Communication: A Parallel DRL Approach against Moving Reactive Jammer",
+"arXiv:2502.02385",
+2025,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2502.02385"
+],
+[
+"PCA-Featured Transformer for Jamming Detection in 5G UAV Networks",
+"J. Viana, H. Farkhari, P. Sebastião, V. P. Gil Jimenez, L. Ho, arXiv:2412.15312",
+2024,
+"Preprint",
+"https://web3.arxiv.org/pdf/2412.15312"
+],
+[
+"Robust Low-Cost Drone Detection and Classification in Low SNR Environments",
+"arXiv:2406.18624",
+2024,
+"Preprint",
+"https://arxiv.org/html/2406.18624v1"
+],
+[
+"A Survey of Security in UAVs and FANETs: Issues, Threats, Analysis of Attacks, and Solutions",
+"arXiv:2306.14281",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2306.14281"
+],
+[
+"DRL-based anti-jamming against proactive jammers without pattern recognition",
+"arXiv:2307.06796",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2307.06796"
+],
+[
+"When Machine Learning Meets Spectrum Sharing Security: Methodologies and Challenges (sweeping-jammer WACR)",
+"arXiv:2201.04677",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2201.04677"
+],
+[
+"Detection and classification of GNSS jamming and sUAS RF signals with CNN transfer learning (PhD thesis)",
+"C. Swinney, University of Essex",
+2022,
+"Thesis",
+"https://repository.essex.ac.uk/34531/1/1900395_SWINNEY_Thesis_Submission.pdf"
+],
+[
+"Jamming Detection and Classification via Conventional ML and Deep Learning with Applications to UAVs (thesis)",
+"Y. Li, Purdue University",
+2021,
+"Thesis",
+"https://hammer.purdue.edu/articles/thesis/Jamming_Detection_and_Classification_via_Conventional_Machine_Learning_and_Deep_Learning_with_Applications_to_UAVs/17185796/1"
+],
+[
+"ETSI TR 103 665: Wide-band data systems in 2.4 GHz (frequency hopping devices)",
+"ETSI",
+2021,
+"Standard",
+"https://www.etsi.org/deliver/etsi_TR/103600_103699/103665/01.01.01_60/tr_103665v010101p.pdf"
+],
+[
+"ETSI EN 300 328 V2.2.2: Wideband data transmission in the 2.4 GHz band (FHSS adaptivity, DAA)",
+"ETSI",
+2019,
+"Standard",
+"https://www.etsi.org/deliver/etsi_en\\300300_300399\\300328\\02.02.02_60\\en_300328v020202p.pdf"
+],
+[
+"ETSI EN 300 328 V2.1.1 (2016-11)",
+"ETSI",
+2016,
+"Standard",
+"https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/158/en_5F00_300328v020101p.pdf"
+],
+[
+"Bluetooth Interference and Adaptive Frequency Hopping (examples)",
+"MathWorks",
+null,
+"Whitepaper",
+"https://www.mathworks.com/discovery/bluetooth-interference.html"
+],
+[
+"LoRa technology revolutionizing drone communications",
+"Semtech blog",
+null,
+"Whitepaper",
+"https://blog.semtech.com/lora-technology-revolutionizing-drone-communications"
+],
+[
+"CE regulations for SRDs in 2.4/5 GHz: adaptive FHSS using LBT and DAA (SWRA670A)",
+"Texas Instruments",
+null,
+"Whitepaper",
+"https://www.ti.com/document-viewer/lit/html/SWRA670A/GUID-4835B0E5-8F56-448D-954C-17B9724CACA6"
+],
+[
+"SX1280/SX1281 Long Range, Low Power, 2.4 GHz Transceiver datasheet",
+"Semtech (Rev 2.2)",
+2018,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/761/DS_SX1280-1_V2.2-1511144.pdf"
+],
+[
+"SX1280 product page (AN1200.44 Bluetooth immunity of LoRa at 2.4 GHz)",
+"Semtech",
+null,
+"Datasheet",
+"https://www.semtech.com/products/wireless-rf/lora-connect/sx1280"
+],
+[
+"US 12,461,538: sUAS detection and classification with multi-modal deep neural networks (spectrogram of hops)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12461538"
+],
+[
+"US 8,942,329: Fast and reliable channel classification in Bluetooth networks to detect and avoid 2.4 GHz interferers",
+"USPTO",
+2015,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8942329"
+],
+[
+"US 7,995,687: Fast and reliable channel classification algorithms in Bluetooth networks",
+"USPTO",
+2011,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7995687"
+],
+[
+"CA 2592105: Adaptive frequency hopping channel classification",
+"CIPO",
+2011,
+"Patent",
+"https://brevets-patents.ic.gc.ca/opic-cipo/cpd/eng/patent/2592105/summary.html"
+],
+[
+"US 2007/0183338: Detecting interference in a wireless system (Bluetooth AFH by PER)",
+"Google Patents",
+2007,
+"Patent",
+"https://patents.google.com/patent/US20070183338A1"
+],
+[
+"ExpressLRS: open-source long-range RC link (LoRa, FHSS seeded by binding phrase)",
+"ExpressLRS project, GitHub",
+null,
+"Software",
+"https://github.com/ExpressLRS/ExpressLRS"
+],
+[
+"How drones respond to signal loss (RTH, hover, land)",
+"Interesting Engineering",
+2026,
+"Article",
+"https://interestingengineering.com/ai-robotics/how-drones-respond-to-signal-loss"
+],
+[
+"When GPS Becomes Unreliable: Testing Autonomous Drone Resilience in Contested Environments",
+"Small Wars Journal",
+2026,
+"Article",
+"https://smallwarsjournal.com/2026/12/18/when-gps-becomes-unreliable-testing-autonomous-drone-resilience-and-mission-readiness-in-contested-environments/"
+],
+[
+"ExpressLRS: open-source low-latency long-range RC protocol",
+"Hackaday",
+2021,
+"Article",
+"https://hackaday.com/2021/01/19/expresslrs-open-source-low-latency-long-range-rc-protocol/"
+],
+[
+"ExpressLRS FAQ (hopping pattern, packet rates)",
+"expresslrs.org",
+null,
+"Article",
+"https://expresslrs.org/faq"
+],
+[
+"SX1280 FLRC-based open RC system with 82-channel FHSS",
+"hackaday.io project 171472",
+null,
+"Article",
+"https://hackaday.io/project/171472"
+]
+],
+"gaps": [
+[
+"Predicting the interferer's pattern",
+"Most hardware links (AFH, ELRS) only blacklist bad channels; DRL papers predict jammers in simulation.",
+"Lightweight predictor of sweep period/phase on an MCU, timed hops — your patent claim."
+],
+[
+"Real hardware evaluation",
+"Most anti-jamming DRL results are simulation-only.",
+"Shielded-box SDR interferer vs sub-GHz pair; packet delivery vs sweep speed."
+],
+[
+"Graceful degradation",
+"Failsafe is typically binary (link lost → RTH/hover).",
+"Link-quality-aware staged failsafe: reduce rate, widen hop set, then RTH."
+],
+[
+"MCU-scale learning",
+"DQN/transformer models are heavy.",
+"Table-based/HMM predictors that fit on a Cortex-M."
+],
+[
+"Regulatory compliance",
+"Adaptive hopping must still meet EN 300 328 / FCC hopping rules.",
+"Show the adaptive scheme stays within dwell-time and channel-count limits."
+]
+],
+"trends": [
+[
+"Intelligent anti-jamming agents",
+"Perception-decision-action frameworks (2025 survey).",
+"Frame your design in P-D-A terms."
+],
+[
+"DRL with spectrum prediction",
+"Faster convergence with auxiliary prediction (2025).",
+"Compare a simple predictor against DRL baselines."
+],
+[
+"Open-source RC links",
+"ExpressLRS on SX127x/SX1280; GNU Radio implementations (2025).",
+"Ready-made baseline to beat."
+],
+[
+"Spectrogram CNN jamming classification",
+"99%+ accuracy reported (2022).",
+"Classify interferer type before choosing a strategy."
+],
+[
+"Game-theoretic anti-jamming",
+"Stackelberg/Bayesian games for UAV channel selection.",
+"Theory section for the review paper."
+]
+]
+}
