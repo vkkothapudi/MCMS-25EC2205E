@@ -624,7 +624,7 @@ body.solo nav,body.solo .picker{display:none}
   let CVS={vals:{},photo:null,saved:0}, CVREG=null, cvTimer=null;
   const kindOf=n=>{const m=n.match(/_(Resume|CV|Cover_Letter|LOR_Draft|SOP|Motivation_Letter)\.docx$/);return m&&m[1];};
   function fieldPlan(o){
-    const man=o.fields||[]; const byK=Object.fromEntries(man.map(f=>[f.k,f])); const used=new Set(); const groups=[];
+    const man=(o.fields||[]).filter(f=>f.k!=='photo'); const byK=Object.fromEntries(man.map(f=>[f.k,f])); const used=new Set(); const groups=[];
     FG.forEach(([t,c,list])=>{const fs=[];list.forEach(([k,l])=>{ if(k==='pronoun'){ if(byK.pron_he){fs.push({k,label:l,docs:['LOR_Draft']});['pron_he','pron_his','pron_him'].forEach(x=>used.add(x));} return;}
       if(!byK[k]) return; used.add(k); let lab=l; if(k==='result1'||k==='result2'){const t2=o.outcomes[k==='result1'?0:1]; lab='Measured result for: '+(t2||'target');} fs.push({k,label:lab,docs:byK[k].docs});});
       if(fs.length) groups.push({t,c,fs});});
@@ -669,7 +669,7 @@ body.solo nav,body.solo .picker{display:none}
     const zip=await JSZip.loadAsync(ub(K[name])); let x=await zip.file('word/document.xml').async('string'); let photo=false;
     x=x.replace(/<w:sdt>([\s\S]*?)<\/w:sdt>/g,(m,inner)=>{ const tm=inner.match(/<w:tag w:val="([^"]*)"\/>/); if(!tm) return m; const [key,col]=tm[1].split('#');
       const run=(inner.match(/<w:sdtContent>([\s\S]*)<\/w:sdtContent>/)||[])[1]; if(!run) return m;
-      if(key==='photo'){ if(!CVS.photo) return m; photo=true; const w=CVS.photo.w,h=CVS.photo.h, bw=936000,bh=1188000, s2=Math.min(bw/w,bh/h), cx=Math.round(w*s2), cy=Math.round(h*s2);
+      if(key==='photo'){ return ''; photo=true; const w=CVS.photo.w,h=CVS.photo.h, bw=936000,bh=1188000, s2=Math.min(bw/w,bh/h), cx=Math.round(w*s2), cy=Math.round(h*s2);
         return `<w:r><w:drawing><wp:inline xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="4242" name="Photo"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="0" name="photo.jpeg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" r:embed="rIdStuPhoto"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`; }
       const v=cvVal(key); if(!v) return m;
       return run.replace(/<w:highlight [^>]*\/>/,'').replace(/<w:color w:val="1F2933"\/>/,col?`<w:color w:val="${col}"/>`:'').replace(/<w:t(?: [^>]*)?>[\s\S]*?<\/w:t>/,`<w:t xml:space="preserve">${xesc(v)}</w:t>`); });
@@ -696,7 +696,7 @@ body.solo nav,body.solo .picker{display:none}
     const sec=[...main.querySelectorAll('.sheet section')].find(s=>s.querySelector('h3')?.textContent.startsWith('Fill in once')); if(!sec) return;
     CVREG=o.reg; CVS={vals:{},photo:null,saved:0};
     const st=await cvLoad(o); if(st&&CVREG===o.reg) CVS=Object.assign({vals:{},photo:null,saved:0},st);
-    if(!CVS.vals.linkedin&&o.linkedin) CVS.vals.linkedin=o.linkedin; if(!CVS.photo&&o.photo_cv) CVS.photo=o.photo_cv;
+    if(!CVS.vals.linkedin&&o.linkedin) CVS.vals.linkedin=o.linkedin; CVS.photo=null;
     const saved=sec.querySelector('.saved'), msg=sec.querySelector('.fmsg'), pv=sec.querySelector('.pv'), pvb=sec.querySelector('.pvbody'), pvt=sec.querySelector('.pvt');
     const showSaved=()=>{ saved.textContent=CVS.saved?'Saved on this device · '+new Date(CVS.saved).toLocaleString([], {dateStyle:'medium',timeStyle:'short'}):'Not saved yet'; };
     const fill=()=>{ sec.querySelectorAll('[data-k]').forEach(el=>{ el.value=CVS.vals[el.dataset.k]||''; });
