@@ -1,0 +1,418 @@
+{
+"reg": "2500040130",
+"project": "RescueRadar: through-rubble breathing detector",
+"updated": "2026-12-21",
+"refs": [
+[
+"A Survey on Machine Learning Approaches for Vital Sign Monitoring Using Radar (2020–2025)",
+"M. H. Shirazi, S. Yongchareon, A. Singh, J. Ma, Measurement 117707",
+2025,
+"Journal",
+"https://openrepository.aut.ac.nz/bitstreams/5a1a42b4-4639-4836-895e-d73cdfc0408c/download"
+],
+[
+"Contactless vital sign monitoring systems: a comprehensive survey",
+"Sensors & Diagnostics 3:1085–1118",
+2024,
+"Journal",
+"https://pubs.rsc.org/en/content/articlehtml/2024/sd/d4sd00073k"
+],
+[
+"Frequency comb continuous wave bioradar for detecting breathing of trapped survivors",
+"Sensors (PMC9921065)",
+2023,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC9921065"
+],
+[
+"Non-intrusive Human Vital Sign Detection Using mmWave Sensing Technologies: A Review",
+"Y. Wu, H. Ni, C. Mao, J. Han, W. Xu, ACM Trans. Sensor Networks",
+2023,
+"Journal",
+"https://cse.buffalo.edu/~wenyaoxu/papers/journal/xu-tosn2023.pdf"
+],
+[
+"A Non-Contact Detection Method for Multi-Person Vital Signs Based on IR-UWB Radar",
+"X. Dang, J. Zhang, Z. Hao, Sensors 22:6116",
+2022,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9412557/"
+],
+[
+"Multi-target vital signs detection with FMCW radar",
+"EURASIP J. Adv. Signal Process. (DOI 10.1186/s13634-021-00812-9)",
+2021,
+"Journal",
+"https://link.springer.com/article/10.1186/s13634-021-00812-9"
+],
+[
+"Separating multipath and multiple individuals for contactless vital signs and localization with FMCW radar",
+"TU Delft, IEEE Trans. Biomedical Engineering",
+2021,
+"Journal",
+"https://sps.ewi.tudelft.nl/pubs/aj21bme.pdf"
+],
+[
+"A Method for Reducing Timing Jitter's Impact in Through-Wall Human Detection by UWB Impulse Radar",
+"Remote Sensing 13(18):3577",
+2021,
+"Journal",
+"https://www.mdpi.com/2072-4292/13/18/3577"
+],
+[
+"A Survey on Vital Signs Detection Using Radar Techniques and Processing with FPGA Implementation",
+"A. B. Obadi, P. J. Soh et al., KU Leuven",
+2021,
+"Journal",
+"https://lirias.kuleuven.be/retrieve/612149"
+],
+[
+"Adaptive Separation of Respiratory and Heartbeat Signals among Multiple People Based on Empirical Wavelet Transform Using UWB Radar",
+"M. He, Y. Nian, L. Xu, L. Qiao, W. Wang, Sensors 20(17):4913",
+2020,
+"Journal",
+"https://www.mdpi.com/1424-8220/20/17/4913/htm"
+],
+[
+"Human Vital Signs Detection Methods and Potential Using Radars: A Review",
+"Sensors 20(5):1454",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7085680"
+],
+[
+"Doppler radar sensors for finding survivors under debris or behind walls: a survey",
+"Sensors (PMC6650952)",
+2019,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC6650952"
+],
+[
+"Review: Doppler radar for alive person detection under rubble (author copy)",
+"V. Nguyen et al., University of New England",
+2019,
+"Journal",
+"https://rune.une.edu.au/web/bitstream/1959.11/62988/1/openpublished/ReviewHang2019JournalArticle.pdf"
+],
+[
+"Clutter Elimination and Harmonic Suppression of Non-Stationary Life Signs for Long-Range and Through-Wall Human Detection (SKA-WFT)",
+"S. Yang, H. Qin, X. Liang, T. A. Gulliver, Sensors",
+2019,
+"Journal",
+"https://dspace.library.uvic.ca/bitstreams/26ebb7df-4e2e-4b7d-a1d4-e89a4d48e760/download"
+],
+[
+"Random-Noise Denoising and Clutter Elimination of Human Respiration Movements Using Wavelet Transform (UWB through-wall)",
+"Sensors 19 (PMC6338991)",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6338991/"
+],
+[
+"Through-Wall Multiple Targets Vital Signs Tracking Based on VMD Algorithm",
+"Sensors (PMC5017458)",
+2016,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5017458/"
+],
+[
+"Techniques for Clutter Suppression in the Presence of Body Movements during Respiratory Detection through UWB Radars",
+"A. Lazaro, D. Girbau, R. Villarino, Sensors 14:2595",
+2014,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958278/"
+],
+[
+"Techniques for clutter suppression in UWB respiration detection (full text)",
+"Sensors (PMC3958278)",
+2014,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3958278"
+],
+[
+"Sense through wall human detection using UWB radar (SVD clutter reduction)",
+"S. Singh, Q. Liang, D. Chen, L. Sheng, EURASIP J. Wireless Commun. Netw. 2011:20",
+2011,
+"Journal",
+"https://link.springer.com/content/pdf/10.1186/1687-1499-2011-20.pdf"
+],
+[
+"Experimental Evaluation of Through-Wall Detection Using an UWB Radar (Novelda chipsets)",
+"J. Microwaves, Optoelectronics and Electromagnetic Applications",
+null,
+"Journal",
+"https://www.scielo.br/j/jmoea/a/tTXJgVgHPPLctXdxnMfwrCB/"
+],
+[
+"UWB radar for human being detection (collapsed buildings)",
+"A. G. Yarovoy, L. P. Ligthart, J. Matuzas, B. Levitas, TU Delft / GeoZondas",
+2006,
+"Conference",
+"https://repository.tudelft.nl/file/File_d18d2a91-3091-4fd2-9c16-8c56ca431293"
+],
+[
+"An Overview of Algorithms for Contactless Cardiac Feature Extraction from Radar Signals",
+"arXiv:2508.02122",
+2025,
+"Preprint",
+"https://arxiv.org/html/2508.02122v1"
+],
+[
+"Simultaneous Monitoring of Multiple People's Vital Sign Leveraging a Single Phased-MIMO Radar",
+"arXiv:2110.08401",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2110.08401"
+],
+[
+"Range-Max Enhanced UWB Micro-Doppler Signatures of Behind-Wall Indoor Human Activities",
+"arXiv:2001.10449",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2001.10449"
+],
+[
+"Microwave UWB sensors for detection of human beings beneath rubble (PhD thesis)",
+"TU Ilmenau",
+2017,
+"Thesis",
+"https://db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00041155/ilm1-2017000737.pdf"
+],
+[
+"Radar-based trapped-victim detection with UWB technology (thesis)",
+"TU Delft",
+null,
+"Thesis",
+"https://repository.tudelft.nl/file/File_a4430205-43b8-4d2b-883f-8dec427cae6d"
+],
+[
+"Signal Processing of UWB Radar Signals for Human Detection Behind Walls (PhD; two-target discrimination)",
+"M. H. E. Mabrouk, University of Ottawa",
+null,
+"Thesis",
+"https://ruor.uottawa.ca/bitstreams/650cf04d-f55b-4b2d-b99c-6f6b114fc7b8/download"
+],
+[
+"Breathing detection of concealed targets with CW and UWB radar (PhD abstract)",
+"A. De Leo, Università Politecnica delle Marche",
+null,
+"Thesis",
+"https://www.ingegneria.univpm.it/sites/www.ingegneria.univpm.it/files/ingegneria/Abstract PhD Theses/PhD_XII/De%20Leo%20Alfredo.pdf"
+],
+[
+"UWB radar for detection and localization of trapped people (RADIOTECT, InTech chapter)",
+"InTech book chapter",
+2010,
+"Book",
+"https://core.ac.uk/download/322391407.pdf"
+],
+[
+"NDRF qualitative requirements: Life Detector Type II",
+"National Disaster Response Force, India",
+null,
+"Standard",
+"https://www.ndrf.gov.in/sites/default/files/LIFE%20DETECTOR%20TYPE%20II.pdf"
+],
+[
+"NDRF qualitative requirements: Life Detector Type III (target tracking)",
+"NDRF",
+null,
+"Standard",
+"https://ndrf.gov.in/sites/default/files/63%20LIFE%20DETECTOR%20TYPE-%20III.pdf"
+],
+[
+"NDRF GeM bid 2024 for 32 Victim Location Equipment and Breaching Systems",
+"NDRF",
+2024,
+"Report",
+"https://www.ndrf.gov.in/sites/default/files/GEM%20Bid%20No%202024%20B5321874%20for%2032%20Victim%20Location%20Equipment%20and%20Breaching%20System.pdf"
+],
+[
+"Portable Signs of Life Identifier: market survey (Xaver 100 etc.)",
+"US DHS / DTIC AD1155018",
+2019,
+"Report",
+"https://apps.dtic.mil/sti/trecms/pdf/AD1155018.pdf"
+],
+[
+"FINDER radar device detects heartbeats trapped under wreckage",
+"NASA Spinoff",
+2018,
+"Report",
+"https://spinoff.nasa.gov/node/10982"
+],
+[
+"Through-the-wall sensors for law enforcement: market survey (Xaver, Eagle, FCC-certified UWB)",
+"NIJ / NLECTC (OJP 240729)",
+2012,
+"Report",
+"https://ojp.gov/pdffiles1/nij/nlectc/240729.pdf"
+],
+[
+"NDRF GeM bid for 8 Rescue Radars",
+"NDRF",
+null,
+"Report",
+"https://www.ndrf.gov.in/sites/default/files/GeM%20Bid%20No.%207641442%20for%208%20Nos%20Rescue%20Radar.pdf"
+],
+[
+"NDRF Expression of Interest for CSSR equipment (Life Detector Type II, Victim Locating Camera)",
+"NDRF",
+null,
+"Report",
+"https://www.ndrf.gov.in/sites/default/files/Expression%20of%20Interest%20%28EoI%29%20of%2013%20Nos%20NDRF%20Equipment-542.pdf"
+],
+[
+"Rescue Radar: GPR-based search for buried survivors",
+"Sensors & Software",
+null,
+"Datasheet",
+"https://www.sensoft.ca/products/rescue-radar"
+],
+[
+"US 10,401,479: Remote sensing of human breathing at a distance (SVD clutter suppression)",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10401479"
+],
+[
+"From the battlefield to the disaster zone: Camero-Tech UWB life detection",
+"SecurityInfoWatch",
+2022,
+"Article",
+"https://www.securityinfowatch.com/alarms-monitoring/alarm-systems-intrusion-detection/sensors-detectors-miscellaneous/article/21271664/from-the-battlefield-to-the-disaster-zone"
+],
+[
+"DHS and NASA technology helps save four in Nepal earthquake disaster",
+"NASA JPL",
+2015,
+"Article",
+"https://www.jpl.nasa.gov/news/dhs-and-nasa-technology-helps-save-four-in-nepal-earthquake-disaster/"
+],
+[
+"DHS Successfully Transitions Search and Rescue Tool That Pinpoints Buried Victims",
+"NASA JPL",
+2015,
+"Article",
+"https://www.jpl.nasa.gov/news/dhs-successfully-transitions-search-and-rescue-tool-that-pinpoints-buried-victims/"
+],
+[
+"FINDER Successful, Saves Lives",
+"US DHS S&T",
+2015,
+"Article",
+"https://dhs.gov/archive/science-and-technology/news/2015/05/06/finder-successful-saves-lives"
+],
+[
+"NASA Technology Finds Nepal Survivors by Their Heartbeats",
+"National Geographic",
+2015,
+"Article",
+"https://www.nationalgeographic.com/science/article/150507-nasa-finder-nepal-earthquake-survivors-rescue-technology"
+],
+[
+"NASA Technology Finds Nepal Survivors (PopSci coverage of FINDER)",
+"Popular Science",
+2015,
+"Article",
+"https://www.popsci.com/nasa-built-radar-saves-four-men-trapped-under-rubble-nepal/"
+],
+[
+"Nepal earthquake: how NASA technology found buried victims",
+"NBC News",
+2015,
+"Article",
+"https://www.nbcnews.com/storyline/nepal-earthquake/nepal-earthquake-how-nasa-technology-found-buried-victims-n355571"
+],
+[
+"Hi-tech equipment drives NDRF's rescue work (Advanced Life Detector)",
+"Business Standard (PTI)",
+2014,
+"Article",
+"https://www.business-standard.com/article/pti-stories/hi-tech-equipment-drives-ndrf-s-rescue-work-114070200959_1.html"
+],
+[
+"New Technology Can Detect Heartbeats in Rubble (FINDER)",
+"NASA JPL",
+2013,
+"Article",
+"https://www.jpl.nasa.gov/news/new-technology-can-detect-heartbeats-in-rubble/"
+],
+[
+"NASA and Homeland Security Test Radar for Locating Disaster Victims",
+"NASA",
+2013,
+"Article",
+"https://www.nasa.gov/press/2013/september/nasa-and-homeland-security-test-radar-for-locating-disaster-victims/"
+],
+[
+"FINDER: Radar for Locating Disaster Victims (video)",
+"NASA JPL",
+null,
+"Article",
+"https://www.jpl.nasa.gov/videos/finder-radar-for-locating-disaster-victims/"
+],
+[
+"UWB radar complements rescue dogs to locate survivors (LifeLocator history)",
+"T. Timperman, GSSI (NASTT)",
+null,
+"Article",
+"https://nastt.org/?p=4905"
+]
+],
+"gaps": [
+[
+"Two survivors close together",
+"Multi-person separation (EWT, VMD, MIMO FMCW) is shown in rooms or through one wall, rarely in layered rubble.",
+"Separate two breathing rates in rubble at the same range (patent claim)."
+],
+[
+"Cost and availability in India",
+"NDRF buys imported life detectors through GeM tenders; FINDER/Xaver/LifeLocator are expensive.",
+"A Raspberry Pi + UWB/FMCW module radar for state disaster forces."
+],
+[
+"Layered rubble channel",
+"Most papers use brick or concrete walls; real rubble has air gaps and rebar.",
+"Characterise brick+concrete layers with depth; publish dataset."
+],
+[
+"Depth vs material",
+"FINDER claims depth figures; independent low-cost measurements are scarce.",
+"Report detection depth per material."
+],
+[
+"Clutter from rescuers",
+"Moving rescuers and machinery cause false alarms (noted for FINDER).",
+"Add rescuer-motion rejection."
+]
+],
+"trends": [
+[
+"ML for radar vital signs",
+"Systematic survey 2020–2025.",
+"Use as review baseline."
+],
+[
+"mmWave/FMCW sensing",
+"Single-chip 60–77 GHz radars (2020s).",
+"Compare with lower-frequency UWB for penetration."
+],
+[
+"Multi-person separation",
+"EWT, VMD, MIMO beam methods (2016–2022).",
+"Algorithms to build on."
+],
+[
+"Field-proven SAR radars",
+"FINDER Nepal 2015; NDRF procurement 2024.",
+"Application and impact."
+],
+[
+"Clutter suppression",
+"SVD, wavelets, spectral kurtosis (2011–2021).",
+"Core signal chain."
+]
+]
+}

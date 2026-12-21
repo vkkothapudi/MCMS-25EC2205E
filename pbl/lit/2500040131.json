@@ -1,0 +1,425 @@
+{
+"reg": "2500040131",
+"project": "PocketEye: phone-based eye-diagram analyser",
+"updated": "2026-12-21",
+"refs": [
+[
+"Blind Carrier and Noise Power and Roll-Off Factor Estimation for PCMA Signals (neural network roll-off classifier)",
+"A. Feder et al., IEEE Access (DOI 10.1109/ACCESS.2025.3552186)",
+2025,
+"Journal",
+"https://publikationen.bibliothek.kit.edu/1000188823/171086281"
+],
+[
+"Portable smart digital oscilloscope for TVET electronics labs (Raspberry Pi Pico + Scoppy)",
+"Politeknik journal (PMJSSH)",
+2025,
+"Journal",
+"https://app.mypolycc.edu.my/journal/PMJSSH/article/download/857/479/3865"
+],
+[
+"Microcontroller-Based Electronic Laboratory Measurement Device for Distance Education (two-channel USB oscilloscope)",
+"V. Smolaninovs, M. Terauds, Electronics 14(3):438",
+2025,
+"Journal",
+"https://mdpi.com/2079-9292/14/3/438"
+],
+[
+"Deep learning in modulation recognition: a summary",
+"Wireless Personal Communications",
+2023,
+"Journal",
+"https://link.springer.com/article/10.1007/s11277-023-10826-1"
+],
+[
+"Blind symbol-rate estimation for short bursty communications: cyclostationary method with bias removal (CS-BR)",
+"NTU Singapore journal article",
+2022,
+"Journal",
+"https://libmast.utm.my/Record/ntu-10356%2F163815/Description"
+],
+[
+"Deep Learning Based Automatic Modulation Recognition: Models, Datasets, and Challenges",
+"F. Zhang, C. Luo et al., arXiv:2207.09647 (Digital Signal Processing)",
+2022,
+"Journal",
+"https://arxiv.org/pdf/2207.09647"
+],
+[
+"Automatic Modulation Classification: A Deep Architecture Survey",
+"T. Huynh-The et al., IEEE Access 9:142950–142971",
+2021,
+"Journal",
+"https://doaj.org/article/0b9d2d15769d42f2824aae5363f178de"
+],
+[
+"Machine Learning Based Automatic Modulation Recognition for Wireless Communications: A Comprehensive Survey",
+"B. Jdid et al., IEEE Access 9:57851–57873",
+2021,
+"Journal",
+"https://www.academia.edu/67483956/Machine_Learning_Based_Automatic_Modulation_Recognition_for_Wireless_Communications_A_Comprehensive_Survey"
+],
+[
+"Portable Intelligent Oscilloscope Based on Innovative Education (Arduino + Android + Bluetooth)",
+"Journal of Education and Training Studies 8(2)",
+2020,
+"Journal",
+"https://core.ac.uk/download/270225402.pdf"
+],
+[
+"Blind roll-off estimation for digital transmissions (with Cramér–Rao bound)",
+"N. Thomas, J.-Y. Tourneret, E. Bourret, Signal Processing",
+2017,
+"Journal",
+"https://perso.tesa.prd.fr/jyt/publis_fichiers/Thomas2017.pdf"
+],
+[
+"Blind roll-off estimation for digital transmissions (HAL record)",
+"N. Thomas et al.",
+2017,
+"Journal",
+"https://hal.archives-ouvertes.fr/hal-01436502"
+],
+[
+"Blind carrier frequency and symbol rate estimation with second-order cyclostationary features",
+"Wright State University",
+2012,
+"Journal",
+"https://corescholar.libraries.wright.edu/ee/120"
+],
+[
+"Joint Blind Symbol Rate Estimation and Data Symbol Detection for Linearly Modulated Signals (EM algorithm)",
+"S. Park, E. Serpedin, K. Qaraqe, J. Commun. Software and Systems 5(3)",
+2009,
+"Journal",
+"https://hrcak.srce.hr/180467"
+],
+[
+"Asymptotic analysis of blind cyclic correlation-based symbol-rate estimators",
+"P. Ciblat, P. Loubaton, E. Serpedin, G. B. Giannakis, IEEE Trans. Information Theory",
+2002,
+"Journal",
+"https://experts.umn.edu/en/publications/asymptotic-analysis-of-blind-cyclic-correlation-based-symbol-rate/"
+],
+[
+"A Blind Roll-off Factor Estimation Method for Wireless Signal Identification",
+"ACM conference (DOI 10.1145/3606843.3606846)",
+2023,
+"Conference",
+"https://unpaywall.org/10.1145%2F3606843.3606846"
+],
+[
+"Symbol Rate Estimation Based on Deep Learning (satellite signals)",
+"IEEE ICCT",
+2023,
+"Conference",
+"https://www.aminer.cn/pub/65cbb96e939a5f40823f88b4/symbol-rate-estimation-based-on-deep-learning"
+],
+[
+"Blind Symbol Rate Estimation Using Wavelet Transform and Deep Learning for FSK Signals",
+"IEEE ATC",
+2022,
+"Conference",
+"https://www.aminer.org/pub/638a479c90e50fcafd71fa4f/blind-symbol-rate-estimation-using-wavelet-transform-and-deep-learning-for-fsk"
+],
+[
+"Eye Diagram Analysis with Deep Neural Networks for Signal Integrity Applications",
+"IEEE conference (IEEE Xplore 10013173)",
+2022,
+"Conference",
+"https://ieeexplore.ieee.org/document/10013173"
+],
+[
+"High-Speed Channel Modeling with Deep Neural Network for Signal Integrity Analysis",
+"Google Research",
+2017,
+"Conference",
+"https://research.google.com/pubs/pub46433.html"
+],
+[
+"TouchScope: tablet-based hybrid oscilloscope interface for novices",
+"TU Munich",
+2017,
+"Conference",
+"https://www.campar.in.tum.de/pub/heinz2017touchscope/heinz2017touchscope.pdf"
+],
+[
+"Asymptotic Analysis of Blind Cyclic Correlation Based Symbol Rate Estimation (EUSIPCO 2000)",
+"P. Ciblat et al. (Zenodo copy)",
+2015,
+"Conference",
+"https://zenodo.org/records/37506"
+],
+[
+"Affordable USB OTG digital oscilloscope (STM Discovery + Android)",
+"University of Ljubljana, ERK conference",
+2014,
+"Conference",
+"https://erk.fe.uni-lj.si/2014/blatnik(nizkocenovni)p.pdf"
+],
+[
+"Blind Roll-Off Factor and Symbol Rate Estimation Using IFFT and Least Squares Estimator",
+"H. Xu, Y. Zhou, Z. Huang",
+null,
+"Conference",
+"https://search.isc.ac/inventory/49/3490729.htm"
+],
+[
+"Periodic Variation Method for Blind Symbol Rate Estimation",
+"A. Güner and I. Kaya, Karadeniz Technical University",
+null,
+"Conference",
+"https://www.emo.org.tr/ekler/6c15fcf1bd5b43e_ek.pdf"
+],
+[
+"AI/ML-Based Automatic Modulation Recognition: Recent Trends and Future Possibilities",
+"E. Jafarigol et al., arXiv:2502.05315",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2502.05315"
+],
+[
+"Revolution of Wireless Signal Recognition for 6G: Recent Advances, Challenges and Future Directions",
+"arXiv:2503.08091",
+2025,
+"Preprint",
+"https://arxiv.org/html/2503.08091v1"
+],
+[
+"Automatic Modulation Classification with Deep Neural Networks (RadioML 2018.01A)",
+"arXiv:2301.11773",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2301.11773"
+],
+[
+"Signal Processing Based Deep Learning for Blind Symbol Decoding and Modulation Classification",
+"arXiv:2106.10543",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2106.10543"
+],
+[
+"A Family of Blind Symbol Rate Estimators using Zero Crossing Detection over Unknown Multipath Fading Channels (roll-off insensitive)",
+"M. Elgenedy and A. Elezabi, arXiv:2001.01692",
+2020,
+"Preprint",
+"https://arxiv.org/abs/2001.01692v2"
+],
+[
+"Deep Learning based Blind Symbol Packing Ratio Estimation for Faster-than-Nyquist Signaling",
+"arXiv:1907.05606",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1907.05606"
+],
+[
+"Smartphone as an oscilloscope in physics teaching (book chapter)",
+"Springer",
+2022,
+"Book",
+"https://link.springer.com/chapter/10.1007/978-3-030-94044-7_58"
+],
+[
+"PC, Tablet & Phone-Based Mobile Instrumentation for Education (Mobile Studio)",
+"K. Connor, Rensselaer Polytechnic Institute",
+null,
+"Report",
+"https://hibp.ecse.rpi.edu/~connor/Mobile%20Studio/"
+],
+[
+"Personal oscilloscope (ESP32-S3 + AD7276, Android app, 1.16 MSPS)",
+"Technion Digital Lab project",
+null,
+"Report",
+"https://diglab.technion.ac.il/?p=4345"
+],
+[
+"Jitter Measurements on Long Patterns Using 86100DU-401 Advanced Waveform Analysis (5991-1284EN)",
+"Keysight",
+2014,
+"Whitepaper",
+"https://xdevs.com/doc/HP_Agilent_Keysight/Jitter%20Measurements%20on%20Long%20Patterns%20Using%2086100DU-401%20Advanced%20Waveform%20Analysis%20-%20Application%20Note%205991-1284EN%20c20141002%20%5B22%5D.pdf"
+],
+[
+"Anatomy of an Eye Diagram (application note)",
+"Tektronix",
+null,
+"Whitepaper",
+"https://www.montana.edu/aolson/eele445/homework_labs/Tektronix_eyediagram.pdf"
+],
+[
+"Understanding Eye Pattern Measurements (application note)",
+"Anritsu",
+null,
+"Whitepaper",
+"https://rintintin.colorado.edu/~gifford/5830-AWL/Anritsu%20Eye%20Diagram.pdf"
+],
+[
+"FlexRay Physical Layer Eye-diagram Mask Testing (5990-4923)",
+"Keysight",
+null,
+"Whitepaper",
+"https://www.keysight.com/dk/en/assets/7018-02363/application-notes/5990-4923.pdf"
+],
+[
+"Performing MIL-STD 1553 Eye-diagram Mask Testing (5990-9324)",
+"Keysight",
+null,
+"Whitepaper",
+"https://www.keysight.com/at/de/assets/7018-03212/application-notes/5990-9324.pdf"
+],
+[
+"Performing Eye Diagram Measurements (E5071C TDR option: jitter RMS/p-p, crossing %)",
+"Keysight help",
+null,
+"Whitepaper",
+"https://helpfiles.keysight.com/csg/e5071c/measurement_with_options/enhanced_time_domain_analysis/eye_diagram_and_mask_test/performing_eye_diagram_measurements.htm"
+],
+[
+"Performing Eye Diagram Measurements (E5080B: opening factor, SNR)",
+"Keysight help",
+null,
+"Whitepaper",
+"https://helpfiles.keysight.com/csg/e5080b/Applications/Enhanced_Time_Domain_Analysis/Eye_Diagram_and_Mask_Test/Performing_Eye_Diagram_Measurements.htm"
+],
+[
+"Analog Discovery 3 Datasheet (125 MS/s USB oscilloscope + AWG)",
+"Digilent",
+2025,
+"Datasheet",
+"https://www.datatec.eu/media/17/0a/18/1751457688/Digilent-410-415-DB-1_DE.pdf"
+],
+[
+"PicoScope 2000 Series datasheet (mask limit testing, USB powered, from US$115)",
+"Pico Technology",
+null,
+"Datasheet",
+"https://erickson.academic.wlu.edu/files/courses_2022/circuits_f2022/labs/picoscope-2000-series-data-sheet.pdf"
+],
+[
+"PicoScope 2000 Series product page",
+"Pico Technology",
+null,
+"Datasheet",
+"https://picotech.com/A1165"
+],
+[
+"Analog Discovery 3 infosheet",
+"Digilent",
+null,
+"Datasheet",
+"https://studica.com/images/uploaded/Resources/Digilent/Analog Discovery 3 Infosheet.pdf"
+],
+[
+"US 11,451,304: Blind estimation of residual chromatic dispersion and CFO (roll-off αTX/αRX)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11451304"
+],
+[
+"US 11,190,277: Blind estimation of residual chromatic dispersion and carrier frequency offset (raised-cosine envelope)",
+"USPTO",
+2021,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11190277"
+],
+[
+"US 9,906,307: Characterizing chromatic dispersion; raised-cosine roll-off and timing error detector",
+"USPTO",
+2018,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9906307"
+],
+[
+"Flea-Scope for Education: $18 open-source 18 MSPS USB oscilloscope",
+"R. Testardi",
+null,
+"Software",
+"https://rtestardi.github.io/usbte/schools.pdf"
+],
+[
+"Scoppy: Raspberry Pi Pico oscilloscope with Android app",
+"fhdm-dev (GitHub)",
+null,
+"Software",
+"https://github.com/fhdm-dev/scoppy"
+],
+[
+"Analog Discovery multi-function instruments with MATLAB",
+"MathWorks",
+null,
+"Software",
+"https://in.mathworks.com/products/connections/product_detail/analog-discovery.html"
+],
+[
+"PicoScope oscilloscopes with MATLAB Instrument Control Toolbox",
+"MathWorks",
+null,
+"Software",
+"https://it.mathworks.com/products/connections/product_detail/picoscope.html"
+],
+[
+"Equations for the Raised Cosine and Square-Root Raised Cosine Shapes",
+"Purdue ECE 538 notes",
+null,
+"Article",
+"https://engineering.purdue.edu/%7Eee538/SquareRootRaisedCosine.pdf"
+]
+],
+"gaps": [
+[
+"Self-configuring eye analyser",
+"Blind symbol-rate and roll-off estimators exist (2002–2025) but are used in spectrum monitoring/SIGINT, not built into low-cost scopes.",
+"Auto-set the eye display from blind estimates (patent claim)."
+],
+[
+"Low-cost scopes lack eye/jitter",
+"Scoppy, Flea-Scope, ESP32 scopes, phone scopes show waveforms only; PicoScope has mask tests but costs more.",
+"Add eye, jitter and mask tests to a phone-based instrument."
+],
+[
+"Validation",
+"Few low-cost instruments are benchmarked against a reference scope on eye metrics.",
+"Report error of eye height/width/jitter vs a lab oscilloscope."
+],
+[
+"Short captures",
+"Cyclostationary estimators need long records; dongle memory is small.",
+"Study accuracy vs record length (CS-BR ideas)."
+],
+[
+"Indian labs",
+"No published low-cost eye analyser for Indian college labs found.",
+"Field-test in KL University labs."
+]
+],
+"trends": [
+[
+"Deep-learning signal recognition",
+"AMR surveys 2021–2025; RadioML datasets.",
+"Optionally classify modulation too."
+],
+[
+"Blind parameter estimation",
+"Roll-off estimators 2017–2025 (incl. neural classifiers).",
+"Core of the product."
+],
+[
+"Open low-cost instruments",
+"Pico-based Scoppy, Flea-Scope, Technion Miniscope (2020s).",
+"Hardware baseline."
+],
+[
+"Remote/distance labs",
+"Microcontroller lab devices for distance education (2025).",
+"Education market."
+],
+[
+"ML for eye diagrams",
+"DNN eye prediction/recognition (2017–2022).",
+"Automatic mask/impairment labelling."
+]
+]
+}

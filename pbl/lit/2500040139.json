@@ -1,0 +1,432 @@
+{
+"reg": "2500040139",
+"project": "SolarPLC: equalised powerline link for microgrids",
+"updated": "2026-12-21",
+"refs": [
+[
+"EMC proposals for DC microgrids (9–500 kHz) enabling arc detection and NB-PLC",
+"Electronics 12(14):3122",
+2023,
+"Journal",
+"https://www.mdpi.com/2079-9292/12/14/3122"
+],
+[
+"Smart-meter selection and implementation for a mini-grid company in Jharkhand, India",
+"Energies 16(17):6112",
+2023,
+"Journal",
+"https://www.mdpi.com/1996-1073/16/17/6112"
+],
+[
+"Bidirectional DC–AC converter-based communication solution for microgrid (switching-frequency FSK)",
+"Power Electronics and Drives",
+2020,
+"Journal",
+"https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-3d493b8c-ebbf-4cf6-a82f-c58e34e92b0a/c/13_Zhang_Bidirectional_PED_2020_5.pdf"
+],
+[
+"Narrowband PLC research experience and applications review (UNB, NB, BPL; PRIME, G3)",
+"Universidad Pontificia Comillas (IIT-19-075A)",
+2019,
+"Journal",
+"https://repositorio.comillas.edu/jspui/bitstream/11531/43578/1/IIT-19-075A.pdf"
+],
+[
+"Enhanced Performance of Narrowband PLC using Recursive Least Squares Filter",
+"B. Rajkumarsingh, D. Seegoolam, J. Telecommunication, Electronic and Computer Engineering 11(4)",
+2019,
+"Journal",
+"https://core.ac.uk/download/270215447.pdf"
+],
+[
+"A novel PLC method for PV dc-dc power optimizers (DPSK in converter control loop)",
+"IEEE Trans. Industrial Electronics (Aston eprint)",
+2018,
+"Journal",
+"https://publications.aston.ac.uk/id/eprint/33534/1/08365138.pdf"
+],
+[
+"Investigation of Narrow-Band PLC Communication System Performance in Rural Distribution Grids",
+"Elektronika ir Elektrotechnika 24(1)",
+2018,
+"Journal",
+"https://eejournal.ktu.lt/index.php/elt/article/view/20149/14303"
+],
+[
+"State-of-the-art in Power Line Communications: from the Applications to the Medium",
+"C. Cano, A. Pittolo, D. Malone, L. Lampe, A. M. Tonello, A. Dabak, IEEE JSAC",
+2016,
+"Journal",
+"https://arxiv.org/pdf/1602.09019.pdf"
+],
+[
+"Study of unwanted emissions from DERs on NB-PLC (PRIME) in a real microgrid",
+"Universidad de Valladolid / Energies 9(12):1007",
+2016,
+"Journal",
+"https://uvadoc.uva.es/bitstream/handle/10324/57655/Study-unwanted-emissions.pdf?sequence=1"
+],
+[
+"A New Methodology for Network Scale Simulation of Emerging PLC Standards (PRIME, G3 on MV)",
+"S. Robson, A. Haddad, H. Griffiths, IEEE Trans. Power Delivery",
+2016,
+"Journal",
+"https://orca.cardiff.ac.uk/95823/8/07564409.pdf"
+],
+[
+"Time-Frequency Modulation Diversity To Combat Periodic Impulsive Noise in Narrowband Powerline Communications",
+"J. Lin, T. Pande, I. H. Kim, A. Batra, B. L. Evans, IEEE Trans. Communications",
+2015,
+"Journal",
+"https://users.ece.utexas.edu/~bevans/papers/2015/PLCtransceiver/timeFreqModPLCIEEETransCommDraft.pdf"
+],
+[
+"Adaptive Equalizer for Digital Power Line Carrier Systems (LMS taps and step size)",
+"IEEJ Trans. Electronics, Information and Systems 134(2):258",
+2014,
+"Journal",
+"https://www.jstage.jst.go.jp/article/ieejeiss/134/2/134_258/_article/-char/en"
+],
+[
+"Impulsive Noise Mitigation in Powerline Communications Using Sparse Bayesian Learning",
+"J. Lin, M. Nassar, B. L. Evans, IEEE JSAC",
+2013,
+"Journal",
+"https://users.ece.utexas.edu/~bevans/papers/2013/PLCnoise/PLCNoiseMitigationIEEEJSACSubmitted.pdf"
+],
+[
+"Performance evaluation of two narrowband PLC systems: PRIME and G3",
+"J. Matanza, S. Alexandres, C. Rodríguez-Morcillo, Computer Standards & Interfaces 36(1):198–208",
+2013,
+"Journal",
+"https://iit.comillas.edu/publicacion/revista/en/716/Performance evaluation of two narrowband PLC systems: PRIME and G3"
+],
+[
+"Local Utility Powerline Communications in the 3–500 kHz Band: Channel Impairments, Noise, and Standards",
+"M. Nassar, J. Lin, Y. Mortazavi, A. Dabak, I. H. Kim, B. L. Evans, IEEE Signal Processing Magazine",
+2012,
+"Journal",
+"https://users.ece.utexas.edu/~bevans/papers/2012/powerline/powerlineCommNoiseIEEESPMDraft.pdf"
+],
+[
+"For the Grid and Through the Grid: The Role of Power Line Communications in the Smart Grid",
+"S. Galli, A. Scaglione, Z. Wang, Proceedings of the IEEE 99(6):998–1027",
+2011,
+"Journal",
+"https://arxiv.org/pdf/1010.1973.pdf"
+],
+[
+"Non-intentional emissions (impulsive, switching harmonics) and NB-PLC smart metering",
+"journal article (CORE)",
+null,
+"Journal",
+"https://core.ac.uk/download/161376948.pdf"
+],
+[
+"Comparison of convergence and BER of LMS, RLS and NLMS in broadband PLC systems",
+"International Journal of Science and Research",
+null,
+"Journal",
+"https://repository.udom.ac.tz/items/1b6177d1-dc04-4a77-99a0-582b9c9f18ec"
+],
+[
+"NB-PLC channel: estimation of periodic impulsive noise parameters and mitigation techniques",
+"European Commission JRC (JRC107795)",
+2017,
+"Conference",
+"https://publications.jrc.ec.europa.eu/repository/handle/JRC107795"
+],
+[
+"Performance evaluation of multi-carrier PLC systems in real conditions for smart grid NANs (PRIME vs G3)",
+"IEEE ICUMT (DOI 10.1109/ICUMT.2017.8255157)",
+2017,
+"Conference",
+"https://unpaywall.org/10.1109%2FICUMT.2017.8255157"
+],
+[
+"Echo cancellation in a power line modem in the presence of abrupt channel variations (modified LMS)",
+"IEEE conference (IEEE Xplore 6812368)",
+2014,
+"Conference",
+"https://ieeexplore.ieee.org/document/6812368/footnotes"
+],
+[
+"Cyclic Spectral Analysis of Power Line Noise in the 3–200 kHz Band",
+"K. F. Nieman, J. Lin, M. Nassar, K. Waheed, B. L. Evans, IEEE ISPLC",
+2013,
+"Conference",
+"https://users.ece.utexas.edu/~bevans/papers/2013/PLCcyclic/cyclicPLCnoiseISPLC2013Draft.pdf"
+],
+[
+"Non-parametric Mitigation of Periodic Impulsive Noise in Narrowband Powerline Communications",
+"J. Lin and B. L. Evans, IEEE GLOBECOM",
+2013,
+"Conference",
+"https://users.ece.utexas.edu/~bevans/papers/2013/PLCnonparametric/index.html"
+],
+[
+"Cyclostationary Noise Modeling in Narrowband Powerline Communication for Smart Grid Applications",
+"M. Nassar, A. Dabak, I. H. Kim, T. Pande, B. L. Evans, IEEE ICASSP",
+2012,
+"Conference",
+"https://users.ece.utexas.edu/~bevans/papers/2012/PLCnoise/cyclostationaryPLCNoiseICASSP2012Paper.pdf"
+],
+[
+"Broadband PLC (HomePlug GP/AV) for smart grid in a rural Kenya electrification initiative",
+"University of Oxford",
+null,
+"Conference",
+"https://ora.ox.ac.uk/objects/uuid:73792ea9-15e2-4195-9adf-b38cb303f219/files/rs1784n123"
+],
+[
+"Unwanted emissions from DERs and NB-PLC in a microgrid (preprint)",
+"Preprints.org 201609.0108",
+2016,
+"Preprint",
+"https://www.preprints.org/manuscript/201609.0108/v1/download"
+],
+[
+"Impulsive Noise Mitigation in PLC Using Sparse Bayesian Learning (preprint)",
+"J. Lin, M. Nassar, B. L. Evans, arXiv:1303.1217",
+2013,
+"Preprint",
+"https://web3.arxiv.org/pdf/1303.1217"
+],
+[
+"Verification of NB-PLC modems (G3-PLC, PRIME, G.hnem) on communication lines – MSc thesis",
+"L. Karlovský, Czech Technical University",
+2016,
+"Thesis",
+"https://dspace.cvut.cz/bitstream/handle/10467/62686/F3-DP-2016-Karlovsky-Ladislav-Overeni_funkce_modemu_PLC_na_sdelovacich_vedenich.pdf"
+],
+[
+"Adaptive Signal Processing for Power Line Communications (PhD)",
+"C. Tripodi, University of Parma",
+2016,
+"Thesis",
+"https://air.unipr.it/retrieve/0b23284d-e04f-4b7b-8b51-1beb8c3c700f/TesiDottoratoCarloTripodi_DSPACE.pdf"
+],
+[
+"Transceiver methods for asynchronous and periodic impulsive noise in PLC (PhD dissertation)",
+"J. Lin, University of Texas at Austin",
+2014,
+"Thesis",
+"https://users.ece.utexas.edu/~bevans/students/phd/jing_lin/phd.pdf"
+],
+[
+"Powerline communications through series-connected switched mode power converters for solar microinverters (PhD)",
+"D. W. Evans, UNC Charlotte",
+null,
+"Thesis",
+"https://ninercommons.charlotte.edu/record/457/files/Evans_uncc_0694D_11920.pdf"
+],
+[
+"Interference between power converters and G3-PLC (noise source modelling, randomly modulated converters) – PhD",
+"A. Hamid, Politecnico di Milano",
+null,
+"Thesis",
+"https://www.politesi.polimi.it/retrieve/2649f6eb-df92-4cbd-85b1-61b0eb3f2c6b/Thesis_Abduselam%20Hamid.pdf"
+],
+[
+"PM Surya Ghar: RMS Communication & Security Architecture guideline",
+"Government of India (MNRE)",
+2025,
+"Standard",
+"https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/07/202507231586051100.pdf"
+],
+[
+"NIST IR 7943: Guideline for the Implementation of Coexistence for Low Frequency NB-PLC Standards in the Smart Grid",
+"NIST SGIP PAP15",
+2013,
+"Standard",
+"https://nvlpubs.nist.gov/nistpubs/ir/2013/NIST.IR.7943.pdf"
+],
+[
+"Solar microgrids and remote energy access: how weak incentives can undermine smart technology (Gram Power, India)",
+"M. Fowlie, Y. Khaitan, C. Wolfram, D. Wolfson, IGC final report",
+2018,
+"Report",
+"https://assets.publishing.service.gov.uk/media/5ce402baed915d247a180ff8/Fowlie-et-al-2018-Final-report.pdf"
+],
+[
+"Achieving Universal Electrification in India: A Roadmap for Rural Solar Mini-Grids",
+"Institute for Transformative Technologies (Rockefeller Foundation)",
+2016,
+"Report",
+"https://www.rockefellerfoundation.org/wp-content/uploads/Achieving-Universal-Electrification-in-India.ITTReport.April2016.pdf"
+],
+[
+"Impulsive noise mitigation in PLC (poster: TDI-OFDM adopted in IEEE P1901.2)",
+"J. Lin, M. Nassar, K. F. Nieman, B. L. Evans, UT Austin",
+2013,
+"Report",
+"https://users.ece.utexas.edu/~bevans/projects/plc/talks/PLCPosterOct2013.pdf"
+],
+[
+"The role of mini-grids for electricity access and climate change mitigation in India",
+"CORE report",
+null,
+"Report",
+"https://core.ac.uk/download/511317155.pdf"
+],
+[
+"Power Line Communication in Solar Applications (SNOAAB6)",
+"Texas Instruments",
+2024,
+"Whitepaper",
+"https://edgeworker.ti.com/lit/pdf/snoaab6"
+],
+[
+"SunSpec Rapid Shutdown Transmit and Receive Reference Design (TIDA-060001)",
+"Texas Instruments",
+2018,
+"Whitepaper",
+"https://ti.com/lit/pdf/TIDUE68"
+],
+[
+"How to compare bitrates of PLC technologies (G3-PLC, IEEE 1901.2, PRIME)",
+"Landis+Gyr",
+null,
+"Whitepaper",
+"https://eu.landisgyr.com/blog/how-to-compare-bitrates-of-plc-technologies"
+],
+[
+"AFE031 Powerline Communications Analog Front-End datasheet (SBOS531E)",
+"Texas Instruments",
+2019,
+"Datasheet",
+"https://www.ti.com/lit/gpn/AFE031"
+],
+[
+"PL360 programmable narrowband PLC modem datasheet (DS70005364C)",
+"Microchip",
+2019,
+"Datasheet",
+"https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/PL360-Data-Sheet-DS70005364C.pdf"
+],
+[
+"AFE031 product page (C2000 PLC developer kit, application notes)",
+"Texas Instruments",
+null,
+"Datasheet",
+"https://www.ti.com/product/AFE031"
+],
+[
+"PL360 multi-protocol (G3-PLC, PRIME) evaluation board docs",
+"Microchip",
+null,
+"Datasheet",
+"https://onlinedocs.microchip.com/oxy/GUID-86EC9EA4-2662-4306-AB70-8C48D9EF02F2-en-US-2/GUID-0DFA1DF3-5C9E-482D-8F44-5F7AA30E7C34.html"
+],
+[
+"Microchip power line communications solutions (G3-PLC, PRIME firmware, PL460-EK)",
+"Microchip",
+null,
+"Datasheet",
+"https://www.microchip.com/en-us/solutions/industrial/smart-energy-metering/power-line-communications"
+],
+[
+"ST7580 FSK/PSK multi-mode power line networking SoC",
+"STMicroelectronics",
+null,
+"Datasheet",
+"https://www.st.com/en/product/st7580.html"
+],
+[
+"US 12,316,399: PLC system, power electronic apparatus and interference suppression method (PV power station)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12316399"
+],
+[
+"US 12,451,701: Shutdown device and communication method for rapid shutdown PV system",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12451701"
+],
+[
+"US 12,255,580: Rapid shutdown device for PV modules (string status via PLC)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12255580"
+],
+[
+"US 11,811,361: Rapid shutdown device for photovoltaic modules (PLC receiver)",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11811361"
+],
+[
+"US 11,356,055: Photovoltaic module level monitoring system (SunSpec RSD S-FSK time slots)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11356055"
+],
+[
+"US 8,325,059: Cost-effective PLC for sensor data collection in PV arrays (inverter switching noise filtering)",
+"USPTO",
+2012,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8325059"
+]
+],
+"gaps": [
+[
+"Inverter-cycle synchronisation",
+"Mitigation targets mains-synchronous noise (50/60 Hz cycle); inverter switching-cycle synchronisation in off-grid solar microgrids is rarely studied.",
+"Place symbols in the quiet part of each inverter switching cycle (patent claim)."
+],
+[
+"Village solar microgrids",
+"Microgrid NB-PLC studies are European (PRIME) or utility-scale; few measurements on Indian village solar mini-grids.",
+"Measure noise vs inverter load in a local microgrid."
+],
+[
+"Low-cost equaliser",
+"Standard modems (G3/PRIME) use OFDM with FEC; simple single-carrier + LMS equaliser for cheap MCUs is under-explored.",
+"MCU-friendly modem with LMS equaliser."
+],
+[
+"DC microgrids",
+"EMC limits and PLC behaviour for DC microgrids still being proposed (2023).",
+"Evaluate on DC bus too."
+],
+[
+"Coexistence",
+"Converters near G3 bands cause disturbance; randomised PWM worsens it.",
+"Characterise converter types common in India."
+]
+],
+"trends": [
+[
+"PLC in solar",
+"TI SNOAAB6 (2024), SunSpec RSD S-FSK on DC lines.",
+"Industry pull for DC PLC."
+],
+[
+"Impulsive-noise mitigation",
+"Sparse Bayesian, TDI-OFDM, time-frequency diversity (2012–2015).",
+"Baselines."
+],
+[
+"NB-PLC standards",
+"G3-PLC (G.9903), PRIME (G.9904), IEEE 1901.2.",
+"Compare your modem against them."
+],
+[
+"DC microgrid EMC",
+"9–500 kHz EMC proposals (2023).",
+"Regulatory context."
+],
+[
+"Programmable PLC SoCs",
+"Microchip PL360/PL460, TI AFE031.",
+"Hardware options."
+]
+]
+}
