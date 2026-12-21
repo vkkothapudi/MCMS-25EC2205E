@@ -1,0 +1,411 @@
+{
+"reg": "2500040102",
+"project": "AmbuLink: adaptive-modulation ambulance telemetry",
+"updated": "2026-12-21",
+"refs": [
+[
+"Prospects and challenges of the digitized Maharashtra Emergency Medical Services (38,823 calls)",
+"Health Systems & Reform",
+2024,
+"Journal",
+"https://doaj.org/article/1b213fb134a149159d2999d9cbb877a6"
+],
+[
+"District-level differences in ambulance travel time in Maharashtra, India",
+"A. Jana, A. Sarkar, V. Parmar, S. Saunik, Scientific Reports",
+2023,
+"Journal",
+"https://www.nature.com/articles/s41598-023-48713-1.pdf"
+],
+[
+"AI-assisted remote detection of STEMI using a mini-12-lead ECG device in prehospital ambulance care",
+"Frontiers in Cardiovascular Medicine (DOI 10.3389/fcvm.2022.1001982)",
+2022,
+"Journal",
+"https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2022.1001982/epub"
+],
+[
+"A Brief Review of Multipath TCP for Vehicular Networks",
+"L. Chao, C. Wu, T. Yoshinaga, W. Bao, Y. Ji, Sensors 21:2793",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071386/"
+],
+[
+"Twelve-Lead ECG Acquisition With a Patchy-Type Wireless Device in Ambulance Transport: Simulation-Based RCT",
+"S. Yoon, T. Kim, T. Roh et al., JMIR mHealth uHealth 9(4):e24142",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8050747/"
+],
+[
+"Performance Requirements of Advanced Healthcare Services over Future Cellular Systems (connected ambulance KPIs)",
+"arXiv:1906.01503 (IEEE Communications Magazine)",
+2020,
+"Journal",
+"https://arxiv.org/pdf/1906.01503"
+],
+[
+"Network automation for connected-ambulance service assurance in dense 5G deployments",
+"IEEE magazine article (NSF PAR 10406954)",
+2020,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10406954"
+],
+[
+"Technical feasibility of a digital telemedicine system in pre-hospital stroke care: multi-operator bonded video dataset",
+"A. Johansson et al., Data in Brief 25:104192",
+2019,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC6614084/table/undtbl1"
+],
+[
+"Priority-based ECG transmission after DCT compression over wireless channels",
+"KoreaScience journal article",
+2017,
+"Journal",
+"https://koreascience.kr/article/JAKO201708260281942.pdf"
+],
+[
+"Time to Reperfusion in STEMI Patients With vs Without Pre-Hospital Mobile Telemedicine 12-Lead ECG Transmission",
+"S. Kawakami, Y. Tahara, T. Noguchi et al., Circulation Journal 80(7):1624–1633",
+2016,
+"Journal",
+"https://www.jstage.jst.go.jp/article/circj/80/7/80_CJ-15-1322/_html/-char/en"
+],
+[
+"Telemedicine-supported paramedic care with video and 12-lead ECG transmission (controlled study)",
+"Journal of Medical Internet Research 18(12):e314",
+2016,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5159613/"
+],
+[
+"An Adaptive Framework for Real-Time ECG Transmission in Mobile Environments (layered ECG coding)",
+"K. Kang, The Scientific World Journal (DOI 10.1155/2014/678309)",
+2014,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4109261/"
+],
+[
+"Enhanced real-time ECG coder for packetized telecardiology applications",
+"R. S. H. Istepanian et al., IEEE Trans. Inf. Technol. Biomed.",
+2006,
+"Journal",
+"https://eprints.kingston.ac.uk/1585/1/Istepanian-RSH-1585.pdf"
+],
+[
+"Novel ECG configurations and transmission procedures in the prehospital setting (ST SMART study)",
+"J. Electrocardiol. 39(4 Suppl):S157–60",
+2006,
+"Journal",
+"https://pubmed.ncbi.nlm.nih.gov/17015064/"
+],
+[
+"m-health video and vital-sign streaming from an ambulance over LTE with adaptation and aggregation",
+"V. Tralli et al., University of Ferrara",
+null,
+"Journal",
+"https://iris.unife.it/retrieve/e309ade3-70ef-3969-e053-3a05fe0a2c94/11392_2365720_PRE_Tralli.pdf"
+],
+[
+"Multi-channel cellular transmission for DREAMS ambulances: channel selection for vital signs vs video",
+"Journal of Mobile Multimedia (River Publishers)",
+null,
+"Journal",
+"https://journals.riverpublishers.com/index.php/JMM/article/download/4791/3513/13737"
+],
+[
+"Adaptive compressive engine for real-time ECG monitoring under unreliable wireless channels",
+"W. Yu, C. Chen, T. He, B. Yang, X. Guan",
+null,
+"Journal",
+"https://experts.umn.edu/en/publications/adaptive-compressive-engine-for-real-time-electrocardiogram-monit/"
+],
+[
+"Large-scale trialing of B5G technology for eHealth and emergency (Smart Ambulance)",
+"Zenodo / EU project paper",
+2024,
+"Conference",
+"https://zenodo.org/records/12531434/files/Large-scale%20trialing%20of%20the%20B5G%20technology%20-%20Final2.pdf"
+],
+[
+"RAVEN: Redundancy-Aided Vehicular Networking with an MPTCP scheduler for low tail latency",
+"NSF PAR 10113923",
+2019,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10113923"
+],
+[
+"A Measurement Study on Multi-path TCP with Multiple Cellular Carriers on High Speed Rails",
+"L. Li, K. Xu, T. Li, K. Zheng, C. Peng, D. Wang et al., ACM SIGCOMM",
+2018,
+"Conference",
+"https://www.cs.purdue.edu/homes/chunyi/pubs/sigcomm18-li.pdf"
+],
+[
+"Aggregation scheme implementation for vital signs data over the network (MEDTOC)",
+"IEEE conference (IEEE Xplore 5423084)",
+2010,
+"Conference",
+"https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_ieee_primary_5423084"
+],
+[
+"A connectivity management system for vehicular telemedicine applications in heterogeneous networks (StrokeNet)",
+"F. Steuer, T. Geithner, T. Kaschwig, K. Bür, S. Albayrak, TRIDENTCOM",
+2008,
+"Conference",
+"https://lup.lub.lu.se/search/files/159303700/StrokeNet_WEEDEV_2008_final.pdf"
+],
+[
+"Tavarua: Video Streaming with WWAN Striping (mobile telemedicine)",
+"A. Qureshi, J. Carlisle, J. Guttag, MIT CSAIL, ACM Multimedia",
+2006,
+"Conference",
+"https://typeset.io/pdf/tavarua-video-streaming-with-wwan-striping-3lbun6ng46.pdf"
+],
+[
+"Is two greater than one?: Analyzing Multipath TCP over Dual-LTE in the Wild (MPTCP worse above 60 km/h)",
+"N. Mohan, T. Shreedhar, A. Zavodovski, J. Kangasharju, S. K. Kaul, arXiv:1909.02601",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1909.02601"
+],
+[
+"Vertical Industries Requirements Analysis & Targeted KPIs for Advanced 5G Trials (ambulance use case)",
+"5G-EVE, arXiv:1909.08098",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1909.08098"
+],
+[
+"Segment-wise ECG compression with bit-rate optimisation",
+"arXiv:1704.05203",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1704.05203.pdf"
+],
+[
+"An ECG pre-processing algorithm for reliable transmission and recovery over an AWGN channel (PhD)",
+"S. M. Abdullah, University of Texas at Dallas",
+2017,
+"Thesis",
+"https://utd-ir.tdl.org/bitstream/10735.1/5470/6/ETD-5608-7383.44.pdf"
+],
+[
+"Designing a prototype of a telemedicine system utilizing multiple Mobile BroadBand networks (MPTCP-MS) – MSc thesis",
+"R. Shrestha, University of Oslo",
+2014,
+"Thesis",
+"https://duo.uio.no/bitstream/10852/42138/1/Shrestha-Master.pdf"
+],
+[
+"MPTCP Multi Stream for telemedicine over multiple MBB links",
+"University of Oslo (DUO record)",
+2014,
+"Thesis",
+"https://duo.uio.no/handle/10852/42138"
+],
+[
+"Near real-time mobile health telemetry for pre-hospital STEMI images with delay-bound transmission (PhD)",
+"University of Virginia",
+null,
+"Thesis",
+"https://libraetd.lib.virginia.edu/downloads/z029p497s"
+],
+[
+"Changing the Face of Emergency Services in India (EMRI 108)",
+"Brookings Institution Press, chapter 1",
+2018,
+"Book",
+"https://www.brookings.edu/wp-content/uploads/2018/11/9780815737070_ch1.pdf"
+],
+[
+"Challenges of Rural People in Effective Utilisation of 108 Emergency Ambulance Services in Tamil Nadu",
+"IIT Madras CTAP report",
+2023,
+"Report",
+"https://hss.iitm.ac.in/ctap/wp-content/uploads/2023/01/108-Final-Report.pdf"
+],
+[
+"5G-EVE connected ambulance trial overview",
+"5G-PPP verticals cartography",
+2020,
+"Report",
+"https://verticals-cartography.5g-ppp.eu/node/364"
+],
+[
+"A Measurement-based Study of MultiPath TCP Performance over Wireless Networks",
+"Y.-C. Chen, Y. Lim et al., UMass Amherst (ACM IMC)",
+2013,
+"Report",
+"https://web.cs.umass.edu/publication/docs/2013/UM-CS-2013-018.pdf"
+],
+[
+"Characterising 4G/3G carriers and multi-path TCP in mobile scenarios",
+"UMass Amherst UM-CS-2012-022",
+2012,
+"Report",
+"https://web.cs.umass.edu/publication/docs/2012/UM-CS-2012-022.pdf"
+],
+[
+"Building a High-Quality Mobile Telemedicine System Using Network Striping Over Dissimilar WWANs",
+"A. Qureshi, MIT CSAIL research abstract",
+2006,
+"Report",
+"https://publications.csail.mit.edu/abstracts/abstracts06/asfand/asfand.html"
+],
+[
+"Connected ambulances: stable connectivity in emergency situations (Palma de Mallorca 5G proof of concept)",
+"Telefónica Open Gateway",
+2025,
+"Whitepaper",
+"https://opengateway.telefonica.com/en/news/article/connected-5g-ambulances-premium-quality"
+],
+[
+"5G Powered Cities: 5G emergency rescue and ambulance cases",
+"GSMA Greater China",
+2022,
+"Whitepaper",
+"https://www.gsma.com/about-us/regions/greater-china/wp-content/uploads/2022/03/5G-Powered-Cities.pdf"
+],
+[
+"Quectel EC25 Series Hardware Design V2.4",
+"Quectel",
+2024,
+"Datasheet",
+"https://quectel.com/content/uploads/2024/02/Quectel_EC25_Series_Hardware_Design_V2.4-4.pdf"
+],
+[
+"Quectel EG25-G Hardware Design V1.6",
+"Quectel",
+2021,
+"Datasheet",
+"https://www.quectel.com/content/uploads/2021/03/Quectel_EG25-G_Hardware_Design_V1.6.pdf"
+],
+[
+"Quectel EC25 series LTE Cat 4 module specification (India variant EC25-E)",
+"Quectel",
+2019,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/1052/QWSC_S_A0011628547_1-2576218.pdf"
+],
+[
+"Quectel EC25 Mini PCIe series specification",
+"Quectel",
+null,
+"Datasheet",
+"https://www.quectel.com/blog/document/lte-ec25-mini-pcie-series"
+],
+[
+"US 10,430,552: Distributed telemedicine system and method (vital-sign streaming aggregators)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10430552"
+],
+[
+"US 8,606,351: Compression of electrocardiograph signals (graceful degradation over fixed-rate channel)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8606351"
+],
+[
+"Transforming Emergency Care in India: Apollo's 1066 Helpline & 5G Ambulance Network",
+"Apollo Hospitals",
+2025,
+"Article",
+"https://www.apollohospitals.com/health-library/apollo-1066-5g-network"
+],
+[
+"5G video and data feed from ambulances improves pre-hospital triage (5G-HEART)",
+"TNO",
+2021,
+"Article",
+"https://www.tno.nl/en/newsroom/2021/12/5g-video-data-feed-from-ambulances/"
+],
+[
+"India's medical miracle: the world's largest ambulance system (GVK EMRI)",
+"Stanford Medicine magazine",
+2015,
+"Article",
+"https://stanmed.stanford.edu/indias-medical-miracle/"
+],
+[
+"Rethinking emergency response in India (mobile-enabled first responders)",
+"ISB Insight",
+null,
+"Article",
+"https://isbinsight.isb.edu/?p=5866"
+],
+[
+"108 (emergency telephone number)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/108_(emergency_telephone_number)"
+],
+[
+"Quectel EC25-A LTE Mini PCIe module on Raspberry Pi CM4 (compatibility notes)",
+"Pi PCIe database (J. Geerling)",
+null,
+"Article",
+"https://pipci.jeffgeerling.com/cards_network/quectel-lte-ec25-a.html"
+]
+],
+"gaps": [
+[
+"Condition-aware priority",
+"Layered ECG coding and multi-link schedulers prioritise by data type, not by the patient's condition.",
+"Pick the protected ECG lead from the suspected condition (e.g., inferior MI → II, III, aVF) — patent claim."
+],
+[
+"Indian highways",
+"Dual-LTE MPTCP studies are from Finland, China rail, US; no Indian highway ambulance link measurements found.",
+"Drive tests on NH-16 with two Indian operators."
+],
+[
+"MPTCP at speed",
+"MPTCP can do worse than single TCP above 60 km/h.",
+"Use UDP + application-level scheduling with redundancy for the critical lead."
+],
+[
+"Clinical quality metric",
+"Papers report throughput; few report diagnostic ECG quality (PRD, QRS detection) vs coverage.",
+"Report delivered PRD/QRS accuracy along the route."
+],
+[
+"Low-cost box",
+"5G ambulance trials rely on operator 5G and expensive gateways.",
+"Raspberry Pi + two LTE modules for 108 ambulances."
+]
+],
+"trends": [
+[
+"5G connected ambulances",
+"5G-EVE, 5G-HEART, Telefónica, Apollo 5G ambulances (2019–2025).",
+"Show what works where 5G is missing."
+],
+[
+"Multi-carrier bonding",
+"Dual-LTE MPTCP, redundancy schedulers (2018–2021).",
+"Baselines for your scheduler."
+],
+[
+"Adaptive ECG coding",
+"Layered/compressive ECG transmission (2014–2017).",
+"Combine with link adaptation."
+],
+[
+"Indian EMS digitisation",
+"Maharashtra MEMS, TN 108 studies (2023–2024).",
+"Societal relevance section."
+],
+[
+"B5G/6G eHealth",
+"Smart ambulance trials (2024).",
+"Future-work section."
+]
+]
+}

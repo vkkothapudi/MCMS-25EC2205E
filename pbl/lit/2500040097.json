@@ -1,0 +1,411 @@
+{
+"reg": "2500040097",
+"project": "SkyTag: low-cost position beacon for drones and gliders",
+"updated": "2026-12-21",
+"refs": [
+[
+"UAT ADS-B for high-density UAS collision avoidance (3200 message start opportunities)",
+"Drones 8(3):86",
+2024,
+"Journal",
+"https://www.mdpi.com/2504-446x/8/3/86"
+],
+[
+"ADS-B cyberattacks and an IoT-based mitigation layer",
+"Sensors (PMC8271696)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8271696"
+],
+[
+"Avoiding Collisions at Any (Low) Cost: ADS-B Like Position Broadcast for UAVs",
+"F. Minucci, E. Vinogradov, S. Pollin, KU Leuven, IEEE Access",
+2020,
+"Journal",
+"https://ar5iv.labs.arxiv.org/html/2003.13499"
+],
+[
+"Wireless communication for safe UAVs: From Long-Range Deconfliction to Short-Range Collision Avoidance (Wi-Fi and LoRa case studies)",
+"E. Vinogradov, F. Minucci, S. Pollin, arXiv:1910.13744 / IEEE VT Magazine",
+2020,
+"Journal",
+"https://arxiv.org/pdf/1910.13744"
+],
+[
+"Experiments with a LoRaWAN-based Remote ID System for Locating UAVs",
+"A. Ghubaish, T. Salman, R. Jain, Wireless Communications and Mobile Computing",
+2019,
+"Journal",
+"https://classes.engineering.wustl.edu/~jain/papers/ftp/uav_lora.pdf"
+],
+[
+"Security of space-based ADS-B receivers: coverage and security",
+"M. Strohmeier, D. Moser, M. Schäfer, V. Lenders, I. Martinovic, IEEE Communications Magazine",
+2018,
+"Journal",
+"https://disco.cs.rptu.de/downloads/publicationfiles/satellite_security.pdf"
+],
+[
+"On Perception and Reality in Wireless Air Traffic Communications Security",
+"M. Strohmeier, M. Schäfer, R. Pinheiro, V. Lenders, I. Martinovic, IEEE Trans. ITS (arXiv:1602.08777)",
+2017,
+"Journal",
+"https://arxiv.org/pdf/1602.08777"
+],
+[
+"On the Security of the Automatic Dependent Surveillance-Broadcast Protocol",
+"M. Strohmeier, V. Lenders, I. Martinovic, IEEE Communications Surveys & Tutorials (arXiv:1307.3664)",
+2015,
+"Journal",
+"https://arxiv.org/abs/1307.3664?context=cs"
+],
+[
+"Self-organizing TDMA vs CSMA for real-time vehicular safety (STDMA of AIS)",
+"K. Bilstrup et al., EURASIP J. Wireless Commun. Netw.",
+2009,
+"Journal",
+"https://doi.org/10.1155%2F2009%2F902414"
+],
+[
+"Field Evaluation of Remote ID Broadcast Performance: Discrepancies Between Manufacturer Specifications and Operational Results",
+"ISARRA conference, Embry-Riddle",
+2024,
+"Conference",
+"https://commons.erau.edu/isarra/conference/presentations/17"
+],
+[
+"Security analysis of the FLARM collision avoidance ecosystem (spoofing light aircraft and UAV)",
+"ACM ASIACCS",
+2022,
+"Conference",
+"https://boyaw.github.io/assets/pdf/Flarm_ASIACCS_camera_ready.pdf"
+],
+[
+"FLARM security analysis (author copy)",
+"V. Lenders et al., ACM ASIACCS 2022",
+2022,
+"Conference",
+"https://www.lenders.ch/publications/conferences/ASIACCS22.pdf"
+],
+[
+"Combining LoRaWAN and a New 3D Motion Model for Remote UAV Tracking",
+"Univ. Padova, arXiv:2002.04849 (IEEE INFOCOM WKSHPS)",
+2020,
+"Conference",
+"https://arxiv.org/pdf/2002.04849"
+],
+[
+"OpenSky Report 2018: Assessing the Integrity of Crowdsourced Mode S and ADS-B Data",
+"M. Schäfer, M. Strohmeier, M. Smith et al., IEEE/AIAA DASC",
+2018,
+"Conference",
+"https://www.cs.ox.ac.uk/files/10105/OpenSky%20Report%202018.pdf"
+],
+[
+"A Well Clear Recommendation for Small UAS in High-Density, ADS-B-Enabled Airspace (978 MHz congestion)",
+"NSF PAR 10053363 (AIAA SciTech)",
+2017,
+"Conference",
+"https://par.nsf.gov/biblio/10053363"
+],
+[
+"Crowdsourcing security for wireless air traffic communications",
+"M. Strohmeier, M. Smith, M. Schäfer, V. Lenders, I. Martinovic, CyCon",
+2017,
+"Conference",
+"https://www.cs.ox.ac.uk/files/9099/CyCon_2017_Strohmeier_Smith_Schaefer_Lenders_Martinovic.pdf"
+],
+[
+"OpenSky: A Swiss Army Knife for Air Traffic Security Research",
+"M. Strohmeier, I. Martinovic, M. Fuchs, M. Schäfer, IEEE/AIAA DASC",
+2015,
+"Conference",
+"https://www.cs.ox.ac.uk/files/7797/Strohmeier%20-%20DASC%202015%20-%20Paper.pdf"
+],
+[
+"Lightweight Location Verification in Air Traffic Surveillance Networks",
+"M. Strohmeier, V. Lenders, I. Martinovic, ACM CPSS",
+2015,
+"Conference",
+"https://www.cs.ox.ac.uk/files/7230/cpss_strohmeier.pdf"
+],
+[
+"On Passive Data Link Layer Fingerprinting of Aircraft Transponders",
+"M. Strohmeier, I. Martinovic, ACM CPS-SPC",
+2015,
+"Conference",
+"https://www.cs.ox.ac.uk/files/7420/cps-spc.pdf"
+],
+[
+"Evaluation of MAC approaches (CSMA vs S-TDMA) for VANET safety messages",
+"Ulm University",
+2012,
+"Conference",
+"https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.050/publications/MoserWS2012.pdf"
+],
+[
+"STDMA simulation in a highway scenario",
+"conference paper (Univ. Piraeus course reference)",
+null,
+"Conference",
+"https://thales.cs.unipi.gr/modules/document/file.php/TMI101/%CE%A3%CE%BA%CF%8C%CE%BD%CE%B4%CF%81%CE%B1%CF%82/5_V2V_MAC%20%28references%29/stdma.pdf"
+],
+[
+"TBRD: TESLA Authenticated UAS Broadcast Remote ID",
+"arXiv:2510.11343",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2510.11343"
+],
+[
+"Performance of Vehicle-to-Vehicle Communication using IEEE 802.11p (STDMA section)",
+"arXiv:1304.3357",
+2013,
+"Preprint",
+"https://arxiv.org/pdf/1304.3357"
+],
+[
+"Open Drone ID broadcast daemon for ArduPilot (Bluetooth 4 + Wi-Fi beacon, EN 4709-002) – MSc thesis",
+"Chalmers University of Technology",
+2025,
+"Thesis",
+"https://odr.chalmers.se/bitstreams/77abe005-11bd-47c0-b603-e67bb7917c9d/download"
+],
+[
+"Security in Next Generation Air Traffic Communication Networks (DPhil thesis)",
+"M. Strohmeier, University of Oxford",
+2016,
+"Thesis",
+"https://www.cs.ox.ac.uk/files/8693/Strohmeier%20-%20Security%20in%20Next%20Generation%20Air%20Traffic%20Communication%20Networks.pdf"
+],
+[
+"ADS-L 4 SRD860 Issue 2",
+"EASA",
+2025,
+"Standard",
+"https://www.easa.europa.eu/en/downloads/142821/en"
+],
+[
+"RFC 9575: DRIP Entity Tag Authentication Formats and Protocols for Broadcast Remote ID",
+"IETF",
+2024,
+"Standard",
+"https://www.rfc-editor.org/rfc/rfc9575.html"
+],
+[
+"Drone Remote Identification Protocol (DRIP) Architecture (draft-ietf-drip-arch)",
+"IETF",
+2023,
+"Standard",
+"https://www.ietf.org/archive/id/draft-ietf-drip-arch-31.html"
+],
+[
+"Technical Specification for ADS-L transmissions using SRD-860 (ADS-L 4 SRD860)",
+"EASA ED Decision 2022/024/R",
+2022,
+"Standard",
+"https://www.easa.europa.eu/de/downloads/137503/en"
+],
+[
+"AMC1 SERA.6005(c): electronic conspicuity in U-space airspace",
+"EASA",
+2022,
+"Standard",
+"https://easa.europa.eu/fi/downloads/137419/en"
+],
+[
+"GM to SERA.6005(c): ADS-L message generation and parameters",
+"EASA",
+2022,
+"Standard",
+"https://www.easa.europa.eu/da/downloads/137423/en"
+],
+[
+"ETSI TR 102 862: Performance Evaluation of Self-Organizing TDMA as MAC for ITS",
+"ETSI",
+2011,
+"Standard",
+"https://www.etsi.org/deliver/etsi_TR/102800_102899/102862/01.01.01_60/tr_102862v010101p.pdf"
+],
+[
+"Conspicuity for small aircraft: ICAO EUR/NAT SAR workshop presentation",
+"ICAO / EASA",
+2025,
+"Report",
+"https://www.icao.int/sites/default/files/EURNAT/MeetingDocs/SAR%20Meetings%20and%20Workshops/2025%20Joint%20ICAO%20EURNAT%20and%20ACAO%20SAR%20Workshop%20/PPT32-Conspicuity.pdf"
+],
+[
+"iConspicuity D-5.4: GA collision risk – interoperability of electronic conspicuity systems (final report)",
+"EASA Horizon Europe project EASA.2022.C29",
+2024,
+"Report",
+"https://www.easa.europa.eu/sites/default/files/dfu/i-conspicuity_-_d-5.4_-_final_report.pdf"
+],
+[
+"iConspicuity: action plan for implementing e-conspicuity and ADS-L in General Aviation",
+"EASA",
+2024,
+"Report",
+"https://www.easa.europa.eu/en/downloads/140498/en"
+],
+[
+"A40 – Validation of ASTM Remote Identification Standards (final report)",
+"ASSURE / Mississippi State University for FAA",
+2023,
+"Report",
+"https://www.assure.msstate.edu/wp-content/uploads/2021/06/A40_Final_Report.pdf"
+],
+[
+"OpenSky's FLARM data: low-altitude coverage of gliders and light aircraft",
+"OpenSky Network report, University of Oxford",
+2021,
+"Report",
+"https://www.cs.ox.ac.uk/files/14442/3052.pdf"
+],
+[
+"Self Organizing TDMA over LTE Sidelink (RR-17-329)",
+"L. Gallo and J. Härri, EURECOM",
+2017,
+"Report",
+"https://www.eurecom.fr/publication/5105/download/comsys-publi-5105_1.pdf"
+],
+[
+"ADS-B for small UAS: technologies and considerations",
+"MITRE (Case 09-1060)",
+2009,
+"Report",
+"https://mitre.org/sites/default/files/pdf/09_1060.pdf"
+],
+[
+"A Lightweight, Low-Cost ADS-B System for UAS Applications",
+"R. C. Strain, M. T. DeGarmo, J. C. Moody, MITRE",
+2007,
+"Report",
+"https://www.mitre.org/sites/default/files/pdf/07_0634.pdf"
+],
+[
+"Electronic Conspicuity: Exploring the Use of Advanced RF Technologies to Enable UAS Integration",
+"C. M. Nassif, US DOT white paper",
+2025,
+"Whitepaper",
+"https://www.transportation.gov/sites/dot.gov/files/2025-01/Electronic-Conspicuity_White-Paper_011625.pdf"
+],
+[
+"Electronic Conspicuity white paper (Nov 2024 edition)",
+"US DOT",
+2024,
+"Whitepaper",
+"https://www.transportation.gov/sites/dot.gov/files/2024-11/Electronic-Conspicuity_White-Paper_11.14.24.pdf"
+],
+[
+"ping978EC: compact dual-link ADS-B transceiver for UAS detect and avoid (CAP 1391)",
+"uAvionix",
+null,
+"Datasheet",
+"https://www.unmannedsystemstechnology.com/company/uavionix-corporation/ping978ec/"
+],
+[
+"US 12,559,265: Off-channel UAV Remote ID beaconing",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12559265"
+],
+[
+"US 11,882,223: Certificate-based security with drone identity and broadcasting",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11882223"
+],
+[
+"Be seen and be aware – ADS-L 4 SRD860 Issue 2 announcement",
+"EASA newsroom",
+2025,
+"Article",
+"https://www.easa.europa.eu/en/newsroom-and-events/news/be-seen-and-be-aware-publication-new-technical-specification-ads-l-4"
+],
+[
+"FLARM (Flight Alarm) overview",
+"SKYbrary",
+null,
+"Article",
+"https://skybrary.aero/articles/flarm-flight-alarm"
+],
+[
+"FLARM",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/FLARM"
+],
+[
+"Self-organized time-division multiple access (STDMA)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/Self-organized_time-division_multiple_access"
+],
+[
+"Discussion of a low-cost FLARM alternative for gliders (ISM + ADS-B)",
+"rec.aviation.soaring",
+null,
+"Article",
+"https://groups.google.com/g/rec.aviation.soaring/c/oHMwd9AvrcQ"
+]
+],
+"gaps": [
+[
+"Position-derived slot choice",
+"STDMA (AIS, VDL4) reserves slots by listening; FLARM/ADS-L use random timing; UAT congests at high density.",
+"Derive the slot from a hash of the beacon's own grid cell — no listening phase, no base station (patent claim)."
+],
+[
+"Open, cheap protocol",
+"FLARM is proprietary and encrypted; ADS-L SRD860 is open but new; Remote ID is drone-only.",
+"Open sub-GHz design that can also speak ADS-L."
+],
+[
+"India",
+"No Indian e-conspicuity specification or low-cost beacon study found; NavIC not used in current devices.",
+"NavIC + GPS beacon tested at Indian flying sites."
+],
+[
+"Density limits",
+"UAT/Remote ID studies show reception falls with power and density.",
+"Measure collision rate vs beacon density analytically and on bench."
+],
+[
+"Security",
+"FLARM and Remote ID spoofing shown (2022–2025).",
+"Add light authentication (TESLA-style) as an extension."
+]
+],
+"trends": [
+[
+"ADS-L in Europe",
+"EASA ADS-L 4 SRD860 (2022), Issue 2 (2025), U-space mandate SERA.6005(c).",
+"Align packet fields with ADS-L."
+],
+[
+"Broadcast Remote ID",
+"ASTM F3411-22a, FAA rule, DRIP RFC 9575 (2024).",
+"Compare range with BT/Wi-Fi Remote ID."
+],
+[
+"Electronic conspicuity policy",
+"US DOT white papers (2024–2025), EASA iConspicuity.",
+"Policy section for your review paper."
+],
+[
+"Low-cost DAA for drones",
+"Wi-Fi/LoRa position broadcast (2019–2020).",
+"Baselines for your slot scheme."
+],
+[
+"Crowdsourced receivers",
+"OpenSky, OGN collect FLARM/ADS-B.",
+"Use SDR + GNU Radio receiver."
+]
+]
+}

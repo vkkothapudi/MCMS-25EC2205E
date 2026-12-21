@@ -1,0 +1,418 @@
+{
+"reg": "2500040098",
+"project": "CableDoctor: eye-diagram cable fault locator",
+"updated": "2026-12-21",
+"refs": [
+[
+"Review of high-voltage cable reliability: aging, fault detection and localization, ML diagnostics",
+"Review article (PMC12656247)",
+2025,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC12656247"
+],
+[
+"Cascade DNN–Transformer model for eye diagram and COM prediction",
+"Electronics 13(15):3064",
+2024,
+"Journal",
+"https://www.mdpi.com/2079-9292/13/15/3064/html"
+],
+[
+"Detection and Characterization of Multiple Discontinuities in Cables with TDR and Convolutional Neural Networks",
+"Sensors 21(23):8032",
+2021,
+"Journal",
+"https://pubmed.ncbi.nlm.nih.gov/34884035/"
+],
+[
+"Detection and Characterization of Multiple Discontinuities in Cables with TDR and CNNs (full text)",
+"Sensors (PMC8659911)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8659911"
+],
+[
+"Online and offline soft fault diagnosis in motor power cables with burst injection, capacitive coupling and 1D CNN",
+"Sensors (PMC8434655)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8434655"
+],
+[
+"Optimization-based eye estimation for high-speed channels (machine learning, SerDes)",
+"W. D. Becker, J. Kim, S. K. Lim, M. Swaminathan, IEEE Trans. CPMT",
+2020,
+"Journal",
+"https://gtcad.gatech.edu/www/papers/09165881.pdf"
+],
+[
+"Cable diagnostics with power line modems and machine learning for smart grid monitoring",
+"Y. Huo, G. Prasad, L. Atanackovic, L. Lampe, V. C. M. Leung, IEEE Access",
+2019,
+"Journal",
+"https://people.ece.ubc.ca/lampe/Preprints/2019-SmartGridMonitoring-PLC.pdf"
+],
+[
+"Fault Detection in Multi-Core C&I Cable via Machine Learning Based Time-Frequency Domain Reflectometry",
+"Applied Sciences",
+2019,
+"Journal",
+"https://doaj.org/article/6a4f2583f0564abbbc06ec5ea701e75c"
+],
+[
+"SSTDR for detecting and locating disconnections in photovoltaic arrays",
+"OSTI 1593088 (IEEE Journal of Photovoltaics)",
+2019,
+"Journal",
+"https://www.osti.gov/pages/servlets/purl/1593088"
+],
+[
+"Application of joint time–frequency domain reflectometry for electric power cable diagnostics",
+"IET Signal Processing",
+2010,
+"Journal",
+"https://digital-library.theiet.org/content/journals/10.1049/iet-spr.2009.0137;jsessionid=1fho7n9rotf8n.x-iet-live-01"
+],
+[
+"The Invisible Fray: A Critical Analysis of the Use of Reflectometry for Fray Location",
+"L. Griffiths, R. Parakh, C. Furse, B. Baker, IEEE Sensors Journal",
+2006,
+"Journal",
+"https://my.ece.utah.edu/~cfurse/Center%20of%20Excellence/wiring_papers/Fray_paper.pdf"
+],
+[
+"Application of Time-Frequency Domain Reflectometry for Detection and Localization of a Fault on a Coaxial Cable",
+"Y.-J. Shin, J.-G. Yook, J. B. Park et al., IEEE Trans. Instrum. Meas. 54(6):2493",
+2005,
+"Journal",
+"https://my.eng.utah.edu/~cfurse/Center%20of%20Excellence/wiring_papers/Application_of_time_frequency_domain_reflectometry_for_detection_and_localization_of_a_fault_on_a_coaxial_cable_yong_june_shin_dec2005.pdf"
+],
+[
+"Analysis of Spread Spectrum Time Domain Reflectometry for Wire Fault Location",
+"P. Smith, C. Furse, J. Gunther, IEEE Sensors Journal 5(6):1469–78",
+2005,
+"Journal",
+"https://my.ece.utah.edu/~cfurse/Publications/STDR%20theory.pdf"
+],
+[
+"Feasibility of Spread Spectrum Sensors for Location of Arcs on Live Wires",
+"C. Furse, P. Smith, M. Safavi, C. Lo, IEEE Sensors Journal 5(6):1445",
+2005,
+"Journal",
+"https://my.ece.utah.edu/~cfurse/Publications/SSTDR%20Fray.pdf"
+],
+[
+"SSTDR and FDR to Detect Shielded and Unshielded Cable Moisture Exposure",
+"S. W. Glass, M. P. Spencer, A. Sriraman, L. S. Fifield et al., conference paper",
+2023,
+"Conference",
+"https://www.pnnl.gov/publications/spread-spectrum-time-domain-reflectometry-and-frequency-domain-reflectometry-detect"
+],
+[
+"Neural language models as high-speed channel simulators (eye diagram)",
+"Missouri S&T EMC Lab / Cisco (NSF PAR)",
+2023,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10566629"
+],
+[
+"Eye Diagram Analysis with Deep Neural Networks for Signal Integrity Applications (CNN impairment recognition)",
+"IEEE conference, Singapore (IEEE Xplore 10013173)",
+2022,
+"Conference",
+"https://ieeexplore.ieee.org/document/10013173"
+],
+[
+"Behavioral modeling of a high-speed receiver with GANs (eye diagrams, IBIS-AMI)",
+"ACM/IEEE MLCAD (DOI 10.1145/3551901.3556480)",
+2022,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10402069"
+],
+[
+"Adaptive SerDes receiver behavior modeling with GANs (CTLE/DFE, ISI)",
+"NSF PAR 10402071",
+2022,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10402071"
+],
+[
+"Full-Wave and Circuit-Based Simulations of Cable Insulation Aging/Damage Using Time-Frequency Domain Reflectometry",
+"A. S. Arman, M. Ali, S. W. Glass, L. S. Fifield, IEEE CEIDP (DOI 10.1109/CEIDP50766.2021.9705408)",
+2021,
+"Conference",
+"https://www.pnnl.gov/publications/full-wave-and-circuit-based-simulations-cable-insulation-agingdamage-using-time"
+],
+[
+"High-Speed Channel Modeling with Deep Neural Network for Signal Integrity Analysis (eye-diagram metrics)",
+"Google Research / IEEE EPEPS",
+2017,
+"Conference",
+"https://research.google.com/pubs/pub46433.html"
+],
+[
+"Intermittent Fault Location on Live Electrical Wiring Systems",
+"P. Smith and C. Furse, SAE Power Systems Conference",
+2008,
+"Conference",
+"https://my.ece.utah.edu/~cfurse/Center%20of%20Excellence/wiring_papers/SAE2008%20revised.pdf"
+],
+[
+"On-line PD monitoring with TDR and water-ingress detection in PILC cables",
+"Nordic Insulation Symposium (NORDIS)",
+null,
+"Conference",
+"https://ntnu.no/ojs/index.php/nordis/article/download/2302/2176/10062"
+],
+[
+"Buffer-Parameterized ML Surrogate Models for Cross-Technology Signal Integrity Analysis",
+"arXiv:2605.18170",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2605.18170"
+],
+[
+"Inferring Power Grid Information with Power Line Communications: Review and Insights",
+"arXiv:2308.10598",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2308.10598"
+],
+[
+"Measurement-based Condition Monitoring of Railway Signaling Cables (orthogonal multitone TDR with SDRs)",
+"R. Vijay, G. Prasad, Y. Huo, S. M. Sachin, T. V. Prabhakar, IISc Bangalore, arXiv:2109.01781",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2109.01781"
+],
+[
+"Railway signalling cables: PIJF cable insulation fault classes and online monitoring (arXiv abstract page)",
+"IISc, arXiv:2109.01781",
+2021,
+"Preprint",
+"https://arxiv.org/abs/2109.01781"
+],
+[
+"Reflectometry for Structural Health Monitoring (TDR, FDR, MSR, STDR, SSTDR compared)",
+"C. Furse, book chapter",
+null,
+"Book",
+"https://collections.lib.utah.edu/dl_files/50/cc/50cc402efbc6e310b4e2bbe5cd61636b75378563.pdf"
+],
+[
+"PNNL-38233: Evaluation of Damage in Medium Voltage Cable Using Machine Learning",
+"S. W. Glass et al., PNNL",
+2025,
+"Report",
+"https://lwrs.inl.gov/content/uploads/11/2026/05/PNNL-38233.pdf"
+],
+[
+"SSTDR and FDR Detection of Un-Energized and Energized Cable Anomalies Including Thermal Degradation Using ML",
+"INL/RPT-24-80925",
+2024,
+"Report",
+"https://inldigitallibrary.inl.gov/sites/STI/STI/Sort_133475.pdf"
+],
+[
+"PNNL-34821: SSTDR and FDR for Detection of Cable Anomalies Using Machine Learning",
+"S. W. Glass, J. R. Tedeschi et al., PNNL",
+2023,
+"Report",
+"https://www.osti.gov/servlets/purl/3003784"
+],
+[
+"PNNL-33334: NDE of Cable Anomalies using FDR and SSTDR (incl. moisture and water ingress)",
+"PNNL",
+2022,
+"Report",
+"https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-33334.pdf"
+],
+[
+"PNNL-26493: Physics-Based Modeling of Cable Insulation Conditions for FDR",
+"S. W. Glass, A. M. Jones, L. S. Fifield, T. S. Hartman, N. Bowler",
+2017,
+"Report",
+"https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-26493.pdf"
+],
+[
+"PNNL-25634: Review of nondestructive test methods for cable aging (TDR, FDR, tan-delta, PD)",
+"PNNL",
+2016,
+"Report",
+"https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-25634.pdf"
+],
+[
+"Joint Time-Frequency Domain Reflectometry for Diagnostics/Prognostics of Aging Electric Cables in Nuclear Power Plants (final report)",
+"University of South Carolina for US NRC",
+2011,
+"Report",
+"https://www.nrc.gov/docs/ml1202/ml120260654.pdf"
+],
+[
+"Selection Criteria of Test Signals for Correlation-Based Wire Fault Analysis",
+"V. Telasula, C. Furse, C. Lo, AFRL",
+2006,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/ADA460807.pdf"
+],
+[
+"Megger time domain reflectometers and application notes (fault finding book, pulse reflection)",
+"Megger",
+null,
+"Whitepaper",
+"https://www.megger.com/en/type/low-voltage-installation-testing/time-domain-reflectometers"
+],
+[
+"Fluke Networks TS100-PRO-BT-TDR Cable Fault Finder datasheet",
+"Fluke Networks",
+2025,
+"Datasheet",
+"https://olil.lv/wp-content/uploads/2025/07/TS100-PRO-BT-TDR_datasheet.pdf"
+],
+[
+"Jonard TDR-100 Network Cable Tester and TDR datasheet (2–400 m)",
+"Jonard Tools",
+2025,
+"Datasheet",
+"https://assets.testequity.com/te1/Documents/pdf/Jonard/Jonard-Tools_TDR-100_Network-Cable-Tester-and-TDR_Datasheet_0725.pdf"
+],
+[
+"Fluke TS100 PRO cable fault finder product page (range, bridge taps, coax)",
+"Fluke",
+null,
+"Datasheet",
+"https://fluke.com/en-au/product/network-cable-testers/copper/ts100-pro-bt-tdr"
+],
+[
+"Fluke TS100 ordering and lead options",
+"Fluke / Farnell",
+null,
+"Datasheet",
+"https://www.farnell.com/datasheets/49960.pdf"
+],
+[
+"Fluke Networks TS54 TDR test set datasheet",
+"Fluke Networks",
+null,
+"Datasheet",
+"https://flukenetworks.com/createpdf/en/edocs/data-sheet-ts-54-tdr"
+],
+[
+"MOHR CT100 high-resolution portable TDR",
+"Mohr Test and Measurement",
+null,
+"Datasheet",
+"https://www.mohr-engineering.com/tdr-cable-tester-CT100.php"
+],
+[
+"US 11,762,007: Multi-core cable fault classification system and method (time-frequency, neural network)",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11762007"
+],
+[
+"US 11,177,055: Leading/lagging cable referencing for underground cable health (water trees, TDR)",
+"USPTO",
+2021,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11177055"
+],
+[
+"US 10,690,712: Detecting soft faults in a cable based on the integral of a reflectogram",
+"USPTO",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10690712"
+],
+[
+"US 10,436,832: Cable analysis based on auto-adaptive correlation for detection of soft defects",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10436832"
+],
+[
+"US 10,175,287: Cable monitoring using noise-domain reflectometry (fluid ingress)",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10175287"
+],
+[
+"US 7,337,079: Time-frequency domain reflectometry apparatus and method",
+"USPTO",
+2008,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7337079"
+],
+[
+"US 7,069,163 B2: Digital spread spectrum methods and apparatus for testing aircraft wiring",
+"Google Patents",
+2006,
+"Patent",
+"https://patents.google.com/patent/US7069163"
+],
+[
+"Analysis of SSTDR for wire fault location (repository record)",
+"University of Utah Marriott Library",
+2005,
+"Article",
+"https://collections.lib.utah.edu/details?id=703913"
+]
+],
+"gaps": [
+[
+"Eye + reflection fusion",
+"Fault classification uses reflections only (TDR/FDR/JTFDR + ML); eye-diagram ML is for PCB/SerDes design, not field cables.",
+"Combine far-end eye closure with near-end reflection delay to classify fault type (patent claim)."
+],
+[
+"Soft faults",
+"Frays/chafes are 'virtually impossible' to locate with classic reflectometry (Furse).",
+"Eye-closure changes may reveal soft faults reflections miss — test it."
+],
+[
+"Railway and CCTV cables in India",
+"IISc railway work uses multitone TDR; no handheld classifier for PIJF signalling or CCTV coax found.",
+"Low-cost tester for Indian Railways/CCTV maintainers."
+],
+[
+"Labelled field data",
+"ML studies use lab or nuclear-plant cables; few public datasets of staged water/crush/connector faults.",
+"Build and publish a staged-fault dataset (100–500 m)."
+],
+[
+"Cost",
+"Commercial TDRs (Fluke, Megger, Mohr) report distance, not fault type.",
+"Add fault-type output to a low-cost MCU/FPGA tester."
+]
+],
+"trends": [
+[
+"ML on reflectometry",
+"CNN/NN classification of TDR/TFDR/SSTDR/FDR signals (2019–2025).",
+"Baseline classifiers."
+],
+[
+"Online/live monitoring",
+"SSTDR on live wires, PLC-modem diagnostics (2019–2023).",
+"Future 'always-on' version."
+],
+[
+"Moisture detection",
+"PNNL water-exposure studies (2022–2023).",
+"Water ingress class labels."
+],
+[
+"Eye-diagram ML",
+"DNN eye prediction for high-speed links (2017–2026).",
+"Feature ideas for eye closure."
+],
+[
+"Railway asset monitoring",
+"IISc railway cable condition monitoring (2021).",
+"Indian application context."
+]
+]
+}
