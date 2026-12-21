@@ -1,0 +1,505 @@
+{
+"reg": "2500040028",
+"project": "FM-Backscatter Farm Tag",
+"updated": "2026-12-21",
+"refs": [
+[
+"EC-Sense: wire-free in-situ soil moisture sensing with ultra-low-power backscatter (IMWUT)",
+"University of Wisconsin / Yale / Microsoft Research, Proc. ACM IMWUT",
+2025,
+"Journal",
+"https://uwconnect.ece.wisc.edu/wp-content/uploads/sites/1525/2025/12/2025_IMWUT_ECSense.pdf"
+],
+[
+"Designing and field calibration of low-cost microcontroller-based soil moisture sensor for subsurface drip-irrigation (SEN0193)",
+"A. Raheja, R. Sharda, S. Garg, S. Kaur, S. Das, Scientific Reports",
+2025,
+"Journal",
+"https://doaj.org/article/f36e97092c744fdab2621ff8491cbca4"
+],
+[
+"Ambient IoT Toward 6G: Standardization, Potentials, and Challenges",
+"K. Zheng, R. Xu, J. Mei, H. Yang, L. Lei, X. Wang, IEEE Access 12:146668–146677",
+2024,
+"Journal",
+"https://doaj.org/article/d66096881f084af0964b67fa8a328d3d"
+],
+[
+"Backscatter Communication Meets Practical Battery-Free Internet of Things: A Survey and Outlook",
+"IEEE journal (IEEE Xplore 10130082)",
+2023,
+"Journal",
+"https://ieeexplore.ieee.org/abstract/document/10130082"
+],
+[
+"Automated Low-Cost Soil Moisture Sensors: Trade-Off between Cost and Accuracy",
+"Sensors 23(5):2451",
+2023,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10007478/"
+],
+[
+"Design and Characterization of a Low-Cost Capacitive Soil Moisture Sensor System for IoT based Agriculture Applications",
+"Journal of Information Technology Management",
+2023,
+"Journal",
+"https://doaj.org/article/61e4d17a80794d898d745445d03ab554"
+],
+[
+"The New Era of Long-Range 'Zero-Interception' Ambient Backscattering Systems: 130 m with 130 nA Front-End Consumption (chirp spread spectrum on ambient FM)",
+"S. N. Daskalakis, A. Georgiadis, M. M. Tentzeris, G. Goussetis, G. Deligeorgis, Sensors 22(11):4151",
+2022,
+"Journal",
+"https://www.mdpi.com/1424-8220/22/11/4151/htm"
+],
+[
+"Laboratory Calibration and Performance Evaluation of Low-Cost Capacitive and Very Low-Cost Resistive Soil Moisture Sensors (IIT Kanpur)",
+"S. Adla, N. K. Rai, S. H. Karumanchi, S. Tripathi, M. Disse, S. Pande, Sensors 20(2):363",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7014303"
+],
+[
+"Characterization of Low-Cost Capacitive Soil Moisture Sensors for IoT Networks",
+"P. Placidi, L. Gasperini, A. Grassi, M. Cecconi, A. Scorzoni, Sensors 20(12):3585",
+2020,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7348898/"
+],
+[
+"Switching Frequency Techniques for Universal Ambient Backscatter Networking",
+"G. Vougioukas and A. Bletsas, IEEE Journal on Selected Areas in Communications 37(2):464",
+2019,
+"Journal",
+"https://winlab.rutgers.edu/~aggelos/files/jsac_2019.pdf"
+],
+[
+"Design and Calibration of a Low-Cost SDI-12 Soil Moisture Sensor",
+"Sensors 19(3):491",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6387356/"
+],
+[
+"Ambient Backscatter Communications: A Contemporary Survey",
+"N. Van Huynh, D. T. Hoang, X. Lu, D. Niyato, P. Wang, D. I. Kim, IEEE Communications Surveys & Tutorials 20(4):2889–2922 (DOI 10.1109/COMST.2018.2841964)",
+2018,
+"Journal",
+"https://arxiv.org/pdf/1712.04804"
+],
+[
+"Spectrally Efficient 4-PAM Ambient FM Backscattering for Wireless Sensing and RFID Applications",
+"S. N. Daskalakis, R. Correia et al., IEEE Transactions on Microwave Theory and Techniques, vol. 66",
+2018,
+"Journal",
+"https://core.ac.uk/download/287501631.pdf"
+],
+[
+"A µW Backscatter-Morse-Leaf Sensor for Low-Power Agricultural Wireless Sensor Networks",
+"S. N. Daskalakis et al., IEEE Sensors Journal, vol. 18, p. 7889 (DOI 10.1109/JSEN.2018.2861431)",
+2018,
+"Journal",
+"https://doi.org/10.1109/JSEN.2018.2861431"
+],
+[
+"Ambient Backscatterers using FM Broadcasting for Low Cost and Low Power Wireless Applications",
+"S. N. Daskalakis, J. Kimionis, A. Collado, G. Goussetis, M. M. Tentzeris, A. Georgiadis, IEEE Transactions on Microwave Theory and Techniques, vol. 65",
+2017,
+"Journal",
+"https://core.ac.uk/download/287498832.pdf"
+],
+[
+"LoRa Backscatter: Enabling The Vision of Ubiquitous Connectivity",
+"V. Talla, M. Hessar, B. Kellogg, A. Najafi, J. R. Smith, S. Gollakota, Proc. ACM IMWUT 1(3), art. 105 (DOI 10.1145/3130970)",
+2017,
+"Journal",
+"https://longrange.cs.washington.edu/files/loRaBackscatter.pdf"
+],
+[
+"Survey on backscatter communication for zero-power IoT (6G scenarios)",
+"CORE record of journal survey",
+null,
+"Journal",
+"https://core.ac.uk/works/171681943"
+],
+[
+"Soil Moisture Sensing through Phase Measurements in Analog Backscatter Systems (868 MHz)",
+"V. Gentile, D. Giustiniano, D. Frometa, IMDEA Networks",
+2025,
+"Conference",
+"https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/2033/Soil%20Moisture%20Sensing%20through%20Phase%20Measurements%20in%20Analog%20Backscatter%20Systems.pdf?sequence=1"
+],
+[
+"Simplifying Backscatter Deployment: Full-Duplex LoRa Backscatter (drone reader for precision agriculture)",
+"M. Katanbaf, A. Weinand, V. Talla, USENIX NSDI",
+2021,
+"Conference",
+"https://www.usenix.org/node/262012"
+],
+[
+"Demo: RF Soil Moisture Sensing via Radar Backscatter Tags",
+"C. Josephson, B. Barnhart, S. Katti, K. Winstein, R. Chandra, ACM/IEEE IPSN",
+2020,
+"Conference",
+"https://conferences.computer.org/cpsiot/pdfs/IPSN2020-2ZapWCkbA6ELdouTqExUlt/549700a365/549700a365.pdf"
+],
+[
+"PLoRa: A Passive Long-Range Data Network from Ambient LoRa Transmissions",
+"Y. Peng, L. Shangguan, Y. Hu et al., K. Jamieson, ACM SIGCOMM",
+2018,
+"Conference",
+"https://www.cs.princeton.edu/courses/archive/spring21/cos563/papers/polora.pdf"
+],
+[
+"FM Backscatter: Enabling Connected Cities and Smart Fabrics (3.2 kbps, 5–60 ft, 11.07 µW)",
+"A. Wang, V. Iyer, V. Talla, J. R. Smith, S. Gollakota, USENIX NSDI, pp. 243–258",
+2017,
+"Conference",
+"https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/wang-anran"
+],
+[
+"24 µWatt 26 m Range Batteryless Backscatter Sensors with FM Remodulation and Selection Diversity",
+"G. Vougioukas and A. Bletsas, IEEE RFID-TA",
+2017,
+"Conference",
+"https://winlab.rutgers.edu/~aggelos/files/rfidta2017.pdf"
+],
+[
+"FreeRider: Backscatter Communication Using Commodity Radios (codeword translation)",
+"UC San Diego WCSNG, ACM CoNEXT",
+2017,
+"Conference",
+"https://wcsng.ucsd.edu/files/freerider.pdf"
+],
+[
+"Passive Wi-Fi: Bringing Low Power to Wi-Fi Transmissions (best paper)",
+"B. Kellogg, V. Talla, S. Gollakota, J. R. Smith, USENIX NSDI, pp. 151–164",
+2016,
+"Conference",
+"https://www.usenix.org/node/196277"
+],
+[
+"Wi-Fi Backscatter: Internet Connectivity for RF-Powered Devices",
+"B. Kellogg, A. Parks, S. Gollakota, J. R. Smith, D. Wetherall, ACM SIGCOMM",
+2014,
+"Conference",
+"https://sites.cs.ucsb.edu/~ravenben/classes/276/papers/backscatter14.pdf"
+],
+[
+"Ambient Backscatter: Wireless Communication Out of Thin Air (best paper)",
+"V. Liu, A. Parks, V. Talla, S. Gollakota, D. Wetherall, J. R. Smith, ACM SIGCOMM",
+2013,
+"Conference",
+"https://homes.cs.washington.edu/%7Egshyam/Papers/amb.pdf"
+],
+[
+"Sensing-Aware Backscatter Communications: A Survey on Envelope Stability, Waveform Design, and Selection Diversity",
+"arXiv:2607.24899",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2607.24899"
+],
+[
+"AI-Empowered UAV-Assisted Backscatter Localization and ISAC for Zero-Energy IoT: A Comprehensive Survey",
+"arXiv:2606.23125",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2606.23125"
+],
+[
+"3GPP Network Architecture Enhancement for Ambient IoT Service",
+"D. Kim, P. Godin, B. Bjerrum, P. Gupta, M. M. Butt (Nokia), arXiv:2501.08990",
+2025,
+"Preprint",
+"https://arxiv.org/html/2501.08990v1"
+],
+[
+"Low-Complex Waveform, Modulation and Coding Designs for 3GPP Ambient IoT",
+"M. Yin, C. Wei, K. Takeda, Y. Jia, C. Xu, C. Zhang, H. Xu, arXiv:2501.08555",
+2025,
+"Preprint",
+"https://export.arxiv.org/pdf/2501.08555"
+],
+[
+"Fast Inventory for 3GPP Ambient IoT Considering Device Unavailability due to Energy Harvesting",
+"arXiv:2501.15020",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2501.15020"
+],
+[
+"Trident: Interference Avoidance in Multi-reader Backscatter Network via Frequency-space Division",
+"arXiv:2503.24148",
+2025,
+"Preprint",
+"https://arxiv.org/html/2503.24148v1"
+],
+[
+"Ambient IoT for precision agriculture: use cases, challenges and research directions",
+"arXiv:2409.12281",
+2024,
+"Preprint",
+"https://www.arxiv.org/pdf/2409.12281"
+],
+[
+"Battery-Free Sensor Array for Wireless Multi-Depth In-Situ Sensing (HF NFC in soil)",
+"arXiv:2401.11479",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2401.11479"
+],
+[
+"Breaking the Interference and Fading Gridlock in Backscatter Communications: State-of-the-Art, Design Challenges, and Future Directions",
+"B. Gu, D. Li, H. Ding, G. Wang, C. Tellambura, arXiv:2308.16031",
+2024,
+"Preprint",
+"https://arxiv.org/html/2308.16031v2"
+],
+[
+"Eco-Friendly 0G Networks: Unlocking the Power of Backscatter Communications for a Greener Future",
+"S. Javaid, H. Fahim, B. He, N. Saeed, arXiv:2411.13440",
+2024,
+"Preprint",
+"https://arxiv.org/html/2411.13440v1"
+],
+[
+"ChannelDance: Adaptive Hopping for Bluetooth Backscatter using Commodity Edges",
+"arXiv:2410.07628",
+2024,
+"Preprint",
+"https://arxiv.org/html/2410.07628v1"
+],
+[
+"Double-decker: single-receiver demodulation for productive backscatter on top of FreeRider",
+"arXiv:2408.16280",
+2024,
+"Preprint",
+"https://www.arxiv.org/pdf/2408.16280"
+],
+[
+"Ambient IoT: A missing link in 3GPP IoT Devices Landscape",
+"M. M. Butt, N. R. Mangalvedhe, N. K. Pratas, J. Harrebek, J. Kimionis et al., arXiv:2312.06569",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2312.06569"
+],
+[
+"Comparative Analysis and Calibration of Low Cost Resistive and Capacitive Soil Moisture Sensor",
+"S. Chowdhury, S. Sen, S. Janardhanan, IIT Delhi, arXiv:2210.03019",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2210.03019v1.pdf"
+],
+[
+"Towards 6G Internet of Things: Recent Advances, Use Cases, and Open Challenges",
+"arXiv:2111.06596",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2111.06596"
+],
+[
+"Robot-assisted Backscatter Localization for IoT Applications (frequency-shifted backscatter to avoid excitation interference)",
+"arXiv:2005.13534",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2005.13534"
+],
+[
+"RF Soil Moisture Sensing via Radar Backscatter Tags",
+"C. Josephson, B. Barnhart, S. Katti, K. Winstein, R. Chandra, arXiv:1912.12382",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1912.12382.pdf"
+],
+[
+"Transceiver Design for Ambient Backscatter Communication over Frequency-Selective Channels",
+"arXiv:1901.00368",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1901.00368"
+],
+[
+"LoRea: A Backscatter Architecture that Achieves a Long Communication Range",
+"arXiv:1611.00096",
+2016,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/1611.00096"
+],
+[
+"Mobile backscatter networks: rate selection, channel probing and direct frequency-shift modulation (PhD thesis)",
+"Simon Fraser University",
+2024,
+"Thesis",
+"https://summit.sfu.ca/_flysystem/fedora/2024-03/etd22887.pdf"
+],
+[
+"Low-cost soil moisture measurement and parsimonious crop modeling to assist agricultural water management (PhD, Kanpur field site)",
+"S. Adla, Technical University of Munich",
+null,
+"Thesis",
+"https://mediatum.ub.tum.de/doc/1662164/document.pdf"
+],
+[
+"3GPP TS 38.191 V19.4.0: NR; Ambient IoT device radio transmission and reception (backscatter power)",
+"3GPP",
+2026,
+"Standard",
+"https://www.3gpp.org/ftp/specs/PDF/2026-09/Rel-19/38_series/38191-j40.pdf"
+],
+[
+"3GPP TR 38.769: Study on solutions for Ambient IoT in NR (Release 19)",
+"3GPP specification page",
+2024,
+"Standard",
+"https://3gpp.org/dynareport/38769.htm"
+],
+[
+"ADG901/ADG902 Wideband 40 dB isolation at 1 GHz SPST switches (ADG902 reflective, <1 µA) datasheet",
+"Analog Devices",
+2017,
+"Datasheet",
+"https://www.analog.com:443/media/en/technical-documentation/data-sheets/ADG901_902.pdf"
+],
+[
+"RDA5807M single-chip FM tuner (receiver side for backscatter decoding)",
+"RDA Microelectronics",
+2011,
+"Datasheet",
+"https://www.radiolocman.com/datasheet/pdf.html?di=173681"
+],
+[
+"AN-952: CMOS RF switches – ADG9xx family selection (SPDT reflective/absorptive)",
+"Analog Devices application note",
+null,
+"Datasheet",
+"https://wcm-cce.cldnet.analog.com/media/en/technical-documentation/application-notes/AN_952.pdf"
+],
+[
+"RTL-SDR Blog V3 datasheet",
+"RTL-SDR Blog (Mouser)",
+null,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/813/RTL_SDR_Blog_V3_Datasheet-3305974.pdf"
+],
+[
+"US 10,395,162 B1: Ultra-low power and cost purely analog backscatter sensors with extended-range smartphone FM reception (<24 µW, 26 m)",
+"G. Vougioukas, A. Bletsas (Google Patents)",
+2019,
+"Patent",
+"https://patents.google.com/patent/US10395162"
+],
+[
+"US 11,843,444: Ambient backscattering communication system, apparatus and method",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11843444"
+],
+[
+"US 10,498,569: Systems and methods for backscatter communication (frequency-shifted reflection)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10498569"
+],
+[
+"US 12,621,819: Backscattering ambient ISM band signals (frequency shifting to avoid excitation channel)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12621819"
+],
+[
+"US 12,117,413 / 11,635,402: Subsoil moisture monitoring with battery-less chipless wireless sensors",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12117413"
+],
+[
+"Singing posters and talking shirts: UW engineers turn everyday objects into FM radio stations",
+"University of Washington News",
+2017,
+"Article",
+"https://www.washington.edu/news/2017/03/01/singing-posters-and-talking-shirts-uw-engineers-turn-everyday-objects-into-fm-radio-stations/"
+],
+[
+"UW team shatters long-range communication barrier for devices that consume almost no power (LoRa backscatter, 2.8 km)",
+"University of Washington News",
+2017,
+"Article",
+"https://www.washington.edu/news/2017/09/13/uw-team-shatters-long-range-communication-barrier-for-devices-that-consume-almost-no-power"
+],
+[
+"FM Backscatter: Enabling connected cities and smart fabrics (paper walk-through)",
+"A. Colyer, The Morning Paper",
+2017,
+"Article",
+"https://blog.acolyer.org/2017/04/28/fm-backscatter-enabling-connected-cities-and-smart-fabrics/"
+]
+],
+"gaps": [
+[
+"Self-selecting empty FM channel",
+"FM Backscatter (NSDI 2017) and Bletsas' FM remodulation shift by a fixed offset chosen at design time.",
+"Tag scans the band and picks an offset that lands on an empty channel in any town (the patent claim)."
+],
+[
+"Range in Indian rural areas",
+"Published ranges: 5–60 ft (NSDI 2017), 26 m (RFID-TA 2017), 130 m with CSS (Sensors 2022), all far from Indian rural field conditions.",
+"Measure range vs distance to the nearest AIR/private FM transmitter in Andhra Pradesh villages."
+],
+[
+"Soil sensing + FM backscatter together",
+"Soil-moisture backscatter work uses UWB radar (Josephson) or 868 MHz (IMDEA 2025), not FM broadcast.",
+"Combine a capacitive soil sensor (SEN0193-type, calibrated per Adla et al.) with FM backscatter."
+],
+[
+"Phone as the reader",
+"Most systems need an SDR; many phones in India no longer enable the FM chip.",
+"Test which phones/radios decode the tag; fall back to a low-cost RDA5807M receiver."
+],
+[
+"Regulation",
+"No guidance found on whether ambient FM backscatter needs WPC permission in India.",
+"A short note on regulatory status strengthens the review paper."
+],
+[
+"Calibration drift in field",
+"Low-cost capacitive sensors need soil-specific calibration (IIT Kanpur, PAU Sci. Rep. 2025).",
+"Add a one-point dry-soil calibration routine in the tag firmware."
+]
+],
+"trends": [
+[
+"3GPP Ambient IoT",
+"Release 19 study (TR 38.769) and first spec (TS 38.191, 2026) standardise backscatter devices.",
+"Position the farm tag as an ambient-IoT device; cite power classes."
+],
+[
+"Long-range ambient backscatter",
+"Chirp spread spectrum on FM reaches 130 m; LoRa backscatter reaches km.",
+"Use CSS-like spreading to extend range."
+],
+[
+"Backscatter for agriculture",
+"Soil-moisture tags (IPSN 2020, IMWUT 2025, IMDEA 2025) and A-IoT for precision agriculture (2024).",
+"Directly relevant baselines for your paper."
+],
+[
+"Low-cost sensor calibration",
+"Many 2019–2025 papers calibrate SEN0193 and similar sensors.",
+"Use their calibration equations and error figures."
+],
+[
+"Interference-aware frequency hopping in backscatter",
+"Trident (2025) and ChannelDance (2024) pick channels dynamically.",
+"Same idea applied to FM channels supports your claim."
+],
+[
+"Green / zero-energy IoT and 6G",
+"0G networks and zero-energy device surveys (2023–2026).",
+"Motivation section of the review paper."
+]
+]
+}

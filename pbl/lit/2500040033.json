@@ -1,0 +1,509 @@
+{
+"reg": "2500040033",
+"project": "WakeLink: nanowatt AM wake-up receiver",
+"updated": "2026-12-21",
+"refs": [
+[
+"Wake-up receiver design specifications and architectures: a review (sensitivity −60 to −90 dBm, correlator back-ends)",
+"Journal of Low Power Electronics and Applications (MDPI), vol. 15, no. 4, art. 55",
+2025,
+"Journal",
+"https://mdpi.com/2079-9268/15/4/55"
+],
+[
+"A Systematic Review on Wake-up Radios Applied to Wireless Sensor Networks",
+"M. A. Spohn, C. M. Ranieri, A. R. da Silva, J. Ueyama, journal article (accepted Nov 2024)",
+2024,
+"Journal",
+"https://repositorio.usp.br/directbitstream/20fbe8bf-d285-431e-b124-b304a848d24e/3237433.pdf"
+],
+[
+"A −124-dBm Sensitivity Interference-Resilient Direct-Conversion Duty-Cycled Wake-Up Receiver Achieving 0.114 mW at 1.966-s Wake-Up Latency (4096-bit correlator)",
+"IEEE Journal of Solid-State Circuits, vol. 58, no. 6",
+2023,
+"Journal",
+"https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_ieee_primary_9917493"
+],
+[
+"A 1.54 mm², 264-GHz Wake-Up Receiver With Integrated Cryptographic Authentication for Ultra-Miniaturized Platforms",
+"E. Lee, M. I. W. Khan, X. Chen, U. Banerjee et al., A. P. Chandrakasan, IEEE Journal of Solid-State Circuits",
+2023,
+"Journal",
+"https://eecsg.mit.edu/?p=2450"
+],
+[
+"Ultralow-power MEMS-based phase-tracking FSK transceiver with embedded envelope-detector OOK wake-up receiver",
+"K. Tang, C. Yang, Y. Guo et al., C.-H. Heng (accepted-manuscript, IEEE JSSC submission)",
+2023,
+"Journal",
+"https://opus.lib.uts.edu.au/bitstream/10453/175763/2/RX%20Ultralow-Power%20MEMS-Based%20Transceiver%20With%20Wake-Up.pdf"
+],
+[
+"Schottky-diode wake-up receiver with improved signal detection, power and latency (packet error rate study)",
+"Sensors (PMC10575030)",
+2023,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC10575030"
+],
+[
+"Low-Power RF Wake-Up Receivers: Analysis, Tradeoffs, and Design (invited)",
+"P. P. Mercier, B. H. Calhoun, P.-H. P. Wang et al., IEEE Open Journal of the Solid-State Circuits Society",
+2022,
+"Journal",
+"https://bioee.ucsd.edu/papers/Low-Power%20RF%20Wake-Up%20Receivers-%20Analysis,%20Tradeoffs,%20and%20Design%20-%20Bowers%20(OJSSC,%202022).pdf"
+],
+[
+"A 22.3-nW, 4.55 cm² Temperature-Robust Wake-Up Receiver Achieving a Sensitivity of −69.5 dBm at 9 GHz",
+"H. Jiang et al., D. A. Hall, P. P. Mercier, IEEE Journal of Solid-State Circuits, vol. 55, no. 6",
+2020,
+"Journal",
+"https://bioee.ucsd.edu/papers/A%2022.3-nW,%204.55%20cm2%20Temperature-Robust%20Wake-Up%20Receiver%20Achieving%20a%20Sensitivity%20of%20%E2%88%9269.5%20dBm%20at%209%20GHz%20-%20Mercier%20(JSSC,%202020).pdf"
+],
+[
+"Low-Power RFED Wake-Up Receiver Design for Low-Cost Wireless Sensor Network Applications (868 MHz, passive, ≈−50 dBm)",
+"Sensors 20(22):6406",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7697874"
+],
+[
+"A Clockless Temperature-Compensated Nanowatt Analog Front-End for Wake-Up Radios Based on a Band-Pass Envelope Detector",
+"IEEE Transactions on Circuits and Systems I 67(8):2612–2624 (DOI 10.1109/TCSI.2020.2987850)",
+2020,
+"Journal",
+"https://cris.unibo.it/retrieve/e1dcb336-c159-7715-e053-1705fe0a6cc9/Merged_final.pdf"
+],
+[
+"IEEE 802.11-Enabled Wake-Up Radio: Use Cases and Applications",
+"E. Lopez-Aguilera, I. Demirkol, E. Garcia-Villegas, J. Paradells, Sensors 20(1):66",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6983094/"
+],
+[
+"A Near-Zero-Power Wake-Up Receiver Achieving −69-dBm Sensitivity",
+"H. Jiang, P.-H. P. Wang, L. Gao et al. (UC San Diego), IEEE Journal of Solid-State Circuits",
+2018,
+"Journal",
+"https://bioee.ucsd.edu/papers/A%20Near-Zero-Power%20Wake-Up%20Receiver%20Achieving%20-69-dBm%20Sensitivity%20-%20Hall%20(JSSC,%202018).pdf"
+],
+[
+"Ultra Low Power Wake-Up Radios: A Hardware and Networking Survey",
+"R. Piyare, A. L. Murphy, C. Kiraly, P. Tosato, D. Brunelli, IEEE Communications Surveys & Tutorials",
+2017,
+"Journal",
+"https://iris.unitn.it/bitstream/11572/178985/5/2017-IEEE%20COMST-%20Rajeev.pdf"
+],
+[
+"Exploiting Concurrent Wake-Up Transmissions Using Beat Frequencies",
+"Sensors (PMC5579554)",
+2017,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5579554/"
+],
+[
+"An 868 MHz 7.5 µW wake-up receiver with −60 dBm sensitivity (envelope detector + AS3932)",
+"S. Bdiri et al., Journal of Sensors and Sensor Systems 5:433–446",
+2016,
+"Journal",
+"https://jsss.copernicus.org/articles/5/433/2016/jsss-5-433-2016.pdf"
+],
+[
+"Wake-up radio receiver based power minimization techniques for wireless sensor networks: A review",
+"University College Cork (peer-reviewed journal article)",
+null,
+"Journal",
+"https://research.ucc.ie/en/publications/wake-up-radio-receiver-based-power-minimization-techniques-for-wi/"
+],
+[
+"A 193-nW Wake-Up Receiver Achieving −84.5-dBm Sensitivity for Green Wireless Communications (31-bit correlator)",
+"TU Dresden, peer-reviewed journal article",
+null,
+"Journal",
+"https://fis.tu-dresden.de/portal/de/publications/a-193nw-wakeup-receiver-achieving-845dbm-sensitivity-for-green-wireless-communications(e2cb88c6-3cdc-40e9-a8e2-f4321239177d).html"
+],
+[
+"On the Impact of Overcoming Wake-up Radio Limitations on the Performance of Energy Aware Routing in WSNs",
+"A. V. Sheshashayee, C. Petrioli, S. Basagni",
+2024,
+"Conference",
+"https://ece.northeastern.edu/fac-ece/basagni/papers/SheshashayeePB24.pdf"
+],
+[
+"An Efficient Low-power Wake-up Receiver Architecture for Power Saving for Transmitter and Receiver Communications",
+"SENSORNETS 2021, pp. 61–68 (DOI 10.5220/0010236400610068)",
+2021,
+"Conference",
+"https://www.scitepress.org/Papers/2021/102364/102364.pdf"
+],
+[
+"A Performance Study of the Behavior of the Wake-Up Radio in Real-World Noisy Environments",
+"S. L. Sampayo, J. Montavont, T. Noel, EWSN",
+2020,
+"Conference",
+"https://www.ewsn.org/file-repository/ewsn2020/206_211_sampayo.pdf"
+],
+[
+"A 0.42 nW 434 MHz −79.1 dBm Wake-Up Receiver with a Time-Domain Integrator",
+"IEEE ISSCC, session 28.1 (11-bit OOK wake-up code with on-chip correlator)",
+2019,
+"Conference",
+"https://global-uploads.webflow.com/5e10d18b946b125bbbb06e55/614a509d630a3f65eae109dc_WiLO_Networks-Executive_Summary.pdf"
+],
+[
+"Nanowatt wake-up receivers: exploring power and sensitivity trade-offs",
+"IEEE International Microwave Symposium (IMS) workshop talk",
+2018,
+"Conference",
+"https://2018.ims-ieee.org/paper_abstract/610"
+],
+[
+"A 4.5 nW Wake-Up Radio with −69 dBm Sensitivity",
+"H. Jiang, P.-H. P. Wang, L. Gao, P. Sen, Y.-H. Kim, G. M. Rebeiz, D. A. Hall, P. P. Mercier, IEEE ISSCC, session 24.5",
+2017,
+"Conference",
+"https://bioee.ucsd.edu/papers/A%204.5nW%20Wake-Up%20Radio%20with%20-69dBm%20Sensitivity%20-%20Mercier%20(ISSCC,%202017).pdf"
+],
+[
+"A 400 MHz 4.5 nW −63.8 dBm Sensitivity Wake-up Receiver Employing an Active Pseudo-Balun Envelope Detector",
+"P.-H. P. Wang, H. Jiang, L. Gao et al., ESSCIRC (slides)",
+2017,
+"Conference",
+"https://bioee.ucsd.edu/papers/A%20400%20MHz%204.5%20nW%20-63.8%20dBm%20Sensitivity%20Wake-up%20Receiver%20Employing%20an%20Active%20Pseudo-Balun%20Envelope%20Detector%20-%20Hall%20(ESSCIRC,%202017)%20-%20Slides.pdf"
+],
+[
+"An 8.3 nW −72 dBm Event Driven IoE Wake up Receiver RF Front End",
+"J. Moody, P. Bassirian, A. Roy et al., B. Calhoun, S. M. Bowers, European Microwave Integrated Circuits Conference (EuMIC)",
+2017,
+"Conference",
+"https://www.eumwa.org/knowledge-center/EUMW2017/EUMIC17/MI170331.PDF"
+],
+[
+"Low-Power wake up receiver based on Surface Acoustic Wave Correlator (LFM + passive matched filter)",
+"S. Abughannam, C. Scheytt, Kleinheubacher Tagung",
+2017,
+"Conference",
+"https://ris.uni-paderborn.de/record/24215"
+],
+[
+"A 3-µW 868-MHz wake-up receiver with −83 dBm sensitivity and scalable data rate (two 31-bit correlating decoders)",
+"H. Milosiu, D. Fruhsorger, S. Lensing et al., ESSCIRC (DOI 10.1109/ESSCIRC.2013.6649154)",
+2013,
+"Conference",
+"https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........23602891e577ef9a057a090716dcae68"
+],
+[
+"A 5 nW Wake-Up Receiver With Better Than −63 dBm Sensitivity via an Active Pseudo-Differential Envelope Detector",
+"P. P. Mercier, P.-H. P. Wang, H. Jiang et al., UC San Diego (DTIC)",
+null,
+"Conference",
+"https://apps.dtic.mil/sti/pdfs/AD1052575.pdf"
+],
+[
+"System Analysis of a Wake-Up Receiver Based on Surface Acoustic Wave Correlator",
+"Paderborn University, URSI AT-RASC (IEEE)",
+null,
+"Conference",
+"https://ris.uni-paderborn.de/record/24195.bibtex"
+],
+[
+"A LoRa-Compatible Receiver with Programmable Noise-Power Trade-Off and Integrated Wake-Up Mode",
+"arXiv:2610.20677",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2610.20677"
+],
+[
+"Rethinking Battery-free Sensing Communication via Wake-up Radios",
+"arXiv:2608.25292",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2608.25292"
+],
+[
+"WAKEMOD: an open-source 868 MHz wake-up transceiver module (6.9 µW idle, −72.6 dBm)",
+"arXiv:2505.21529",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2505.21529"
+],
+[
+"Energy-Efficient Internet of Things Monitoring with Content-Based Wake-Up Radio",
+"arXiv:2312.04294",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2312.04294"
+],
+[
+"A Schottky-Diode-Based Wake-Up Receiver for IoT Applications",
+"M. Elhebeary, S. Hanna, S. Pamarti, D. Cabric, C.-K. K. Yang, arXiv:2106.00140",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2106.00140v1.pdf"
+],
+[
+"eWake: A Novel Architecture for Semi-Active Wake-Up Radios Attaining Ultra-High Sensitivity at Extremely-Low Consumption (580 nA, beyond −70 dBm, addressing)",
+"University of Thessaly, arXiv:2103.15969",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2103.15969.pdf"
+],
+[
+"Ultra-Low-Power IoT Communications: A novel address decoding approach for wake-up receivers",
+"arXiv:2111.07607",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2111.07607"
+],
+[
+"IEEE 802.11ba — Extremely Low Power Wi-Fi for Massive Internet of Things — Challenges, Open Issues, Performance Evaluation",
+"D. Bankov, E. Khorov, A. Lyakhov, E. Stepanova, arXiv:1909.00594",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1909.00594"
+],
+[
+"T-ROME: A Simple and Energy Efficient Tree Routing Protocol for Low-Power Wake-up Receivers (false positive/negative wake-ups)",
+"arXiv:1702.03880",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1702.03880"
+],
+[
+"PhD dissertation on near-zero-power event-driven wake-up receivers (correlator, comparator and oscillator design)",
+"Haowei Jiang, University of California San Diego (advisers P. P. Mercier, G. M. Rebeiz)",
+2019,
+"Thesis",
+"https://escholarship.org/content/qt6m01s3vf/qt6m01s3vf.pdf"
+],
+[
+"Ultra Low-Power Frequency Synthesizers for Duty Cycled IoT Radios (doctoral thesis)",
+"R. Thirunarayanan, EPFL",
+2016,
+"Thesis",
+"https://infoscience.epfl.ch/handle/20.500.14299/126283"
+],
+[
+"Analog front-end for medium-range wake-up radio (active/passive envelope detector, comparator; PhD thesis)",
+"A. Elgani, University of Bologna",
+null,
+"Thesis",
+"https://amsdottorato.unibo.it/id/eprint/10063/1/Tesi_Alessia_Elgani.pdf"
+],
+[
+"Direct-detection 2.44 GHz wake-up receiver based on a BPSK SAW correlator on LiNbO3 (PhD thesis)",
+"University of Münster",
+null,
+"Thesis",
+"https://epflicht.ulb.uni-muenster.de/download/pdf/1010081"
+],
+[
+"IEEE 802.11ba: ultra-low power wake-up radio standard (book)",
+"IEEE Standards Association",
+null,
+"Book",
+"https://find.mtsu.edu/vufind/Record/in00006433857"
+],
+[
+"IEEE Technology Report on Wake-Up Radio: application, market and technology impact of low-power 802.11 (802.11ba battery life improvement)",
+"IEEE Standards Association",
+2017,
+"Standard",
+"https://ieeexplore.ieee.org/document/8055459"
+],
+[
+"Zero-power radio receivers with SAW correlators (Sandia report)",
+"OSTI",
+null,
+"Report",
+"https://www.osti.gov/servlets/purl/919638"
+],
+[
+"RFicient 2017 brochure: <3 µA at 1.8 V, −80 dBm, 130-nm CMOS",
+"Fraunhofer IIS",
+2017,
+"Whitepaper",
+"https://www.iis.fraunhofer.de/content/dam/iis/en/doc/il/ics/ic-design/RFicient_2017.pdf"
+],
+[
+"RFicient – Ultra-Low-Power Receiver Technology (white paper and product page)",
+"Fraunhofer IIS",
+null,
+"Whitepaper",
+"https://www.iis.fraunhofer.de/en/ff/sse/ic-design/rf-ic/wakeup.html"
+],
+[
+"FH101RF evaluation kit data sheet",
+"LZE GmbH / Fraunhofer IIS",
+2024,
+"Datasheet",
+"https://cdn.shopify.com/s/files/1/0315/0879/1435/files/DATA_SHEET_RFicient_ULTRA-LOW_POWER_WAKE-UP_RECEIVER_FH101RF_EvalKit_0107.pdf"
+],
+[
+"ADG902 reflective SPST switch (for OOK test transmitters) datasheet",
+"Analog Devices",
+2017,
+"Datasheet",
+"https://www.analog.com:443/media/en/technical-documentation/data-sheets/ADG901_902.pdf"
+],
+[
+"LF Wakeup Receiver overview: AS3930/AS3932/AS3933 (2.7 µA, 80–100 µVrms)",
+"ScioSense / ams",
+2015,
+"Datasheet",
+"https://www.sciosense.com/wp-content/uploads/2023/12/AS3933-LF-wakeup-Rx.pdf"
+],
+[
+"AS3933-AN01 Demoboard description (correlator, wake-up transmitter board)",
+"ams application note",
+2013,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/588/ams_AS3933_AN01_DB-1214801.pdf"
+],
+[
+"AS3933 3D Low Frequency Wakeup Receiver datasheet (15–150 kHz, 16/32-bit Manchester correlator)",
+"austriamicrosystems / ams",
+null,
+"Datasheet",
+"https://www1.futureelectronics.com/doc/AUSTRIAMICROSYSTEMS/AS3933-BQFT.pdf"
+],
+[
+"AS3932 3D Low Frequency Wakeup Receiver datasheet (16-bit pattern, false wake-up counter)",
+"ams",
+null,
+"Datasheet",
+"https://dtsheet.com/doc/1405203/datasheet"
+],
+[
+"RFicient FH101RF Ultra-low Power Wake-Up Receiver fact sheet (16-bit ID, tri-band, −80 dBm)",
+"Fraunhofer IIS",
+null,
+"Datasheet",
+"https://iis.fraunhofer.de/content/dam/iis/de/doc/sse/factsheets/factsheet-rficient-fh101rf.pdf"
+],
+[
+"US 10,804,946: Low power wake-up receiver",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10804946"
+],
+[
+"US 8,638,888: Analog correlation technique for ultra low power receivers (64-bit codes, inherent address decoding)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8638888"
+],
+[
+"US 7,324,800: Wake-up system with passive correlators",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7324800"
+],
+[
+"US 7,593,455: Terminal performing low-power wake-up with a SAW matched filter",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7593455"
+],
+[
+"US 9,967,820: Wake up radio device, circuit configuration and method (receiver ID + CRC)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9967820"
+],
+[
+"US 10,750,451: Methods and devices for sending and receiving wake-up frame (802.11ba)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10750451"
+],
+[
+"US 12,133,067: Secure low power transmission for 802.11ba",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12133067"
+],
+[
+"US 7,782,804: Remote wireless activation and communication (duty cycle, pattern length, tolerated bit errors)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7782804"
+],
+[
+"fh101rf: C and Rust driver for the FH101RF wake-up radio",
+"GitHub (trembel)",
+2024,
+"Software",
+"https://awesome.ecosyste.ms/projects/github.com%2Ftrembel%2Ffh101rf"
+],
+[
+"Ultralow-Power Receivers: Overcoming Battery Limitations to Facilitate Self-Powered Operation",
+"University of Michigan WICS group, IEEE Solid-State Circuits Magazine (Summer)",
+2021,
+"Article",
+"https://wics.engin.umich.edu/wp-content/uploads/sites/35/2021/09/Ultralow-Power-Receivers_-Overcoming-Battery-Limitations-to-Facilitate-Self-Powered-Operation.pdf"
+]
+],
+"gaps": [
+[
+"Address set by component values",
+"Commercial WuRx (AS3933, FH101RF) and papers match addresses digitally with shift registers or on-chip correlators.",
+"A passive RC/LC network tuned to the OOK address pattern so no logic is awake – the patent claim."
+],
+[
+"Discrete-component nanowatt designs",
+"Nanowatt results are mostly in CMOS ICs (JSSC/ISSCC); discrete PCB designs sit at hundreds of nA to µW (eWake 580 nA, 7.5 µW JSSS).",
+"Report a discrete design with measured current and sensitivity and compare on the FoM used by Mercier et al."
+],
+[
+"False wake-ups per day in real environments",
+"EWSN 2020 measured WuR behaviour in noisy environments; few papers report false wake-ups per day vs address length.",
+"Measure false wake-ups/day in a hostel or lab for 4, 8 and 16-bit addresses."
+],
+[
+"Address length vs sensitivity trade-off",
+"Correlation gain is known for digital correlators (31-bit, 4096-bit); not for passive analog address matching.",
+"Model and measure processing gain of the passive correlator."
+],
+[
+"Interoperability with LoRa/sub-GHz radios",
+"eWake uses LoRa OOK to wake nodes; 802.11ba defines Wi-Fi wake-up frames.",
+"Generate the wake-up pattern from a cheap LoRa or 433 MHz module."
+]
+],
+"trends": [
+[
+"Standardised wake-up radios",
+"IEEE 802.11ba (Wi-Fi WUR) and 3GPP low-power wake-up signals.",
+"Cite as the industry direction; your design is a non-standard low-cost alternative."
+],
+[
+"Commercial ULP wake-up ICs",
+"FH101RF (<3 µA, 16-bit ID), AS3933 (2.7 µA).",
+"Use as baselines in your comparison table."
+],
+[
+"Nanowatt CMOS WuRx with correlators",
+"4.5 nW at −69 dBm (2017–2018); 0.42 nW (ISSCC 2019); −124 dBm duty-cycled (JSSC 2023).",
+"Define your FoM using these numbers."
+],
+[
+"Security in wake-up",
+"Cryptographic authentication in WuRx (JSSC 2023, 264 GHz).",
+"Discuss replay/denial-of-sleep attacks on your address."
+],
+[
+"Battery-free sensing with wake-up radios",
+"2025–2026 preprints combine WuR and energy harvesting.",
+"Future version could be powered by a small solar cell."
+]
+]
+}
