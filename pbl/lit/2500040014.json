@@ -1,0 +1,568 @@
+{
+"reg": "2500040014",
+"project": "CR-Meter: community-radio compliance monitor",
+"updated": "2026-12-21",
+"refs": [
+[
+"Automated diagnosis system of broadcast transmitter faults based on Ember and an expert system (Chinese, English abstract)",
+"Zhao Xiaoling, Audio Engineering (电声技术) 48(1)",
+2024,
+"Journal",
+"https://search.napstic.cn/literature/periodical/010diansjs202401035"
+],
+[
+"Fault warning and diagnostic system for broadcasting and television transmitters based on Drools (Chinese, English abstract)",
+"Radio & TV Broadcast Engineering",
+2024,
+"Journal",
+"https://search.napstic.cn/literature/periodical/010gbydsjs202404021"
+],
+[
+"Research and design of an intelligent monitoring system for medium-wave broadcasting transmitters (Chinese, English abstract)",
+"Video Engineering (电视技术)",
+2024,
+"Journal",
+"https://search.napstic.cn/literature/periodical/010dsjs202412015"
+],
+[
+"Low-Cost Sensor Based on SDR Platforms for TETRA Signals Monitoring",
+"Sensors 21(9):3160 (DOI 10.3390/s21093160)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8124609"
+],
+[
+"Automatic Modulation Classification Based on Deep Feature Fusion for High Noise Level and Large Dynamic Input",
+"H. Han, Z. Ren, L. Li, Z. Zhu, Sensors 21(6):2117",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003108/"
+],
+[
+"Electrosense: Open and Big Spectrum Data",
+"S. Rajendran, R. Calvo-Palomino, M. Fuchs et al., IEEE Communications Magazine (arXiv:1703.09989)",
+2018,
+"Journal",
+"https://arxiv.org/pdf/1703.09989"
+],
+[
+"FPGA-Based Simultaneous Multichannel FM Broadcast Receiver for Audio Indexing Applications in Consumer Electronics Scenarios",
+"B. Happi Tietche, O. Romain, B. Denby, F. de Dieuleveult, IEEE Transactions on Consumer Electronics",
+2012,
+"Journal",
+"https://www.institut-langevin.espci.fr/IMG/pdf/06414980_official_consumerelec.pdf"
+],
+[
+"Receiver I/Q Imbalance: Tone Test, Sensitivity Analysis, and the Universal Software Radio Peripheral",
+"IEEE journal article (IEEE Xplore 5280212)",
+null,
+"Journal",
+"https://ieeexplore.ieee.org/document/5280212"
+],
+[
+"Spectrum Monitoring Network: Tradeoffs, Results, and Future Directions",
+"P. Mathys, University of Colorado Boulder, Proceedings of the GNU Radio Conference",
+2019,
+"Conference",
+"https://pubs.gnuradio.org/index.php/grcon/article/view/60"
+],
+[
+"Spectrum monitoring with low-cost wideband SDR sensors (IPSN paper)",
+"R. Calvo-Palomino et al., ACM/IEEE IPSN",
+2015,
+"Conference",
+"https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/1499/Spectrum_IPSN2015.pdf?sequence=1"
+],
+[
+"Demo: A Low-cost Sensor Platform for Large-scale Wideband Spectrum Monitoring",
+"R. Calvo-Palomino, D. Pfammatter et al., ACM/IEEE IPSN (DOI 10.1145/2737095.2737124)",
+2015,
+"Conference",
+"https://dspace.networks.imdea.org/bitstream/20.500.12761/1500/1/demo_IPSN2015.pdf"
+],
+[
+"Lightweight real-time deep-learning automatic modulation classifier for spectrum monitoring",
+"NSF Public Access Repository",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10441723"
+],
+[
+"CNN-LSTM Hybrid Architecture for Over-the-Air Automatic Modulation Classification Using SDR (custom FM transmitter tests)",
+"D. Padhya, K. Acharya, B. K. Dahal, D. B. Kshatri, arXiv:2511.21040",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2511.21040v2"
+],
+[
+"Lightweight R-value based automatic modulation classification (limits for FM/PSK constant-envelope signals)",
+"arXiv:2506.19956",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2506.19956"
+],
+[
+"Utilizing Machine Learning for Signal Classification and Noise Reduction in Amateur Radio",
+"arXiv:2402.17771",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2402.17771"
+],
+[
+"Automatic Modulation Classification with Deep Neural Networks",
+"arXiv:2301.11773",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2301.11773"
+],
+[
+"Electrosense+: Empowering People to Decode the Radio Spectrum",
+"arXiv:1811.12265",
+2018,
+"Preprint",
+"https://www.arxiv.org/pdf/1811.12265"
+],
+[
+"RadioHound: A Pervasive Sensing Network for Sub-6 GHz Dynamic Spectrum Monitoring (RTL-SDR + Raspberry Pi)",
+"N. Kleber, J. Chisum, A. Striegel, B. Hochwald et al., arXiv:1610.06212",
+2016,
+"Preprint",
+"https://arxiv.org/pdf/1610.06212.pdf"
+],
+[
+"Low-cost RF component tester and spectrum analysis with HackRF and RTL-SDR, with full SDR hardware characterisation (MSc thesis)",
+"Vogrig, Politecnico di Milano",
+2025,
+"Thesis",
+"https://www.politesi.polimi.it/bitstream/10589/240835/9/2025_07_Vogrig_Tesi_01.pdf"
+],
+[
+"Monitoring of FM broadcast frequency deviation and multiplex power with a laboratory analyser and an RTL-SDR (bachelor thesis, Czech, English abstract)",
+"T. Pícha, Czech Technical University in Prague",
+2019,
+"Thesis",
+"https://dspace.cvut.cz/bitstream/handle/10467/79766/F3-BP-2019-Picha-Tomas-monitorovani_zdvihu%20frekvencne_modulovaneho_signalu_systemu_rozhlasoveho_vysilani.pdf"
+],
+[
+"Crowdsourced spectrum monitoring with low-cost SDR sensors (PhD thesis, Electrosense)",
+"R. Calvo-Palomino, Universidad Carlos III de Madrid",
+2019,
+"Thesis",
+"https://e-archivo.uc3m.es/bitstream/10016/31059/1/tesis_roberto_calvo_palomino_2019.pdf"
+],
+[
+"Rec. ITU-R SM.443-5: Bandwidth measurement at monitoring stations (β% occupied-bandwidth method)",
+"ITU-R",
+2026,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.443-5-202610-I!!PDF-E.pdf"
+],
+[
+"Rec. ITU-R SM.328-12: Spectra and bandwidth of emissions",
+"ITU-R",
+2025,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.328-12-202509-I!!PDF-E.pdf"
+],
+[
+"Revised Policy Guidelines for setting up Community Radio Stations in India (13 Feb 2024)",
+"Ministry of Information and Broadcasting",
+2024,
+"Standard",
+"https://www.slideshare.net/slideshow/revised-policy-guidelines-for-setting-up-community-radio-stations-in-india-13022024pdf/266319327"
+],
+[
+"EBU R 128 s3: Loudness in Radio (v2) – MPX power limiting and FM deviation",
+"European Broadcasting Union",
+2021,
+"Standard",
+"https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r128s3v2_0.pdf"
+],
+[
+"EBU Tech 3401: Loudness in radio production and distribution (FM, DAB, streaming)",
+"European Broadcasting Union",
+2021,
+"Standard",
+"https://tech.ebu.ch/files/live/sites/tech/files/shared/tech/tech3401v2_0.pdf"
+],
+[
+"Method of measuring the maximum frequency deviation of FM broadcast emissions at monitoring stations (Rec. ITU-R SM.1268-5)",
+"ITU-R",
+2019,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1268-5-201908-I!!PDF-E.pdf"
+],
+[
+"Amendment order to Community Radio policy guidelines (transmitter and antenna location)",
+"Ministry of Information and Broadcasting",
+2018,
+"Standard",
+"https://www.mib.gov.in/sites/default/files/2024-12/order_for_amendment_in_policy_guidelines_compressed-1_0.pdf"
+],
+[
+"Rec. ITU-R SM.1268-4 (spectrum-mask go/no-go test and deviation/MPX-power method)",
+"ITU-R",
+2017,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1268-4-201711-S!!PDF-E.pdf"
+],
+[
+"EBU Tech 3341: Loudness Metering, 'EBU Mode' metering to supplement R 128 (v3.0)",
+"European Broadcasting Union",
+2016,
+"Standard",
+"https://tech.ebu.ch/docs/tech/tech3341.pdf"
+],
+[
+"EBU Tech 3343: Guidelines for production of programmes in accordance with R 128",
+"European Broadcasting Union",
+2016,
+"Standard",
+"https://tech.ebu.ch/docs/tech/tech3343.pdf"
+],
+[
+"Rec. ITU-R SM.1268-3",
+"ITU-R",
+2014,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1268-3-201408-S!!PDF-E.pdf"
+],
+[
+"Rec. ITU-R SM.1268-2: deviation and multiplex power during normal programme operation",
+"ITU-R",
+2011,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.1268-2-201102-S!!PDF-E.pdf"
+],
+[
+"Rec. ITU-R SM.443-4: Bandwidth measurement at monitoring stations",
+"ITU-R",
+2007,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/sm/R-REC-SM.443-4-200702-I!!PDF-E.pdf"
+],
+[
+"Rec. ITU-R BS.1770: Algorithms to measure audio programme loudness and true-peak audio level",
+"ITU-R",
+2007,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-1-200709-S!!PDF-E.pdf"
+],
+[
+"Policy Guidelines for setting up Community Radio Stations in India (2006): ERP 100 W, up to 250 W case by case",
+"Ministry of Information and Broadcasting",
+2006,
+"Standard",
+"https://mib.gov.in/sites/default/files/Guidelines%202006.pdf"
+],
+[
+"Diagnosing Common FM and TV Transmitter Faults and Implementing Proven Preventive Strategies",
+"Zenodo record",
+2026,
+"Report",
+"https://zenodo.org/records/18598774"
+],
+[
+"Community Radio Network expands to 540 stations; max ERP 100 W (Lok Sabha reply)",
+"Press Information Bureau, MIB",
+2025,
+"Report",
+"https://pib.gov.in/PressReleasePage.aspx?PRID=2147951"
+],
+[
+"Beyond the signal: community radio and disaster resilience in the Indian Himalayan Region (532 sanctioned stations, Mar 2025)",
+"A. Jena, Shiv Nadar University",
+2025,
+"Report",
+"https://snu.edu.in/site/assets/files/22195/issue_brief_by_aniruddha_jena_on_community_radio-_december_2025.pdf"
+],
+[
+"Revised Policy Guidelines released at Regional Community Radio Sammelan (South); 20 years of community radio",
+"Press Information Bureau, MIB",
+2024,
+"Report",
+"https://pib.gov.in/PressReleasePage.aspx?PRID=2005565"
+],
+[
+"Report ITU-R SM.2048-1: Use of the x dB bandwidth criterion for out-of-band spectral properties",
+"ITU-R",
+2023,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-SM.2048-1-2023-PDF-E.pdf"
+],
+[
+"Recommendations on low-power FM and community radio issues",
+"TRAI",
+2023,
+"Report",
+"https://www.trai.gov.in/sites/default/files/Recommendations_21092023_0.pdf"
+],
+[
+"Consultation paper on low-power FM (drive-in theatres; emergency broadcasting uses)",
+"TRAI",
+2023,
+"Report",
+"https://trai.gov.in/sites/default/files/2024-09/CP_17042023.pdf"
+],
+[
+"Consultation paper on issues related to Community Radio Stations",
+"Telecom Regulatory Authority of India (TRAI)",
+2022,
+"Report",
+"https://www.trai.gov.in/sites/default/files/CP_21072022_0.pdf"
+],
+[
+"Report ITU-R BS.2213-4: Impact of audio signal processing and compression on terrestrial FM emissions at VHF (German deviation/MPX measurement spec)",
+"ITU-R",
+2017,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BS.2213-4-2017-PDF-E.pdf"
+],
+[
+"Report ITU-R BS.2213-2: Hungarian and French measurements of protection against exceeded MPX power",
+"ITU-R",
+2015,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BS.2213-2-2015-PDF-E.pdf"
+],
+[
+"Consultation paper on Community Radio (CRS policy 2002 and 2006 technical parameters)",
+"TRAI",
+2014,
+"Report",
+"https://trai.gov.in/sites/default/files/2024-09/C_Paper_Community_radio_final_21.5.14%20%281%29.pdf"
+],
+[
+"Report ITU-R BS.2213 (first edition)",
+"ITU-R",
+2011,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BS.2213-2011-MSW-E.docx"
+],
+[
+"Report ITU-R BS.2054-1: Audio levels and loudness",
+"ITU-R",
+2008,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BS.2054-1-2008-PDF-E.pdf"
+],
+[
+"Models 551 and 552 HD Radio Modulation Monitors (datasheet)",
+"Inovonics",
+2022,
+"Datasheet",
+"https://cdn.shopify.com/s/files/1/0070/5091/9983/files/551-and-552-datasheet-web-april-2022.pdf"
+],
+[
+"531N FM Modulation Analyzer with Networking: Installation and User Guide (specifications, AM-noise, subcarrier injection)",
+"Inovonics",
+2015,
+"Datasheet",
+"https://bgs.cc/content/INO-531N%20MANUAL.pdf"
+],
+[
+"R820T2 High Performance Low Power Digital TV Silicon Tuner (register description)",
+"Rafael Microelectronics",
+2011,
+"Datasheet",
+"https://groups.google.com/group/ultra-cheap-sdr/attach/474bcfae3bfd7/R820T2_Register_Description.pdf?part=0.1"
+],
+[
+"RTL2832U DVB-T COFDM Demodulator + USB 2.0 datasheet, Rev. 1.4",
+"Realtek",
+2010,
+"Datasheet",
+"https://homepages.uni-regensburg.de/%7Eerc24492/SDR/Data_rtl2832u.pdf"
+],
+[
+"531N FM Modulation Analyzer (product sheet)",
+"Inovonics",
+null,
+"Datasheet",
+"https://bgs.cc/content/INO-531N%20SS.pdf"
+],
+[
+"RTL-SDR Blog V3 datasheet (R820T2 tuner, RTL2832U, TCXO, direct sampling)",
+"RTL-SDR Blog (Mouser copy)",
+null,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/813/RTL_SDR_Blog_V3_Datasheet-3305974.pdf"
+],
+[
+"US 10,999,102: FM spectrum estimation relative to adjacent channel (deviation tracking)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10999102"
+],
+[
+"US 8,666,346: Robust FM modulation detector using signal autocorrelation",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8666346"
+],
+[
+"US 8,270,928: Signal analysis for an improved detection of noise from an adjacent channel",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8270928"
+],
+[
+"US 10,581,539: Systems and methods for detection of signal quality in broadcast signals",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10581539"
+],
+[
+"US 10,256,931: Detection of signal quality in digital radio broadcast signals (remote monitoring equipment)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10256931"
+],
+[
+"US 8,772,985 / 8,013,468: Self-diagnosing transmission system",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8772985"
+],
+[
+"US 10,601,527: Failure detection system of transmitting antennas",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10601527"
+],
+[
+"US 12,432,101: Modulation classification and demodulation system with a neural network",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12432101"
+],
+[
+"US 9,264,281: Wireless communication receiver with I/Q imbalance estimation and correction",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9264281"
+],
+[
+"Frequency Offset Calibration for Receivers (RTL-SDR example)",
+"MathWorks documentation",
+null,
+"Software",
+"https://au.mathworks.com/help/comm/ug/frequency-offset-calibration-for-receivers.html"
+],
+[
+"Modulation Classification with Deep Learning (includes broadcast FM class, SDR over-the-air test)",
+"MathWorks documentation",
+null,
+"Software",
+"https://in.mathworks.com/help/comm/ug/modulation-classification-with-deep-learning.html"
+],
+[
+"CalibrateSDR: calibrating SDR frequency offset with DAB+ (and Kalibrate-RTL with GSM)",
+"A. Hornig, RTL-SDR.com",
+null,
+"Software",
+"https://www.rtl-sdr.com/calibratesdr-calibrating-your-sdr-frequency-offset-with-dab/"
+],
+[
+"Frequency Deviation Measurement with an RTL-SDR Dongle (Bessel-zero method)",
+"C. F. Milazzo (KP4MD)",
+2018,
+"Article",
+"https://www.qsl.net/kp4md/freqdev.htm"
+],
+[
+"A Road Test of the Inovonics 531N for FM",
+"R. Rudman, The Broadcasters' Desktop Resource",
+2016,
+"Article",
+"https://www.thebdr.net/?p=1511"
+],
+[
+"Inovonics retires the 531N mod monitor; succeeded by the 541",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/tech-and-gear/products/inovonics-retires-531n-mod-monitor"
+],
+[
+"DEVA DB4004 digital FM modulation analyzer: monitors up to 50 stations, alerts outside ITU-R ranges",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/?p=46704"
+]
+],
+"gaps": [
+[
+"Off-air root cause of over-deviation",
+"Commercial monitors (Inovonics 531N/541, DEVA DB4004) raise an over-modulation alarm but do not say why it happened.",
+"Classify the cause (audio processor, clipping, mis-set exciter) from the received MPX alone: the patent claim."
+],
+[
+"Accuracy of RTL-SDR deviation measurement",
+"A CTU Prague thesis (2019) compared RTL-SDR with a lab analyser and listed receiver flaws; no published on-line calibration that reaches ITU-R SM.1268 accuracy.",
+"Calibrate gain flatness, frequency offset and I/Q imbalance on-line and report error against a calibrated analyser (IEEE TIM paper)."
+],
+[
+"Community radio compliance data for India",
+"About 540 sanctioned stations with a 100 W ERP limit; no published survey of their deviation, MPX power or occupied bandwidth.",
+"A multi-station measurement campaign in Andhra Pradesh/Telangana is a publishable dataset."
+],
+[
+"Plain-language reporting",
+"ITU-R methods give numbers and masks; station volunteers need simple advice.",
+"Map each violation to a fix in plain words (Telugu/English) – usability study."
+],
+[
+"MPX power plus loudness together",
+"EBU R 128 s3 notes there is no unanimous use of MPX power limiting; loudness and deviation are usually measured by separate tools.",
+"One device that logs BS.1770 loudness, MPX power (BS.412) and peak deviation on the same timeline."
+],
+[
+"Machine learning for analog FM faults",
+"Most AMC papers classify modulation type, not faults inside an FM broadcast.",
+"Train a small classifier on labelled fault recordings captured with your own low-power test transmitter into a dummy load."
+]
+],
+"trends": [
+[
+"Low-cost SDR spectrum monitoring networks",
+"Electrosense, RadioHound and IPSN 2015 sensors use RTL-SDR + Raspberry Pi below $100 per node.",
+"Build CR-Meter on the same platform and cite their accuracy studies."
+],
+[
+"Loudness-based audio levelling",
+"ITU-R BS.1770 and EBU R 128 s3 (2021) push radio towards LUFS targets and MPX power limits.",
+"Report LUFS alongside deviation so stations see both."
+],
+[
+"Updated ITU-R measurement texts",
+"SM.1268-5 (2019, edited 2023), SM.443-5 (2026) and SM.328-12 (2025) are the current methods.",
+"Implement Annex 1 mask test and Annex 2 deviation/MPX method exactly as written."
+],
+[
+"Deep-learning AMC on SDR",
+"CNN/LSTM classifiers tested over the air (2023–2025 arXiv papers).",
+"Use a tiny model on the Pi for fault classification."
+],
+[
+"Expert-system transmitter diagnosis",
+"Chinese broadcast-engineering journals (2024) report rule-based and Drools fault diagnosis.",
+"Compare your off-air classifier with rule-based diagnosis."
+],
+[
+"Growth of community radio in India",
+"Revised policy (2024), 540 stations sanctioned (2025), support scheme 2026–31.",
+"Market size and user group for the product."
+]
+]
+}
