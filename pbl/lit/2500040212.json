@@ -1,0 +1,418 @@
+{
+"reg": "2500040212",
+"project": "KeyFromAir: physical-layer keys for drone and satellite links",
+"updated": "2026-12-21",
+"refs": [
+[
+"Advancements in physical layer key generation: a review on channel reciprocity and IoT security",
+"S. S. A. Shah et al., TELKOMNIKA",
+2025,
+"Journal",
+"https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/27340/12194"
+],
+[
+"Stealth in Motion: A Doppler Shift Induced Secret Key for Securing Air-Ground Communications",
+"Q. Wang, S. Bai, W. Sun, W. Hu, Y. Liu",
+2025,
+"Journal",
+"https://scholars.hkbu.edu.hk/en/publications/stealth-in-motion-a-doppler-shift-induced-secret-key-for-securing/"
+],
+[
+"Physical Layer Key Generation of LEO Satellite Communication Based on OTFS Technology",
+"Xi'an Jiaotong University",
+2024,
+"Journal",
+"https://scholar.xjtu.edu.cn/en/publications/physical-layer-key-generation-of-leo-satellite-communication-base/"
+],
+[
+"Securing NextG networks with physical-layer key generation: A survey",
+"Security and Safety (EDP Sciences)",
+2023,
+"Journal",
+"https://ouci.dntb.gov.ua/works/4N3PYV6l"
+],
+[
+"High-Rate Secret Key Generation Using Physical Layer Security and PUFs (A2A UAV)",
+"IEEE Open Journal of the Communications Society",
+2023,
+"Journal",
+"https://doaj.org/article/5668f39155244960991a0528eac2f46e"
+],
+[
+"Precoder Design for Physical-Layer Security and Authentication in Massive MIMO UAV Communications",
+"S. J. Maeng, Y. Yapıcı, İ. Güvenç et al.",
+2022,
+"Journal",
+"https://www.osti.gov/pages/servlets/purl/1882408"
+],
+[
+"Key Generation for Internet of Things: A Contemporary Survey",
+"W. Xu, S. Jha, W. Hu, ACM Computing Surveys (arXiv:2007.15956)",
+2021,
+"Journal",
+"https://arxiv.org/pdf/2007.15956"
+],
+[
+"A Channel Perceiving Attack on Long-Range Key Generation and Its Countermeasure (LoRa testbed)",
+"L. Yang, Y. Gao, J. Zhang, S. Camtepe, D. Jayalath, arXiv:1910.08770",
+2021,
+"Journal",
+"https://arxiv.org/pdf/1910.08770v3.pdf"
+],
+[
+"Channel state information-based cryptographic key generation for ITS (USRP B210, 802.11p)",
+"HAL",
+2021,
+"Journal",
+"https://hal.archives-ouvertes.fr/hal-03509899"
+],
+[
+"A survey of key generation from wireless channels for lightweight IoT security",
+"J. Zhang, G. Li, A. Marshall, A. Hu, L. Hanzo, IEEE Access",
+2020,
+"Journal",
+"https://eprints.soton.ac.uk/442765/1/manuscript_clean.pdf"
+],
+[
+"Physical Layer Key Generation in 5G and Beyond Wireless Communications: Challenges and Opportunities",
+"G. Li, C. Sun, J. Zhang, E. Jorswieck, B. Xiao, A. Hu, Entropy 21(5):497",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7514987/"
+],
+[
+"Physical Layer Key Generation in 5G Wireless Networks",
+"L. Jiao, N. Wang, P. Wang, A. Alipour-Fanid, J. Tang, K. Zeng, IEEE Wireless Comms (arXiv:1908.10362)",
+2019,
+"Journal",
+"https://arxiv.org/pdf/1908.10362"
+],
+[
+"One-way information reconciliation with concatenated LDPC codes for QKD",
+"Cybersecurity (Springer)",
+2019,
+"Journal",
+"https://link.springer.com/content/pdf/10.1186/s42400-019-0033-z.pdf"
+],
+[
+"Physical characteristics of wireless communication channels for secret key establishment: a survey",
+"M. Bottarelli et al., Computers & Security",
+2018,
+"Journal",
+"https://publications.aston.ac.uk/id/eprint/44621/1/Physical_characteristics_of_wireless_communication_channels_for_secret_key_establishment.pdf"
+],
+[
+"Channel reciprocity based key establishment techniques: a survey",
+"Wireless Networks (Springer)",
+2015,
+"Journal",
+"https://link.springer.com/10.1007/s11276-014-0841-8"
+],
+[
+"Information-theoretically Secret Key Generation for Fading Wireless Channels",
+"C. Ye, S. Mathur, A. Reznik, Y. Shah, W. Trappe, N. Mandayam, IEEE TIFS",
+2010,
+"Journal",
+"https://ar5iv.arxiv.org/html/0910.5027"
+],
+[
+"Physical layer secret key generation for A2G UAV MIMO in FDD (ERASE attack)",
+"University of Surrey",
+null,
+"Journal",
+"https://openresearch.surrey.ac.uk/permalink/44SUR_INST/15d8lgh/alma99822252402346"
+],
+[
+"On-the-shoulder attack vs dipole spacing in SKG",
+"URSI EMTS",
+2025,
+"Conference",
+"https://www.ursi.org/proceedings/commission/ComB/EMTS/2025/papers/199.pdf"
+],
+[
+"Physical Layer Encryption for UAV-to-Ground Communications",
+"A. Maksud, Y. Hua, IEEE ICC Workshops",
+2022,
+"Conference",
+"https://intra.engr.ucr.edu/~yhua/Reprint_Maksud_Hua_ICC_2022.pdf"
+],
+[
+"Physical Layer Security against an Informed Eavesdropper in Underwater Acoustic Channels: Reconciliation and Privacy Amplification",
+"G. Sklivanitis, K. Pelekanakis, S. A. Yıldırım et al.",
+2022,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10373890"
+],
+[
+"Secret key generation based on 3D spatial angles for UAV communications",
+"K. Lin, Z. Ji, Y. Zhang, G. Chen, P. L. Yeoh, Z. He, IEEE WCNC",
+2021,
+"Conference",
+"https://pure.bit.edu.cn/zh/publications/secret-key-generation-based-on-3d-spatial-angles-for-uav-communic"
+],
+[
+"Real-time 802.11 SDR integration of channel-state-based key generation",
+"NSF PAR",
+2020,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10226799"
+],
+[
+"Practical Secret-Key Generation by Full-Duplex Nodes with Residual Self-Interference",
+"H. Vogt, K. Ramm, A. Sezgin, Ruhr-Universität Bochum",
+2016,
+"Conference",
+"https://www.events.tum.de/file/2517/2e251c59756eac5116ec7009433cbc2c"
+],
+[
+"Light-weight Key Generation based on Physical Properties of Wireless Channels",
+"M. Wilhelm, I. Martinovic, J. B. Schmitt, TU Kaiserslautern",
+2009,
+"Conference",
+"https://disco.cs.rptu.de/downloads/publicationfiles/WMS09-2.pdf"
+],
+[
+"Radio-telepathy: Extracting a Secret Key from an Unauthenticated Wireless Channel",
+"S. Mathur, W. Trappe, N. Mandayam, C. Ye, A. Reznik, ACM MobiCom",
+2008,
+"Conference",
+"https://typeset.io/pdf/radio-telepathy-extracting-a-secret-key-from-an-2kp0ofwwoc.pdf"
+],
+[
+"Information-Theoretic Key Agreement: From Weak to Strong Secrecy for Free",
+"U. Maurer, S. Wolf, EUROCRYPT",
+2000,
+"Conference",
+"https://link.springer.com/content/pdf/10.1007/3-540-45539-6_24.pdf"
+],
+[
+"Enhancing Secret Key Generation for UAV Communications via Codeword Reconstruction",
+"Y. Wang, Q. Du et al., arXiv:2606.16644",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2606.16644"
+],
+[
+"Challenge-Response Authentication for LEO Satellite Channels: Exploiting Orbit-Specific Uniqueness",
+"J. Lee, S. Tomasin, D.-H. Jung, arXiv:2603.25576",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2603.25576.pdf"
+],
+[
+"Secret Key Generation on Aerial Rician Fading Channels Against a Curious Receiver",
+"M. Piana, S. Tomasin, arXiv:2512.04756",
+2025,
+"Preprint",
+"https://arxiv.org/abs/2512.04756v1"
+],
+[
+"Performance of Cascade and LDPC codes for Information Reconciliation on Industrial QKD Systems",
+"R. Mueller et al., arXiv:2408.15758",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2408.15758"
+],
+[
+"A SKG Security Challenge: Indoor SKG Under an On-The-Shoulder Eavesdropping Attack",
+"A. Mayya, M. Mitev, A. Chorti, G. Fettweis, arXiv:2305.09251",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2305.09251"
+],
+[
+"Physical layer key generation on an SDR LoRa platform (GNU Radio, USRP, CFR from preamble)",
+"arXiv:2308.15696",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2308.15696v1.pdf"
+],
+[
+"Secure UAV-to-Ground MIMO Communications: Joint Transceiver and Location Optimization",
+"Z. Zheng et al., arXiv:2207.04363",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2207.04363"
+],
+[
+"Physical Layer Authentication for LEO Satellite Constellations",
+"O. A. Topal, G. K. Kurt, arXiv:2202.08757",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2202.08757"
+],
+[
+"Securing the Inter-Spacecraft Links: Physical Layer Key Generation from Doppler Frequency Shift",
+"O. A. Topal, G. K. Kurt, H. Yanikomeroglu, arXiv:2105.01448",
+2021,
+"Preprint",
+"https://arxiv.org/abs/2105.01448"
+],
+[
+"Short-blocklength Slepian-Wolf coding (BCH, LDPC) for secret key generation and PUFs",
+"arXiv:2103.11423",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2103.11423"
+],
+[
+"Securing the Inter-Spacecraft Links: Doppler Frequency Shift based Physical Layer Key Generation",
+"O. A. Topal, G. K. Kurt, H. Yanikomeroglu, arXiv:2008.13396",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2008.13396"
+],
+[
+"On the Colluding Attack to Compromise Physical Layer Key Generation Through Large-Scale Fading Estimation",
+"arXiv:1910.08770v1",
+2019,
+"Preprint",
+"https://arxiv.org/abs/1910.08770v1"
+],
+[
+"CoopKey: unanimous secret key generation for vehicle platoons from RSS",
+"arXiv:1911.07617",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1911.07617.pdf"
+],
+[
+"The Passive Eavesdropper Affects my Channel: Secret-Key Rates under Real-World Conditions",
+"arXiv:1701.03904",
+2017,
+"Preprint",
+"https://ar5iv.arxiv.org/html/1701.03904"
+],
+[
+"The Effect of Eavesdropper's Statistics in Experimental Wireless Secret-Key Generation (SDR)",
+"A. J. Pierrot, R. A. Chou, M. R. Bloch, arXiv:1312.3304",
+2013,
+"Preprint",
+"https://arxiv.org/pdf/1312.3304"
+],
+[
+"Common Information and Secret Key Capacity",
+"arXiv:1304.2444",
+2013,
+"Preprint",
+"https://arxiv.org/pdf/1304.2444"
+],
+[
+"Efficient and Secure Key Extraction using CSI without Chasing down Errors",
+"arXiv:1208.0688",
+2012,
+"Preprint",
+"https://arxiv.org/pdf/1208.0688"
+],
+[
+"Blind Reconciliation",
+"arXiv:1205.5729",
+2012,
+"Preprint",
+"https://arxiv.org/pdf/1205.5729"
+],
+[
+"Secret Sharing LDPC Codes for the BPSK-constrained Gaussian Wiretap Channel",
+"arXiv:1009.3041",
+2010,
+"Preprint",
+"https://arxiv.org/pdf/1009.3041"
+],
+[
+"Comparing LDPC to Cascade and Winnow for reconciliation (thesis)",
+"Air Force Institute of Technology (DTIC ADA557404)",
+2012,
+"Thesis",
+"https://apps.dtic.mil/sti/pdfs/ADA557404.pdf"
+],
+[
+"Secret Key Generation from Common Randomness (textbook section, Maurer–Ahlswede–Csiszár capacity)",
+"TU Berlin CommIT",
+null,
+"Book",
+"https://commit-web.commit.tu-berlin.de/en/book/ita/chapter/ch20/section/s02"
+],
+[
+"US 10,129,022: Secret key for wireless communication in cyber-physical automotive systems (key time vs speed)",
+"USPTO",
+2018,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10129022"
+],
+[
+"US 8,781,125: Secure coding for physical layer channels (reconciliation + privacy amplification)",
+"USPTO",
+2014,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8781125"
+],
+[
+"US 8,204,224: Wireless network security using randomness (Wyner, Maurer, Ahlswede–Csiszár background)",
+"USPTO",
+2012,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8204224"
+],
+[
+"US 8,213,616: Opportunistic security for physical communication channels",
+"USPTO",
+2012,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8213616"
+]
+],
+"gaps": [
+[
+"Trajectory-aware quantisation",
+"UAV PLKG papers address mobility via codeword reconstruction or Doppler keys; none use the planned flight path.",
+"Predict channel trend from trajectory and quantise the residual — your patent claim."
+],
+[
+"Hardware validation on moving platforms",
+"Most UAV/LEO key-generation work is simulation.",
+"Two Plutos, one on a vehicle/drone; measure key rate and mismatch vs speed."
+],
+[
+"Eavesdropper leakage",
+"Half-wavelength decorrelation is questioned (2013, 2019, 2023).",
+"Place Eve at 1–5 λ and estimate mutual information."
+],
+[
+"Low-randomness LoS links",
+"A2A/A2G channels are LoS-dominated with little fading.",
+"Combine Doppler + small-scale fading; PUF hybrid."
+],
+[
+"Reconciliation cost on MCUs",
+"LDPC/Cascade efficient but heavy or chatty.",
+"Short BCH syndrome reconciliation sized for drone MCUs."
+]
+],
+"trends": [
+[
+"PLKG surveys for IoT/5G",
+"2019–2025 surveys.",
+"Use as review backbone."
+],
+[
+"Doppler-based keys",
+"Spacecraft/UAV Doppler as secrecy source (2020–2025).",
+"Natural fit for fast-moving links."
+],
+[
+"LEO satellite PLS",
+"Authentication and OTFS-based keys (2022–2026).",
+"Extend to CubeSat links."
+],
+[
+"Security challenges and attacks",
+"On-the-shoulder, colluding large-scale fading attacks.",
+"Threat model for your evaluation."
+],
+[
+"Hybrid PLS + crypto",
+"Keys refresh AES sessions.",
+"Use the generated key to seed AES-128."
+]
+]
+}
