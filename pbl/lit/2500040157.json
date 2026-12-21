@@ -1,0 +1,411 @@
+{
+"reg": "2500040157",
+"project": "MineTalk: through-the-earth link for miners",
+"updated": "2026-12-21",
+"refs": [
+[
+"Through-the-Earth Magnetic Induction Communication and Networking: A Comprehensive Survey",
+"H. Ma, E. Liu, W. Ni, Z. Fang, R. Wang, Y. Gao, D. Niyato, E. Hossain, IEEE Comms Surveys & Tutorials 28:2263–2305",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2510.14854.pdf"
+],
+[
+"Through-the-earth MI communication survey (ECU repository record)",
+"Edith Cowan University",
+2026,
+"Journal",
+"https://ro.ecu.edu.au/ecuworks2022-2026/7536"
+],
+[
+"A Systematic Review on Implementation of IoT-Based Systems in Underground Mines to Monitor Environmental Parameters",
+"A. S. Naik, S. K. Reddy, G. R. Mandela, J. Inst. Engineers (India) Series D 105(2):1273–1289",
+2024,
+"Journal",
+"https://link.springer.com/10.1007/s40033-023-00541-3"
+],
+[
+"Real-time ZigBee data communication for monitoring parameters in two Indian underground mines",
+"J. Inst. Engineers (India) Series D",
+2023,
+"Journal",
+"https://doi.org/10.1007/s40033-023-00486-7"
+],
+[
+"IoT applications in underground mining: review (NIT Rourkela)",
+"Journal of Mining and Environment",
+2023,
+"Journal",
+"https://jme.shahroodut.ac.ir/article_3042.html"
+],
+[
+"Use-Case-Oriented Evaluation of Wireless Communication Technologies for Advanced Underground Mining Operations",
+"M. Theissen, L. Kern, T. Hartmann, E. Clausen, Sensors 23:3537",
+2023,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10099074/"
+],
+[
+"NITK repository: IoT system in underground mines (methodology and thresholds)",
+"NITK Surathkal",
+2023,
+"Journal",
+"https://idr.nitk.ac.in/handle/123456789/28241"
+],
+[
+"Taking Wireless Underground: radio, acoustic, magnetic and visible light (overview)",
+"A. Pal, H. Guo, S. Yang, M. A. Akkas, X. Zhang",
+2023,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10407044"
+],
+[
+"Comparative analysis of magnetic induction based communication techniques for wireless underground sensor networks",
+"P. S. Malik, M. Abouhawwash, A. Almutairi, R. P. Singh, Y. Singh, PeerJ Computer Science 8:e789",
+2022,
+"Journal",
+"https://peerj.com/articles/cs-789"
+],
+[
+"Survey on Advances in Magnetic Induction-Based Wireless Underground Sensor Networks",
+"S. Kisseleff, I. F. Akyildiz, W. H. Gerstacker, IEEE Internet of Things Journal",
+2018,
+"Journal",
+"https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2169439893"
+],
+[
+"Electric Field of Grounded Horizontal Line Transmitter for Through-the-Earth Communication",
+"L. Yan and C. Sunderman, NIOSH (ACES Journal)",
+2016,
+"Journal",
+"https://stacks.cdc.gov/view/cdc/228186/cdc_228186_DS1.pdf"
+],
+[
+"Impact of Rocks and Minerals on Underground Magneto-Inductive Communication and Localization (skin depth tables)",
+"T. E. Abrudan, O. Kypris, N. Trigoni, A. Markham, IEEE Access",
+2016,
+"Journal",
+"https://arxiv.org/pdf/1606.03065"
+],
+[
+"A Testbed of Magnetic Induction-based Communication System for Underground Applications",
+"X. Tan, Z. Sun, I. F. Akyildiz, IEEE Antennas and Propagation Magazine (arXiv:1503.02519)",
+2015,
+"Journal",
+"https://arxiv.org/pdf/1503.02519.pdf"
+],
+[
+"Testbed of MI underground communication (HTML version)",
+"X. Tan, Z. Sun, I. F. Akyildiz",
+2015,
+"Journal",
+"https://ar5iv.arxiv.org/html/1503.02519"
+],
+[
+"NIOSH-Sponsored Research in Through-the-Earth Communications for Mines: A Status Report",
+"M. R. Yenchek, G. T. Homce, N. W. Damiano, J. R. Srednicki, IEEE Trans. Industry Applications 48(5):1700",
+2012,
+"Journal",
+"https://stacks.cdc.gov/view/cdc/227458/cdc_227458_DS1.pdf"
+],
+[
+"Magnetic Induction Communications for Wireless Underground Sensor Networks (MI waveguide)",
+"Z. Sun and I. F. Akyildiz, IEEE Trans. Antennas and Propagation 58(7):2426–2435",
+2010,
+"Journal",
+"https://ianakyildiz.com/bwn/papers/2010/j9.pdf"
+],
+[
+"Postaccident mine communications and tracking systems",
+"Penn State (Pure record)",
+null,
+"Journal",
+"https://pure.psu.edu/en/publications/postaccident-mine-communications-and-tracking-systems/"
+],
+[
+"Downhole Wireless Communication Using Magnetic Induction Technique",
+"NSF PAR 10082635",
+2018,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10082635"
+],
+[
+"Channel Capacity of Magnetic Induction Based Wireless Underground Sensor Networks under Practical Constraints",
+"S. Kisseleff, W. Gerstacker, R. Schober, Z. Sun, I. F. Akyildiz, IEEE WCNC",
+2013,
+"Conference",
+"https://ianakyildiz.com/bwn/papers/2013/c9.pdf"
+],
+[
+"NIOSH-sponsored TTE research: conference version",
+"NIOSH (Srednicki et al.)",
+2011,
+"Conference",
+"https://stacks.cdc.gov/view/cdc/227384/cdc_227384_DS1.pdf"
+],
+[
+"Underground Wireless Communication Using Magnetic Induction",
+"Z. Sun and I. F. Akyildiz, IEEE ICC",
+2009,
+"Conference",
+"https://ieeexplore.ieee.org/document/5199549"
+],
+[
+"Effect of Antenna Deployment on Achievable Rate in Cooperative Magnetic Induction Communication",
+"arXiv:2607.14701",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2607.14701"
+],
+[
+"Cramér–Rao Bounds for Magneto-Inductive Integrated Sensing and Communications (joint range and medium-conductivity estimation)",
+"H. Dong and O. B. Akan, arXiv:2602.14453",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2602.14453"
+],
+[
+"Multi-Frequency Resonating Based Magnetic Induction Underground Emergency Communications with Diverse Mediums",
+"arXiv:2510.03848",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2510.03848"
+],
+[
+"PPL P14-V-01: Revised Guidance for Post-Accident Two-Way Communication and Electronic Tracking (MINER Act)",
+"US MSHA",
+2014,
+"Standard",
+"https://www.msha.gov/p14-v-01"
+],
+[
+"PPL14-V-01 (PDF)",
+"US MSHA",
+2014,
+"Standard",
+"https://www.msha.gov/sites/default/files/Directive%20%26%20Guidance/PPLs/PPL14-V-01_0.pdf"
+],
+[
+"Through-the-earth Communications Technologies Available (MagneLink, Rescue Dog)",
+"NIOSH Mining Feature",
+2015,
+"Report",
+"https://archive.cdc.gov/www_cdc_gov/niosh/mining/Features/throughtheearthcommtech.html"
+],
+[
+"A review of underground coal mine emergency communications and tracking system installations (306 mines, 13 manufacturers)",
+"N. Damiano, G. Homce, R. Jacksha, Coal Age / NIOSH",
+2014,
+"Report",
+"https://stacks.cdc.gov/view/cdc/228109/cdc_228109_DS1.pdf"
+],
+[
+"Evaluating Through-the-Earth performance (loop antennas, MINER Act)",
+"NIOSH 2013-105",
+2013,
+"Report",
+"https://cdc.gov/Niosh/mining/UserFiles/Works/pdfs/2013-105.pdf"
+],
+[
+"Magnetic Through-the-Earth Miner Transceiver for Emergency Communications (MATHEMITE) – final report",
+"Physical Optics Corporation for NIOSH (CDC grant 1R43OH010143)",
+2012,
+"Report",
+"https://stacks.cdc.gov/view/cdc/218968/cdc_218968_DS1.pdf"
+],
+[
+"Assessment of underground coal mine wireless communication and miner locator systems (HB 1443 report)",
+"Virginia DMME",
+2006,
+"Report",
+"https://rga.lis.virginia.gov/Published/2006/HD82/PDF"
+],
+[
+"Radio Frequency Communication Systems in Underground Mines (Indian mines, CMRI Dhanbad)",
+"L. K. Bandyopadhyay, P. K. Mishra, S. Kumar, A. Narayan, CSIR-CMRI",
+null,
+"Report",
+"https://minesafety.wv.gov/PDFs/communications/Additional%20Documents/Communication_Systems_in_Underground_Mines.pdf"
+],
+[
+"MINER Act technology gaps and post-accident communications progress",
+"S. M. Moore and R. Fernando, NIOSH",
+null,
+"Report",
+"https://stacks.cdc.gov/view/cdc/228450/cdc_228450_DS1.pdf"
+],
+[
+"Basic Tutorial on Wireless Communication and Electronic Tracking: Technology Overview",
+"NIOSH",
+null,
+"Report",
+"https://archive.cdc.gov/www_cdc_gov/niosh/mining/content/emergencymanagementandresponse/commtracking/commtrackingtutorial1.html"
+],
+[
+"Advanced Tutorial on Wireless Communication and Electronic Tracking",
+"NIOSH",
+null,
+"Report",
+"https://archive.cdc.gov/www_cdc_gov/niosh/mining/content/emergencymanagementandresponse/commtracking/advcommtrackingtutorial1.html"
+],
+[
+"Underground communications (cave radios, TTE, 87 kHz SSB)",
+"D. Maddison, Silicon Chip",
+2023,
+"Article",
+"https://siliconchip.com.au/Issue/2023/April/Underground+Communications"
+],
+[
+"VLF cave radio and below (coal measures need VLF/ULF)",
+"Practical Wireless",
+2020,
+"Article",
+"https://www.pressreader.com/uk/practical-wireless/20201008/281629602733280"
+],
+[
+"Ham-designed gear used in Thailand cave rescue (HeyPhone, 87 kHz)",
+"Hackaday",
+2018,
+"Article",
+"https://hackaday.com/2018/07/11/ham-designed-gear-used-in-thailand-cave-rescue/"
+],
+[
+"Communications and Tracking Research Supports MINER Act",
+"M. Reyes, NIOSH",
+2016,
+"Article",
+"https://stacks.cdc.gov/view/cdc/228329"
+],
+[
+"Magnetic Induction Communications for WUSNs (journal metadata, DOI 10.1109/TAP.2010.2048858)",
+"Peeref record",
+2010,
+"Article",
+"https://peeref.com/works/10230452"
+],
+[
+"Lockheed Martin Conducts Successful In-Mine Test of Its Through-The-Earth Wireless Communication System (MagneLink)",
+"Lockheed Martin",
+2010,
+"Article",
+"https://news.lockheedmartin.com/2010-07-21-Lockheed-Martin-Conducts-Successful-In-Mine-Test-of-Its-Through-The-Earth-Wireless-Communication-System"
+],
+[
+"Technology to talk to trapped miners (Chile 2010, NIOSH TTE contracts)",
+"IEEE Spectrum",
+2010,
+"Article",
+"https://spectrum.ieee.org/technology-to-talk-to-trapped-miners"
+],
+[
+"HeyPhone article (Caves and Caving, autumn 2001)",
+"British Cave Rescue Council",
+2001,
+"Article",
+"https://discmaster.textfiles.com/file/17351/UK & Ireland - MW & LW Transmitters.iso/UK & Ireland LW & MW Transmitters/Documents/Heyphone - cavesandcaving-autwin-2001.pdf"
+],
+[
+"The HeyPhone and Nicola System (Descent magazine)",
+"BCRA Cave Radio & Electronics Group",
+2001,
+"Article",
+"https://bcra.org.uk/creg/heyphone/pdf/descent-octnov-2001.pdf"
+],
+[
+"Through-the-earth mine communications (Molefone, cave radio history)",
+"Wikipedia",
+null,
+"Article",
+"https://wikipedia.com/wiki/Molefone"
+],
+[
+"TTE the key to Lockheed Martin's MagneLink (MSHA approval)",
+"Mining Monthly",
+null,
+"Article",
+"https://miningmonthly.com/markets/international-coal-news/1291200/tte-key-lockheed-martins-magnelink"
+],
+[
+"Lockheed Martin and Carroll Technologies offer emergency communication for miners",
+"MobiHealthNews",
+null,
+"Article",
+"https://www.mobihealthnews.com/news/lockheed-martin-carroll-technologies-offer-emergency-communication-miners"
+],
+[
+"MagneLink TTE system and MSHA approval process",
+"Coal Age",
+null,
+"Article",
+"https://coalage.com/?p=1148"
+],
+[
+"Through-the-earth communications",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/Through-the-earth_communications"
+],
+[
+"Cave Radio – Talking Through Solid Rock",
+"M. Bedford, Make: magazine",
+null,
+"Article",
+"https://makezine.com/article/electronics/cave-radio-talking-through-solid-rock/"
+]
+],
+"gaps": [
+[
+"Conductivity-adaptive pulse shaping",
+"TTE systems (MagneLink, Rescue Dog) use fixed waveforms; MI ISAC work (2026) estimates conductivity but does not reshape pulses.",
+"Measure rock conductivity on site and reshape pulses to the open band (patent claim)."
+],
+[
+"Indian mines",
+"Most TTE trials are US (NIOSH/MSHA) or cave rescue in Europe; no published Indian coal/metal mine TTE trial found.",
+"Partner with a local mine or tunnel for tests."
+],
+[
+"Low cost",
+"Commercial TTE systems are large and costly; cave radios are discontinued.",
+"Audio-amp + loop + MCU design under a few thousand rupees."
+],
+[
+"Text + position",
+"Most systems are voice or text; few send position automatically.",
+"Send miner ID and position in a short packet."
+],
+[
+"Rate vs depth data",
+"Published range/rate figures are sparse and site-specific.",
+"Table of bit rate vs depth and rock type."
+]
+],
+"trends": [
+[
+"MI communication surveys",
+"TTE MI survey in IEEE COMST (2026).",
+"Primary review reference."
+],
+[
+"MI fast fading and cooperative MI",
+"New channel phenomena and antenna deployment studies (2025–2026).",
+"Future-work directions."
+],
+[
+"MI integrated sensing",
+"Joint range + conductivity estimation (2026).",
+"Theory for your adaptive scheme."
+],
+[
+"Regulation-driven adoption",
+"MINER Act (2006), MSHA PPL (2014).",
+"Policy context; India's DGMS rules."
+],
+[
+"Open cave-radio revival",
+"Hobbyist calls for open-source TTE (2018–2023).",
+"Open hardware angle."
+]
+]
+}
