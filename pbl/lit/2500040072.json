@@ -1,0 +1,460 @@
+{
+"reg": "2500040072",
+"project": "CubeLink: adaptive-modulation CubeSat ground station",
+"updated": "2026-12-21",
+"refs": [
+[
+"CubeSat Missions from Communication Subsystem Perspective: A review (1,523 missions, 2017–2024)",
+"University of Wollongong (journal contribution)",
+2025,
+"Journal",
+"https://ro.uow.edu.au/articles/journal_contribution/CubeSat_Missions_from_Communication_Subsystem_Perspective_A_review/30746915"
+],
+[
+"TinyGS vs. SatNOGS: A Comparative Analysis of Open-Source Satellite Ground Station Networks",
+"J. Sá Gomes and A. Ferreira da Silva, Telecom 5(1):228–254",
+2024,
+"Journal",
+"https://doaj.org/article/67309313906c4038955b53cd3c9bff77"
+],
+[
+"CubeSat Communication Subsystems: A Review of On-Board Transceiver Architectures, Protocols, and Performance",
+"A. Zeedan and T. Khattab, IEEE Access 11:88161–88183 (DOI 10.1109/ACCESS.2023.3304419)",
+2023,
+"Journal",
+"https://ieeexplore.ieee.org/document/10224067"
+],
+[
+"Variable Data Rate Architectures in Optical LEO Direct-to-Earth Links: Design Aspects and System Analysis",
+"Journal of Lightwave Technology 40(16):5541",
+2022,
+"Journal",
+"https://www.tlc.unipr.it/vannucci/MieiArticoliPdf/International%20Journals/JLT2022_VDR.pdf"
+],
+[
+"CubeSat Communications: Recent Advances and Future Challenges",
+"N. Saeed, A. Elzanaty, H. Almorad, H. Dahrouj, T. Y. Al-Naffouri, M.-S. Alouini, IEEE Communications Surveys & Tutorials",
+2020,
+"Journal",
+"https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/1908.09501.pdf"
+],
+[
+"Research and Implementation of the Transmission Efficiency of LEO Remote Sensing Satellite Based on Variable Coding Modulation",
+"journal article (elevation-dependent VCM)",
+null,
+"Journal",
+"https://ersearch2.cvtisr.sk/vufind/SummonRecord/FETCH-LOGICAL-c2745-733c2b1280d815924f928e8a2b22c7a8a333e8a0aaa1cad3fc8cc9b5db3bf3333?lng=en"
+],
+[
+"Tutorial – Dynamic Link Budget Optimisation for Telemetry Links",
+"A. Modenini",
+null,
+"Journal",
+"https://www.tlc.unipr.it/modenini/dyn_budget.pdf"
+],
+[
+"A GMSK VHF-Uplink/UHF-Downlink Transceiver for CubeSat Missions: Thermo-Functional Performance",
+"Y. Zaidi, R. R. van Zyl, N. G. Fitz-Coy",
+null,
+"Journal",
+"https://uwe-repository.worktribe.com/preview/860711/paper.pdf"
+],
+[
+"Service Provider Agnostic Adaptive Coding and Modulation System Design (adapts to 6.12 dB/s)",
+"M. Hilts, A. Gannon, S. Zogheib, E. Schweinsberg, NASA GRC, ICSSC",
+2024,
+"Conference",
+"https://ntrs.nasa.gov/api/citations/20240010685/downloads/ICSSC_ACM_final.pdf"
+],
+[
+"Advancing Ground Station Capabilities: A Web-based Application with GNU Radio for Seamless Satellite Tracking and Communication",
+"Proceedings of the GNU Radio Conference",
+2024,
+"Conference",
+"https://pubs.gnuradio.org/index.php/grcon/article/download/143/121"
+],
+[
+"SatNOGS: Towards a Modern, Crowd Sourced and Open Network of Ground Stations",
+"M. Surligas, M. Papamatthaiou, I. Daradimos, V. Tsiligiannis et al., Proceedings of the GNU Radio Conference",
+2021,
+"Conference",
+"https://pubs.gnuradio.org/index.php/grcon/article/download/100/60"
+],
+[
+"System-level benefit of variable data rate in optical LEO direct-to-earth links",
+"P.-D. Arapoglou, N. Mazzali, SPIE 11852",
+2021,
+"Conference",
+"https://biomedicaloptics.spiedigitallibrary.org/conference-proceedings-of-spie/11852/118524I/System-level-benefit-of-variable-data-rate-in-optical-LEO/10.1117/12.2599661.full"
+],
+[
+"Testing and Implementation of Communication Subsystem of a 3U CubeSat Using Software-Defined Radio (Team Anant, BITS Pilani)",
+"IAC-21,B2,4,12",
+2021,
+"Conference",
+"https://p.iafastro.directory/iac/paper/id/63953/abstract-pdf/IAC-21,B2,4,12,x63953.brief.pdf"
+],
+[
+"The CubeSat Communication Platform (CCP) – Mission Overview and ConOps (first VCM demo with NSN ground stations)",
+"C. Vaska, J. Mullet et al., University of Alaska Fairbanks",
+2021,
+"Conference",
+"https://ntrs.nasa.gov/citations/20210011779"
+],
+[
+"NASA Near Earth Network DVB-S2 Demonstration Testing for Enhancing Higher Data Rates for CubeSat/SmallSat Missions at X-/Ka-band (SSC20-X-04)",
+"Y. Wong et al., AIAA/USU Small Satellite Conference",
+2020,
+"Conference",
+"https://ntrs.nasa.gov/api/citations/20205002341/downloads/DVB-S2%20X_Ka_%20band_Paper_2020_05_12_clean1_KSS_prp%20S.%20Schaire.pdf"
+],
+[
+"Expanding the Capability of Satellite Operations Using a Global Federated Ground Station Network (SSC20-X-05)",
+"Szczerba et al., University of Michigan, Small Satellite Conference",
+2020,
+"Conference",
+"https://core.ac.uk/download/334990289.pdf"
+],
+[
+"A Distributed and Hybrid Ground Station Network for Low Earth Orbit Satellites",
+"D. Vasisht and R. Chandra, Microsoft Research, ACM HotNets",
+2020,
+"Conference",
+"https://microsoft.com/en-us/research/uploads/prod/2020/10/DGS-Final.pdf"
+],
+[
+"NASA NEN DVB-S2 Demonstration Testing for Enhancing Data Rates for CubeSat/SmallSat Missions",
+"Y. Wong, S. Schaire, S. Bundick et al., NASA",
+2019,
+"Conference",
+"https://ntrs.nasa.gov/citations/20190028945"
+],
+[
+"Recovering satellite signals without Doppler correction (TED) for nanosatellites",
+"TU Delft",
+2019,
+"Conference",
+"https://www.st.ewi.tudelft.nl/vijay/pdfs/narayana2019recovering.pdf"
+],
+[
+"Overview of the Satellite Networked Open Ground Stations (SatNOGS) Project (SSC18-X-02)",
+"D. White, AIAA/USU Small Satellite Conference",
+2018,
+"Conference",
+"https://core.ac.uk/download/220135989.pdf"
+],
+[
+"Adaptive Coding and Modulation Experiment With NASA's Space Communication and Navigation Testbed (DVB-S2 over S-band from ISS)",
+"NASA Glenn Research Center",
+2017,
+"Conference",
+"https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20170001299.pdf"
+],
+[
+"Link adaptation algorithm for the NASA SCaN Testbed (data rate vs link margin)",
+"NASA",
+2016,
+"Conference",
+"https://ntrs.nasa.gov/api/citations/20160014696/downloads/20160014696.pdf"
+],
+[
+"Link Adaptation for Mitigating Earth-to-Space Propagation Effects on the NASA SCaN Testbed",
+"D. K. Kilcoyne, W. C. Headley et al., IEEE Aerospace Conference, Big Sky",
+2016,
+"Conference",
+"https://ntrs.nasa.gov/citations/20160014696"
+],
+[
+"SatNOGS: Satellite Networked Open Ground Station",
+"D. J. White, I. Giannelos et al., Valparaiso University",
+2015,
+"Conference",
+"https://core.ac.uk/download/144552377.pdf"
+],
+[
+"IITMSAT: student nanosatellite of IIT Madras – communication and SDR ground segment",
+"M. Maniparambil, V. Prasad S, D. Durairaj, D. Koilpillai, H. Ramachandran, IAA CubeSat workshop (arXiv:1711.01145)",
+2015,
+"Conference",
+"https://pdf.arxiv.org/pdf/1711.01145"
+],
+[
+"Throughput maximisation of optical LEO–ground links with fixed and variable data rates",
+"N. Perlot et al., DLR, SPIE",
+2012,
+"Conference",
+"https://elib.dlr.de/75785/1/2012_Perlot_ThruputMax_LEO_SPIE.pdf"
+],
+[
+"Security Risks of Adaptive Coding and Modulation in Space Systems (uplink-assisted spoofing)",
+"E. Salkield, S. Köhler, S. Birnbach, I. Martinovic, University of Oxford (ESA workshop)",
+null,
+"Conference",
+"https://indico.esa.int/event/528/attachments/5988/10196/Security_Risks_of_Adaptive_Coding_and_Modulation_in_Space_Systems.pdf"
+],
+[
+"Analysis and Implementation of DVB-S2 in the UHF Band for STRATHcube Downlink (ACM over the pass)",
+"D. Stebbings, C. Clemente, L. Crockett, University of Strathclyde (ESA EDHPC poster)",
+null,
+"Conference",
+"https://indico.esa.int/event/552/contributions/11072/attachments/7106/13011/Poster_edhpc.pdf"
+],
+[
+"SatNOGS SDR front-end and gr-satnogs GNU Radio module (Doppler correction)",
+"M. Surligas et al., University of Crete",
+null,
+"Conference",
+"https://community.libre.space/uploads/default/original/1X/afee8f6d865f925931e2863522720cffdb6f40cc.pdf"
+],
+[
+"Implementation of variable data rates in transceiver for free-space optical LEO to ground link",
+"J. Pacheco-Labrador, A. Shrestha et al., DLR, SPIE",
+null,
+"Conference",
+"https://elib.dlr.de/136480/1/SPIE_Implementation_of_variable_data_rates_in_transceivers_for_FSO_LEO2GND_links.pdf"
+],
+[
+"A Critical Review of Baseband Architectures for CubeSats' Communication Systems",
+"A. Zeedan and T. Khattab, arXiv:2201.09748",
+2022,
+"Preprint",
+"https://www.arxiv.org/pdf/2201.09748"
+],
+[
+"Link Adaptation for Mitigating Earth-to-Space Propagation Effects on the NASA SCaN Testbed (MS thesis)",
+"D. K. Kilcoyne, Virginia Tech",
+2016,
+"Thesis",
+"https://vtechworks.lib.vt.edu/items/3b940ee3-1cf2-426c-b894-f1b022848450"
+],
+[
+"Design and Verification of a CubeSat Ground Station (CCSDS-compliant SDR, MSc thesis)",
+"Politecnico di Torino",
+null,
+"Thesis",
+"https://webthesis.biblio.polito.it/17889/1/tesi.pdf"
+],
+[
+"Satellite ranging with GNU Radio and USRP B200 hardware-in-the-loop testbed (MSc thesis)",
+"TU Delft",
+null,
+"Thesis",
+"https://repository.tudelft.nl/file/File_d5dc1257-9813-4489-ad3d-6ceb0b1e3aa0"
+],
+[
+"Next Generation Satellite Communications: Automated Doppler Shift Compensation of PSK-31 via Software-Defined Radio",
+"M. J. Lanoue, US Naval Academy (DTIC)",
+null,
+"Thesis",
+"https://apps.dtic.mil/sti/pdfs/ADA604772.pdf"
+],
+[
+"ECSS-E-AS-50-21C Rev. 2: Adoption Notice of CCSDS 131.0-B-5",
+"ECSS / ESA",
+2024,
+"Standard",
+"https://ecss.nl/wp-content/uploads/2024/12/ECSS-E-AS-50-21C-Rev.2(5December2024).pdf"
+],
+[
+"CCSDS 131.2-P-1.1: Flexible Advanced Coding and Modulation Scheme for High Rate Telemetry (SCCC, ACM; Issue 1 2012)",
+"CCSDS",
+2021,
+"Standard",
+"https://public.ccsds.org/review/CCSDS%20131.2-P-1.1/131x2p11.pdf"
+],
+[
+"CCSDS 130.1-G-3: TM Synchronization and Channel Coding – Summary of Concept and Rationale (Green Book)",
+"CCSDS",
+2020,
+"Standard",
+"https://public.ccsds.org/Pubs/130x1g3e1.pdf"
+],
+[
+"ISO 17854:2013 (CCSDS 131.2-B-1): Flexible advanced coding and modulation for high rate telemetry (preview)",
+"ISO",
+2013,
+"Standard",
+"https://cdn.standards.iteh.ai/samples/60827/8358647b4b674845bcd5991510d29006/ISO-17854-2013.pdf"
+],
+[
+"CCSDS 131.0-B-2: TM Synchronization and Channel Coding (Blue Book)",
+"CCSDS",
+2011,
+"Standard",
+"https://public.ccsds.org/Pubs/131x0b2ec1s.pdf"
+],
+[
+"DVB-S2 Demonstration Testing for Enhancing Data Rates for CubeSat/SmallSat Missions (presentation)",
+"Y. Wong, S. Schaire, S. Bundick, O. Kegege, S. Altunc et al., NASA",
+2019,
+"Report",
+"https://ntrs.nasa.gov/api/citations/20190028947/downloads/20190028947.pdf"
+],
+[
+"Adaptive Coding and Modulation Experiment with NASA's SCaN Testbed (presentation: QPSK to 32APSK switching with BPSK feedback)",
+"M. Evans, NASA GRC",
+2017,
+"Report",
+"https://ntrs.nasa.gov/api/citations/20170004115/downloads/20170004115.pdf"
+],
+[
+"NanoCom AX2150: software-configurable S-band TMTC radio",
+"GomSpace",
+2026,
+"Datasheet",
+"https://gomspace.com/wp-content/uploads/2025/09/gs-ds-nanocom-ax2150-1078085-3.0.pdf"
+],
+[
+"NanoCom SDR MK3 datasheet",
+"GomSpace",
+2025,
+"Datasheet",
+"https://gomspace.com/wp-content/uploads/2025/09/Data-Sheet-NanoCom-SDR-MK3-1.pdf"
+],
+[
+"NanoCom Link S, X and SX communication products",
+"GomSpace",
+2024,
+"Datasheet",
+"https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-NanoCom-Link-1046020-7.pdf"
+],
+[
+"NanoCom GS100: dual-radio ground station for AX100",
+"GomSpace",
+2020,
+"Datasheet",
+"https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-nanocom-gs100-22.pdf"
+],
+[
+"NanoCom AX100 datasheet: long-range software-configurable VHF/UHF transceiver (0.1–115.2 kbps)",
+"GomSpace",
+2016,
+"Datasheet",
+"https://gomspace.com/UserFiles/Subsystems/datasheet/gs-ds-nanocom-ax100-33.pdf"
+],
+[
+"AD9363 RF Agile Transceiver datasheet",
+"Analog Devices",
+2016,
+"Datasheet",
+"https://www.analog.com/media/en/technical-documentation/data-sheets/AD9363.pdf"
+],
+[
+"UHF Transceiver II (19.6 kbps, in-orbit configurable RF, AES-256)",
+"EnduroSat",
+null,
+"Datasheet",
+"https://www.endurosat.com/products/uhf-transceiver-ii/"
+],
+[
+"ADALM-PLUTO SDR active learning module (AD9363) – ground station and satellite emulator",
+"Analog Devices",
+null,
+"Datasheet",
+"https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html"
+],
+[
+"US 9,176,213: Adaptive coded modulation in low earth orbit satellite communication system (predicted SNR vs elevation)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9176213"
+],
+[
+"US 10,848,235: Adaptive coding and modulation in a regenerative satellite communication system",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10848235"
+],
+[
+"US 8,116,265: Channel estimation for DVB-S2 ACM MODCOD allocation",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8116265"
+],
+[
+"US 12,212,346 B2: Packet preamble detection using Doppler signature pattern (SDR ground station)",
+"Google Patents",
+null,
+"Patent",
+"https://patents.google.com/patent/US12212346"
+],
+[
+"SatNOGS project overview wiki (Network, Client, Ground Station)",
+"Libre Space Foundation",
+null,
+"Software",
+"https://wiki.satnogs.org/Intro"
+],
+[
+"VHF/UHF CubeSat transceiver and antenna comparison study",
+"NTNU Small Satellite Lab wiki",
+null,
+"Article",
+"https://www.ntnu.no/wiki/spaces/NSSL/pages/120163386/VHF+UHF+study"
+],
+[
+"SatNOGS (Satellite Networked Open Ground Station) overview",
+"Wikipedia",
+null,
+"Article",
+"https://wikipedia.com/wiki/SatNOGS"
+]
+],
+"gaps": [
+[
+"Ground-computed switching for very small CubeSats",
+"ACM experiments (NASA SCaN, NEN DVB-S2) assume capable on-board modems with feedback loops.",
+"Compute the modulation schedule on the ground from orbit + measured margin and uplink a short table (patent claim)."
+],
+[
+"UHF/VHF amateur-band CubeSats",
+"DVB-S2 ACM work is mostly S/X/Ka-band; STRATHcube is one of few UHF studies.",
+"Show gains of BPSK/QPSK/8PSK switching for UHF student satellites."
+],
+[
+"Security of ACM",
+"Oxford study shows uplink-assisted spoofing can force low ModCods.",
+"Authenticate the switching command."
+],
+[
+"Indian student-satellite ground stations",
+"IITMSAT, BITS Anant used SDR ground stations; no published ACM experiment found.",
+"A satellite emulator on a second SDR with realistic pass profiles can produce a first Indian dataset."
+],
+[
+"Throughput per pass metric",
+"VDR/VCM papers report 100%+ throughput gains for optical/high-rate RF links.",
+"Report data volume per pass versus fixed BPSK for typical 400–600 km orbits."
+]
+],
+"trends": [
+[
+"DVB-S2/S2X ACM for small satellites",
+"NASA NEN demos (2019–2020), CNES/Syrlinks X-band.",
+"Borrow ModCod thresholds."
+],
+[
+"Open ground-station networks",
+"SatNOGS, TinyGS, federated networks (2018–2024).",
+"Integrate the ground station into SatNOGS for validation passes."
+],
+[
+"Variable data rate per pass",
+"Optical and RF VDR papers (2012–2022) and Copernicus next-gen.",
+"Direct theoretical basis for elevation-based switching."
+],
+[
+"Standards",
+"CCSDS 131.0-B-5 (2023 adopted by ECSS 2024), CCSDS 131.2 ACM.",
+"Frame your waveform to be CCSDS-compatible."
+],
+[
+"Cloud/GSaaS and SDR ground stations",
+"Patents on Doppler-signature preamble detection; Microsoft DGS.",
+"Future direction: distributed reception."
+]
+]
+}

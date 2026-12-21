@@ -1,0 +1,460 @@
+{
+"reg": "2500040083",
+"project": "Pay-by-Tone: data-over-voice payments for feature phones",
+"updated": "2026-12-21",
+"refs": [
+[
+"Evaluating Acoustic Data Transmission Schemes for Ad-Hoc Communication Between Nearby Smart Devices (11,000 smartphone transmissions)",
+"F. Putz, P. Fortmann, J. Frank, C. Haugwitz, M. Kupnik, M. Hollick, ACM Trans. Internet of Things 7(1)",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2602.02249"
+],
+[
+"A review of speech coding: from mu-law to neural network coders",
+"EURASIP Journal on Audio, Speech, and Music Processing",
+2023,
+"Journal",
+"https://link.springer.com/10.1186/s13636-023-00274-x"
+],
+[
+"UltraComm: high-speed inaudible acoustic communication via microphone nonlinearity",
+"ACM journal article (DOI 10.1145/3631120)",
+2023,
+"Journal",
+"https://unpaywall.org/10.1145%2F3631120"
+],
+[
+"Introducing a Novel Data over Voice Technique for Secure Voice Communication (harmonic-waveform codebooks, quaternary ECC)",
+"P. Krasnowski, J. Lebrun, B. Martin, Univ. Côte d'Azur (HAL / Wireless Personal Communications)",
+2022,
+"Journal",
+"https://hal.archives-ouvertes.fr/hal-03446009"
+],
+[
+"Codebooks of speech-like symbols for reliable data transfer through cellular voice channels (Gilbert–Elliott vocoder-rate model)",
+"University of Surrey (journal article)",
+null,
+"Journal",
+"https://openresearch.surrey.ac.uk/permalink/44SUR_INST/15d8lgh/alma99928718602346"
+],
+[
+"Lower capacity bound for data transmission through the GSM AMR voice codec",
+"University of Surrey (journal article)",
+null,
+"Journal",
+"https://openresearch.surrey.ac.uk/permalink/44SUR_INST/15d8lgh/alma99928730202346"
+],
+[
+"Data modem over GSM voice channel with low-complexity codebook optimisation",
+"University of Surrey",
+null,
+"Journal",
+"https://openresearch.surrey.ac.uk/permalink/44SUR_INST/15d8lgh/alma99928804902346"
+],
+[
+"Digital data transmission through the GSM voice channel",
+"University of Surrey",
+null,
+"Journal",
+"https://openresearch.surrey.ac.uk/permalink/44SUR_INST/15d8lgh/alma99928607702346"
+],
+[
+"Adaptive MFSK modulation with zero-crossing demodulator over GSM AMR voice channel",
+"journal article (CORE)",
+null,
+"Journal",
+"https://core.ac.uk/download/299903738.pdf"
+],
+[
+"End-to-end encryption of voice over VoLTE HD Voice (AMR-WB) audio channel modem",
+"UPB Scientific Bulletin",
+null,
+"Journal",
+"https://scientificbulletin.upb.ro/static/pdfs/rez100_547014.pdf"
+],
+[
+"BatComm: Enabling Inaudible Acoustic Communication with High-throughput for Mobile Devices (OFDM, 47 kbps)",
+"ACM SenSys (DOI 10.1145/3384419.3430773)",
+2020,
+"Conference",
+"https://www.doi.org/10.1145/3384419.3430773"
+],
+[
+"Overview of the EVS codec architecture",
+"M. Dietz et al., IEEE ICASSP",
+2015,
+"Conference",
+"https://eva.fing.edu.uy/pluginfile.php/240079/mod_forum/attachment/365744/overview_of_the_evs_codec_architecture.pdf"
+],
+[
+"Data Transmission over GSM Adaptive Multi Rate Voice Channel Using Speech-Like Symbols",
+"IEEE conference paper (IEEE Xplore 5432651)",
+2010,
+"Conference",
+"https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_ieee_primary_5432651"
+],
+[
+"Hermes: Data Transmission over Unknown Voice Channels (1.2 kbps, codec-agnostic)",
+"A. Dhananjay, A. Sharma, M. Paik, J. Chen, T. Karthik, L. Subramanian, NYU, ACM MobiCom",
+2010,
+"Conference",
+"https://cs.nyu.edu/~lakshmi/Lakshmi/Project%20Websites/GreenLinks/Hermes-Data Transmission over Unknown Voice Channels.pdf"
+],
+[
+"eCall In-Band Modem for Emergency Data Transmission Over Cellular Networks",
+"M. Werner et al. (Qualcomm), IEEE VTC",
+2009,
+"Conference",
+"https://trid.trb.org/view/911817"
+],
+[
+"Data over GSM voice channel using speech-like symbols with analysis-by-synthesis decoding (1.6 kbps)",
+"M. Özkan et al., Istanbul Technical University, IEEE ICCE",
+null,
+"Conference",
+"https://web.itu.edu.tr/~ozkanmeh/pubs/ozkanICCE.pdf"
+],
+[
+"RADE: A Neural Codec for Transmitting Speech over HF Radio Channels",
+"D. Rowe et al., arXiv:2505.06671",
+2025,
+"Preprint",
+"https://arxiv.org/html/2505.06671v2"
+],
+[
+"Low-complexity neural speech coding with simplified codebook training",
+"arXiv:2405.08417",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2405.08417.pdf"
+],
+[
+"SONIC: Connect the Unconnected via FM Radio & SMS (data-over-sound background)",
+"arXiv:2407.01738",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2407.01738"
+],
+[
+"Neural waveform compression for speech semantic communications (vs AMR-WB)",
+"BUPT / Peng Cheng Lab, arXiv:2212.05294",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2212.05294"
+],
+[
+"Introducing a Novel Data over Voice Technique for Secure Voice Communication (preprint)",
+"P. Krasnowski, J. Lebrun, B. Martin, arXiv:2102.10869",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2102.10869"
+],
+[
+"Scalable and efficient neural speech coding (neural waveform codec)",
+"K. Zhen, M. S. Lee, J. Sung, S. Beack, M. Kim, arXiv:2103.14776",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2103.14776"
+],
+[
+"Performance Evaluation of VoLTE Based on Field Measurement Data",
+"arXiv:1810.02968",
+2018,
+"Preprint",
+"https://arxiv.org/pdf/1810.02968"
+],
+[
+"3GPP TS 26.267: eCall data transfer; In-band modem solution; General description",
+"3GPP SA4 (Rel-8 onward; latest 2024)",
+2024,
+"Standard",
+"https://3gpp.org/dynareport/26267.htm"
+],
+[
+"ETSI TR 126 967 V10.0.0: eCall data transfer; In-band modem solution (3GPP TR 26.967)",
+"ETSI/3GPP",
+2011,
+"Standard",
+"https://www.etsi.org/deliver/etsi_TR/126900_126999/126967/10.00.00_60/tr_126967v100000p.pdf"
+],
+[
+"3GPP TS 26.267 Section 4: eCall in-band modem architecture overview",
+"3GPP (Rel-17 text)",
+null,
+"Standard",
+"https://itecspec.com/spec/3gpp-26-267-4-general-overview"
+],
+[
+"3GPP TR 26.967: eCall in-band modem study record",
+"3GPP",
+null,
+"Standard",
+"https://www.3gpp.org/dynareport/26967.htm"
+],
+[
+"UPI 123PAY Product Booklet: feature phone and voice-based payments, Server Side Common Library",
+"NPCI",
+2022,
+"Report",
+"https://www.npci.org.in/PDF/npci/upi-123pay/Product-Booklet.pdf"
+],
+[
+"UPI 123PAY product overview: IVR, missed call, app, proximity sound payments",
+"NPCI",
+null,
+"Report",
+"https://www.npci.org.in/what-we-do/upi-123pay/product-overview"
+],
+[
+"UPI 123PAY FAQs",
+"NPCI",
+null,
+"Report",
+"https://www.npci.org.in/what-we-do/upi-123pay/faqs"
+],
+[
+"eCall whitepaper: Qualcomm in-band data modem performance",
+"Qualcomm",
+2009,
+"Whitepaper",
+"https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/eCall_original2.pdf"
+],
+[
+"The Future of Inclusive Payments: UPI 123Pay (Global Fintech Fest)",
+"NPCI",
+null,
+"Whitepaper",
+"https://www.globalfintechfest.com/theme/default/doc/npci-123pay-v9.pdf"
+],
+[
+"EVS codec reveals superior performance over AMR-WB (channel-aware mode)",
+"Spirent",
+null,
+"Whitepaper",
+"https://www.spirent.com/blogs/evs-codec-reveals-superior-performance-over-amr-wb"
+],
+[
+"EVS AMR-WB IO speech quality improvements in telephone services",
+"Rohde & Schwarz",
+null,
+"Whitepaper",
+"https://www.rohde-schwarz.com/us/_256507.html"
+],
+[
+"US 9,083,521 B2: In-band modem for data communications over digital wireless networks",
+"Qualcomm (Sgraja et al.)",
+2015,
+"Patent",
+"https://patentimages.storage.googleapis.com/52/b8/b9/4afda0f7bc8b36/US9083521.pdf"
+],
+[
+"US 8,503,517: In-band modem for data communications over digital wireless communication networks",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8503517"
+],
+[
+"US 9,679,291: System and method of transmitting data over a voice channel (DOVe)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9679291"
+],
+[
+"US 9,337,958: Data transmissions over a voice channel",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9337958"
+],
+[
+"US 8,761,736: Modem signaling using speech components over a voice channel",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8761736"
+],
+[
+"US 9,225,844: Modem signaling using a multitone prefix over a voice channel",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9225844"
+],
+[
+"US 7,606,705: Speech data receiver with detection of channel-coding rate (AMR)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7606705"
+],
+[
+"US 11,469,864: Data transmission method and apparatus (AMR/EVS frames in VoLTE)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11469864"
+],
+[
+"US 12,051,426: Method and system for data transmission by using sound",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12051426"
+],
+[
+"US 6,327,303: Data transmission using a lossy compression service (vocoder-compatible waveforms)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6327303"
+],
+[
+"ggwave: tiny data-over-sound library (multi-frequency FSK + Reed–Solomon)",
+"G. Gerganov (GitHub)",
+null,
+"Software",
+"https://raw.githubusercontent.com/ggerganov/ggwave/master/README.md"
+],
+[
+"UPI for feature phones: hands-on test of UPI 123Pay",
+"Communications of the ACM blog",
+2024,
+"Article",
+"https://cacm.acm.org/?p=763165"
+],
+[
+"How ToneTag makes digital payments possible for feature phone users (UPI123Pay sound payments, RetailPod)",
+"Inc42",
+2022,
+"Article",
+"https://inc42.com/startups/how-tonetag-makes-digital-payments-possible-for-feature-phone-users/"
+],
+[
+"Explained: How UPI123Pay will work on feature phones",
+"Inc42",
+2022,
+"Article",
+"https://inc42.com/?p=280053"
+],
+[
+"ToneTag and NSDL Payments Bank introduce VoiceSe UPI payments for feature phones",
+"Free Press Journal",
+2022,
+"Article",
+"https://www.freepressjournal.in/amp/business/tonetag-nsdl-payments-bank-introduce-voice-based-upi-digital-payment-solutions"
+],
+[
+"What is UPI123Pay (podcast explainer)",
+"Business Standard",
+2022,
+"Article",
+"https://www.business-standard.com/podcast/finance/what-is-upi123pay-122042600086_1.html"
+],
+[
+"Amazon and Mastercard-backed ToneTag: soundwave-enabled payments",
+"YourStory",
+2021,
+"Article",
+"https://yourstory.com/2021/04/amazon-mastercard-fintech-startup-tonetag-sound-digital-payments/amp"
+],
+[
+"Sound solution to pay: ultrasound payments (Chirp, Copsonic, Tez Cash Mode)",
+"The Asian Age",
+2017,
+"Article",
+"https://www.pressreader.com/india/the-asian-age/20170925/283308932670343"
+],
+[
+"Taking fintech beyond the network: ToneTag uses sound for payments via any device",
+"YourStory",
+2016,
+"Article",
+"https://yourstory.com/2016/01/tonetag/"
+],
+[
+"Data Encoding Over Voice (DTMF data over voice calls)",
+"Academia.edu paper",
+null,
+"Article",
+"https://www.academia.edu/19802883/Data_Encoding_Over_Voice"
+],
+[
+"The significance of soundwave technology-based payments",
+"Entrepreneur India",
+null,
+"Article",
+"https://www.entrepreneur.com/article/342435"
+],
+[
+"What is UPI 123Pay",
+"Razorpay",
+null,
+"Article",
+"https://razorpay.com/blog/what-is-upi-123-pay/"
+],
+[
+"ggwave offers air-gapped comms between microcontrollers and smartphones via sound",
+"Hackster.io",
+null,
+"Article",
+"https://www.hackster.io/news/georgi-gerganov-s-ggwave-offers-air-gapped-comms-between-microcontrollers-smartphones-via-sound-3b2020c00ccd"
+]
+],
+"gaps": [
+[
+"Codec detection on the call",
+"Hermes is codec-agnostic; eCall assumes AMR; DoV codebooks are trained per codec.",
+"Detect AMR-NB / AMR-WB / EVS from a probe and switch constellation (patentable)."
+],
+[
+"EVS and VoLTE measurements",
+"Most DoV papers test GSM FR/AMR; few test EVS channel-aware mode on live Indian VoLTE.",
+"Measure bit rate and failure rate over Jio/Airtel/Vi VoLTE and 2G fallback."
+],
+[
+"Merchant-terminal payments over a live call",
+"UPI 123PAY sound payments use proximity tones + IVR; payment data itself is not carried in-band.",
+"Carry a signed payment token in-band during the call."
+],
+[
+"Security",
+"Krasnowski et al. target encrypted voice; payment-grade authentication in-band is little studied.",
+"Add MAC/CRC and replay protection; measure time-to-pay."
+],
+[
+"Open benchmarks",
+"Putz et al. (2026) found few acoustic schemes had code available.",
+"Publish recordings and code as a dataset."
+]
+],
+"trends": [
+[
+"Feature-phone UPI in India",
+"UPI 123PAY (2022) with IVR, missed call, sound proximity; ~40 crore feature-phone users.",
+"Strong societal motivation and market."
+],
+[
+"EVS/VoNR replacing AMR-WB",
+"EVS standardised 2014, now in VoLTE/VoNR.",
+"Design for EVS first, AMR as fallback."
+],
+[
+"Speech-like / pseudo-speech DoV",
+"Codebook and harmonic-waveform methods (2010–2022).",
+"Constellation shaping that survives codecs."
+],
+[
+"Neural speech codecs",
+"Neural waveform codecs (2021–2025) may replace classical vocoders.",
+"Future-proofing question for DoV."
+],
+[
+"Data-over-sound reproducibility",
+"ggwave, TU Darmstadt testbed (2026).",
+"Use open tools as baselines."
+]
+]
+}
