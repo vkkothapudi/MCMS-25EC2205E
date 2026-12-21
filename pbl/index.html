@@ -81,6 +81,7 @@ ol.steps li::before{content:counter(s);font:600 13px/24px var(--f-mono);text-ali
 .kv dt{font:600 13px/1.5 var(--f-mono);color:var(--muted)}
 .kv dd{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
+table.sv .chip{white-space:nowrap}.lfilt button.chip{cursor:pointer}.lfilt button.on{outline:2px solid var(--ink)}
 .chip{font:500 12.5px var(--f-mono);padding:3px 10px;border-radius:999px;background:var(--t-idea3);color:var(--c-idea3);border:1px solid transparent}
 .kv dt{color:hsl(var(--h) 45% 40%)!important}
 .note{background:var(--warn-soft);color:var(--ink);border-left:3px solid var(--warn);padding:10px 14px;border-radius:0 6px 6px 0}
@@ -150,7 +151,7 @@ table.grp td{font-size:14px}
  border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),0 4px 14px rgba(0,0,0,.18)}
 .photo.painted::before{content:"";position:absolute;inset:8px;border-radius:inherit;border:2px dashed rgba(255,255,255,.7);z-index:-1}
 .photo.painted .ini{font:800 34px var(--f-display);color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35),0 0 1px rgba(0,0,0,.5);letter-spacing:.02em}
-.t-overview{--tc:var(--c-idea1)} .t-design{--tc:var(--c-idea3)} .t-plan{--tc:var(--c-build)} .t-survey{--tc:var(--c-search)} .t-paper{--tc:var(--c-publish)} .t-ieee{--tc:var(--c-protect)} .t-cv{--tc:var(--c-idea4)} .t-journal{--tc:var(--c-idea2)} .t-trans{--tc:var(--c-idea1)} .t-access{--tc:#00629b} .t-srep{--tc:#c2185b} .t-labs{--tc:var(--c-build)} .t-conf{--tc:#1d4ed8} .t-sch{--tc:#7c3aed} .t-core{--tc:#0f766e} .t-design_in{--tc:#b45309}
+.t-overview{--tc:var(--c-idea1)} .t-design{--tc:var(--c-idea3)} .t-plan{--tc:var(--c-build)} .t-survey{--tc:var(--c-search)} .t-litgap{--tc:var(--c-idea2)} .t-paper{--tc:var(--c-publish)} .t-ieee{--tc:var(--c-protect)} .t-cv{--tc:var(--c-idea4)} .t-journal{--tc:var(--c-idea2)} .t-trans{--tc:var(--c-idea1)} .t-access{--tc:#00629b} .t-srep{--tc:#c2185b} .t-labs{--tc:var(--c-build)} .t-conf{--tc:#1d4ed8} .t-sch{--tc:#7c3aed} .t-core{--tc:#0f766e} .t-design_in{--tc:#b45309}
 .pane{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
 .who{grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}
 .who > :not(.photo){grid-column:2}
@@ -456,6 +457,7 @@ body.solo nav,body.solo .picker{display:none}
     ['design','Design and 3D',['Block diagram and 3D concept','Inside the product: components and circuit board','Build','Equipment you will need']],
     ['plan','Build plan',['Implementation steps','Milestones from idea to product','Week-by-week plan']],
     ['survey','Survey and literature',['Survey of published work','Literature library, 2016 to now']],
+    ['litgap','Literature, gaps and trends',[]],
     ['design_in','India Design Patent',['Your design filing pack','Write your design application here','How design registration works in India','Forms and fees','What a design registration protects','Design filing checklist']],
     ['paper','IEEE paper',['Write your paper here','IEEE paper structure for this project','Bibliography (IEEE style)','Research outputs']],
     ['srep','Scientific Reports',['Write your Scientific Reports paper here','Scientific Reports: how the article is organised']],
@@ -469,6 +471,35 @@ body.solo nav,body.solo .picker{display:none}
     ['labs','Research Labs Directory',['Communication research labs and centres','Plan with it: internships, visits and collaborations']],
     ['cv','Resume and CV',['Resume or CV: which one, and when','Fill in once: all six documents update','What a strong KL CV and cover letter look like','Cover letter, recommendation, SOP and motivation letter','Your project, written for your resume','Build your CV course by course','Find and fill your gaps','How to fill each section','Mistakes that get resumes rejected']]];
   let curTab='overview';
+  const LITTY={Journal:'journal',Letter:'journal',Conference:'conference',Preprint:'preprint',Thesis:'thesis',Book:'thesis',Standard:'standard',Report:'report',Whitepaper:'report',Datasheet:'patent',Patent:'patent',Software:'preprint',Article:'article'};
+  const LITORD=['Journal','Letter','Conference','Preprint','Thesis','Book','Standard','Report','Whitepaper','Datasheet','Patent','Software','Article'];
+  const LITNAME={Journal:'Journal paper',Letter:'Letter',Conference:'Conference paper',Preprint:'Preprint',Thesis:'Thesis',Book:'Book',Standard:'Standard',Report:'Report',Whitepaper:'White paper',Datasheet:'Datasheet / app note',Patent:'Patent',Software:'Software',Article:'Article'};
+  async function litFill(pane,o){
+    if(!pane||!o) return;
+    pane.innerHTML='<section><h3>Literature, gaps and trends</h3><p class="rnote">Loading your reading list…</p></section>';
+    let d=null; try{ const r=await fetch('lit/'+encodeURIComponent(o.reg)+'.json',{cache:'no-cache'}); if(r.ok) d=await r.json(); }catch(e){}
+    if(cur!==o) return;
+    if(!d){ pane.innerHTML='<section><h3>Literature, gaps and trends</h3><p class="rnote">Your reading list for this project is being prepared. Check this tab again in a few days; meanwhile use the Survey and literature tab.</p></section>'; return; }
+    const refs=d.refs.map((r,i)=>({n:i+1,t:r[0],s:r[1],y:r[2],k:r[3],u:r[4]}));
+    const cnt=refs.reduce((a,r)=>(a[r.k]=(a[r.k]||0)+1,a),{});
+    const kinds=LITORD.filter(k=>cnt[k]);
+    const lnk=u=>/^https:\/\//.test(u)?u:'#';
+    const row=r=>`<tr data-k="${esc(r.k)}"><td class="wk">[${r.n}]</td><td><a href="${esc(lnk(r.u))}" target="_blank" rel="noopener">${esc(r.t)}</a></td><td>${esc(r.s)}</td><td>${esc(r.y||'—')}</td><td><span class="chip ty-${LITTY[r.k]||'report'}">${esc(LITNAME[r.k]||r.k)}</span></td></tr>`;
+    pane.innerHTML=`<section><h3>Reading list for your project</h3>
+      <p class="rnote">${refs.length} sources collected for <b>${esc(d.project)}</b> (updated ${esc(d.updated)}): papers, letters, theses, standards, white papers, reports, vendor datasheets and application notes, patents and open-source code. Each title opens the source. Read the gaps and trends below first, then pick the sources that answer your research questions.</p>
+      <div class="chips lfilt" style="margin-bottom:10px"><button type="button" class="chip on" data-k="">All: ${refs.length}</button>${kinds.map(k=>`<button type="button" class="chip ty-${LITTY[k]}" data-k="${k}">${esc(LITNAME[k])}: ${cnt[k]}</button>`).join('')}</div>
+      <div class="tbl"><table class="sv"><thead><tr><th scope="col" class="cn">#</th><th scope="col">Title</th><th scope="col" class="ch">Authors / publisher</th><th scope="col" class="cy">Year</th><th scope="col" class="ct">Type</th></tr></thead><tbody>${refs.map(row).join('')}</tbody></table></div>
+    </section>
+    <section><h3>Research and project gaps</h3>
+      <p class="rnote">What is still missing in published work and products, and how your project can fill it. Each row can become a research question, a claim in the patent or a section of the paper.</p>
+      <div class="tbl"><table class="sv"><thead><tr><th scope="col" class="cn">#</th><th scope="col">Gap</th><th scope="col">What exists now</th><th scope="col">Opportunity for your project</th></tr></thead><tbody>${d.gaps.map((g,i)=>`<tr><td class="wk">G${i+1}</td><td><b>${esc(g[0])}</b></td><td>${esc(g[1])}</td><td>${esc(g[2])}</td></tr>`).join('')}</tbody></table></div>
+    </section>
+    <section><h3>Current trends</h3>
+      <div class="tbl"><table class="sv"><thead><tr><th scope="col" class="cn">#</th><th scope="col">Trend</th><th scope="col">What is happening</th><th scope="col">How to use it in your project</th></tr></thead><tbody>${d.trends.map((t,i)=>`<tr><td class="wk">T${i+1}</td><td><b>${esc(t[0])}</b></td><td>${esc(t[1])}</td><td>${esc(t[2])}</td></tr>`).join('')}</tbody></table></div>
+    </section>`;
+    const f=pane.querySelector('.lfilt');
+    f.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const k=b.dataset.k; f.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); pane.querySelectorAll('tbody tr[data-k]').forEach(tr=>tr.hidden=!!k&&tr.dataset.k!==k);});
+  }
   const LOCK=new Set(['design_in','srep','access','trans','ieee','conf','sch','core','labs']);
   function tabify(){
     const art=main.querySelector('.sheet'); const secs=[...art.querySelectorAll(':scope > section')];
@@ -483,6 +514,7 @@ body.solo nav,body.solo .picker{display:none}
     const show=id=>{if(LOCK.has(id))id='overview';curTab=id;bar.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));Object.entries(panes).forEach(([k,p])=>p.hidden=k!==id);};
     bar.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){show(b.dataset.tab);bar.scrollIntoView({block:'nearest'});}});
     show(curTab);
+    litFill(panes.litgap,cur);
     const cp=art.querySelector('#copytex'); if(cp) cp.addEventListener('click',async()=>{const t=art.querySelector('#tex').textContent;try{await navigator.clipboard.writeText(t);cp.textContent='Copied';}catch(e){const r=document.createRange();r.selectNodeContents(art.querySelector('#tex'));const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected: press Ctrl+C';}setTimeout(()=>cp.textContent='Copy LaTeX (IEEEtran)',2500);});
   }
   const ACR={FM:'Frequency modulation',AM:'Amplitude modulation',RDS:'Radio Data System',SDR:'Software-defined radio',MCU:'Microcontroller unit',RF:'Radio frequency',BER:'Bit error rate',SNR:'Signal-to-noise ratio',FSK:'Frequency-shift keying',BPSK:'Binary phase-shift keying',QPSK:'Quadrature phase-shift keying',OFDM:'Orthogonal frequency-division multiplexing',OOK:'On-off keying',DSSS:'Direct-sequence spread spectrum',FEC:'Forward error correction',CRC:'Cyclic redundancy check',GNSS:'Global navigation satellite system',GPS:'Global Positioning System',NavIC:'Navigation with Indian Constellation',IMU:'Inertial measurement unit',BLE:'Bluetooth Low Energy',CSI:'Channel state information',FMCW:'Frequency-modulated continuous wave',UWB:'Ultra-wideband',AIS:'Automatic Identification System',ADS:'Automatic dependent surveillance',TDR:'Time-domain reflectometry',ISI:'Inter-symbol interference',PLC:'Power-line communication',ATC:'Air-traffic control',VHF:'Very high frequency',VLF:'Very low frequency',LoRa:'Long Range (chirp spread spectrum)',PCB:'Printed circuit board',FPGA:'Field-programmable gate array',ADC:'Analogue-to-digital converter',LNA:'Low-noise amplifier',ECG:'Electrocardiogram',UAV:'Unmanned aerial vehicle',TLE:'Two-line element set',CAP:'Common Alerting Protocol',DF:'Direction finding',S4:'Amplitude scintillation index','C/N0':'Carrier-to-noise density ratio',ACM:'Adaptive coding and modulation',IoT:'Internet of Things',ISM:'Industrial, scientific and medical band',WPC:'Wireless Planning and Coordination wing (India)'};
