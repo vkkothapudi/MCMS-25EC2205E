@@ -1,0 +1,439 @@
+{
+"reg": "2500040223",
+"project": "DroneWatch: low-cost drone detector and direction finder",
+"updated": "2026-12-21",
+"refs": [
+[
+"Jammer and spoofer localization with KrakenSDR at Jammertest 2023",
+"NAVIGATION (ION) 73(1)",
+2026,
+"Journal",
+"https://navi.ion.org/content/73/1/navi.735"
+],
+[
+"Open-access Beamforming Direction of Arrival Based in a Software-Defined Radio",
+"J. Microwaves, Optoelectronics and EM Applications",
+2025,
+"Journal",
+"https://www.scielo.br/j/jmoea/a/6j3PFcmgkvbP9VpJ4JbB93k/?lang=en"
+],
+[
+"Review of RF-based drone classification: techniques, datasets, and challenges",
+"B. Sazdić-Jotić et al., Vojnotehnički Glasnik",
+2024,
+"Journal",
+"https://doaj.org/article/f162e2304757420d9f06e75edd7e4bea"
+],
+[
+"Securing Your Airspace: Detection of Drones Trespassing Protected Areas",
+"Sensors 24(7):2028",
+2024,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC11013887/"
+],
+[
+"ML-based UAV detection and classification survey with dataset tables",
+"ProQuest 2955908078",
+2024,
+"Journal",
+"https://www.proquest.com/docview/2955908078"
+],
+[
+"Anti-UAV detection and tracking review (sensor-based and vision-based)",
+"ProQuest 3110454160",
+2024,
+"Journal",
+"https://www.proquest.com/docview/3110454160"
+],
+[
+"Drone threats and detection modalities review (incidents 2023)",
+"ProQuest 2912796518",
+2024,
+"Journal",
+"https://www.proquest.com/docview/2912796518"
+],
+[
+"Jamming and Spoofing Techniques for Drone Neutralization: An Experimental Study",
+"Drones 8(12):743",
+2024,
+"Journal",
+"https://www.mdpi.com/2504-446X/8/12/743"
+],
+[
+"Advances and Challenges in Drone Detection and Classification Techniques: A State-of-the-Art Review",
+"Sensors 24(1):125",
+2023,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC10780901"
+],
+[
+"Software Defined Radio for GNSS RF Interference Localization (KrakenSDR characterization)",
+"Sensors 24(1):72",
+2023,
+"Journal",
+"https://mdpi.com/1424-8220/24/1/72"
+],
+[
+"RF-Based Low-SNR Classification of UAVs Using Convolutional Neural Networks (15 controllers)",
+"arXiv:2009.05519",
+2021,
+"Journal",
+"https://arxiv.org/pdf/2009.05519"
+],
+[
+"DroneRF dataset: A dataset of drones for RF-based detection, classification and identification",
+"M. S. Allahham, M. F. Al-Sa'd et al., Data in Brief",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6727013/"
+],
+[
+"UAVSig: Drone RF Signal Detection and Fingerprinting dataset",
+"UCLA CORES Lab, IEEE MILCOM",
+2024,
+"Conference",
+"https://cores.ee.ucla.edu/downloads/datasets/uavsig"
+],
+[
+"Drone Security and the Mysterious Case of DJI's DroneID",
+"N. Schiller, M. Chlosta, M. Schloegel et al., NDSS",
+2023,
+"Conference",
+"https://www.ndss-symposium.org/wp-content/uploads/2023-217-paper.pdf"
+],
+[
+"Drone Security and DJI DroneID (NDSS slides: OcuSync OFDM, turbo decode)",
+"CISPA / RUB",
+2023,
+"Conference",
+"https://ndss-symposium.org/wp-content/uploads/2024/09/2023-217-slides.pdf"
+],
+[
+"Leveling the Playing Field: Low-Cost Drone Detection Capabilities (DJI DroneID with SDR)",
+"IEEE CyCon",
+2023,
+"Conference",
+"https://unpaywall.org/10.23919%2FCYCON58705.2023.10181421"
+],
+[
+"Drone classification from RF fingerprints using deep residual nets",
+"arXiv:2011.13663",
+2021,
+"Conference",
+"https://arxiv.org/pdf/2011.13663"
+],
+[
+"SoK: Security and Privacy in the Age of Drones",
+"B. Nassi et al., IEEE S&P",
+2021,
+"Conference",
+"https://arxiv.org/pdf/1903.05155"
+],
+[
+"Jamming and Classification of Drones Using Full-Duplex Radios and Deep Learning",
+"K. Pärlin, T. Riihonen, G. Karm, M. Turunen, IEEE PIMRC",
+2020,
+"Conference",
+"https://trepo.tuni.fi/bitstream/10024/130114/1/Jamming_and_classification_of_drones_2020.pdf"
+],
+[
+"RF-based localization of drones and their controllers (mechanically agile antenna)",
+"DroNet workshop, University of Colorado",
+2019,
+"Conference",
+"https://home.cs.colorado.edu/~rhan/Papers/2019_DRONET_RF-based_Localization.pdf"
+],
+[
+"CageDroneRF: A Large-Scale RF Benchmark and Toolkit for Drone Perception",
+"Rowan University, arXiv:2601.03302",
+2026,
+"Preprint",
+"https://arxiv.org/html/2601.03302v1"
+],
+[
+"A Multi-Scenario UAV RF Dataset with Real-World Acquisition (DRFF-R2)",
+"H. Zheng, N. Gao et al., arXiv:2603.00106",
+2026,
+"Preprint",
+"https://arxiv.org/html/2603.00106v1"
+],
+[
+"RFUAV: A Benchmark Dataset for UAV Detection and Identification (RF drone fingerprint)",
+"arXiv:2503.09033",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2503.09033v2"
+],
+[
+"Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions",
+"Y. Dong et al., arXiv:2504.11967",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2504.11967"
+],
+[
+"Direction Finding for SDRs with Switched Uniform Circular Arrays (2.4 GHz, MUSIC)",
+"L. Werner, M. Gardill, M. Hutter, arXiv:2502.08592",
+2025,
+"Preprint",
+"https://www.arxiv.org/pdf/2502.08592"
+],
+[
+"A Survey on Detection, Classification, and Tracking of UAVs using Radar and Communications Systems",
+"arXiv:2402.05909",
+2024,
+"Preprint",
+"https://arxiv.org/html/2402.05909v2"
+],
+[
+"Robust Low-Cost Drone Detection and Classification in Low SNR Environments",
+"arXiv:2406.18624",
+2024,
+"Preprint",
+"https://arxiv.org/html/2406.18624v1"
+],
+[
+"DJI drone IDs are not encrypted",
+"C. Bender, arXiv:2207.10795",
+2022,
+"Preprint",
+"https://arxiv.org/abs/2207.10795v1"
+],
+[
+"Counter-Unmanned Aircraft System(s) (C-UAS): State of the Art, Challenges and Future Trends",
+"arXiv:2008.12461",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2008.12461"
+],
+[
+"Efficient and Low-cost Localization of Radio Signals with a Multirotor UAV",
+"L. Dressel, M. J. Kochenderfer, arXiv:1808.04438",
+2018,
+"Preprint",
+"https://arxiv.org/pdf/1808.04438.pdf"
+],
+[
+"Feasibility of Low-cost Drone Direction Finding via Software-defined Radio (thesis)",
+"R. R. Matsar, University of Tartu",
+2024,
+"Thesis",
+"https://dspace.ut.ee/bitstreams/b63c75d3-2433-4fda-ad4e-afabac2ea00a/download"
+],
+[
+"Direct Remote ID transmitter on Linux (Bluetooth 4 + Wi-Fi Beacon) (thesis)",
+"Chalmers University",
+2024,
+"Thesis",
+"https://odr.chalmers.se/bitstreams/77abe005-11bd-47c0-b603-e67bb7917c9d/download"
+],
+[
+"RFC 9153: Drone Remote Identification Protocol (DRIP) Requirements",
+"IETF",
+2022,
+"Standard",
+"https://www.rfc-editor.org/rfc/rfc9153.html"
+],
+[
+"DRIP Authentication Formats & Protocols for Broadcast Remote ID",
+"IETF draft-ietf-drip-auth-09",
+2022,
+"Standard",
+"https://datatracker.ietf.org/doc/html/draft-ietf-drip-auth-09"
+],
+[
+"Open Drone ID MAVLink service (ASTM F3411, ASD-STAN prEN 4709-002; BT4/BT5/Wi-Fi NaN/Beacon)",
+"MAVLink",
+null,
+"Standard",
+"https://mavlink.io/en/services/opendroneid.html"
+],
+[
+"Detection, Tracking, and Identification of Drones: an Overview on Counter-UAS Techniques and Open Challenges",
+"EU Joint Research Centre",
+2025,
+"Report",
+"https://publications.jrc.ec.europa.eu/repository/handle/JRC140546"
+],
+[
+"A40 – Validation of ASTM Remote Identification Standards (final report)",
+"ASSURE / FAA",
+2023,
+"Report",
+"https://www.assure.msstate.edu/wp-content/uploads/2021/06/A40_Final_Report.pdf"
+],
+[
+"Implementing the Drone Remote ID Protocol (DRIP) project report",
+"Linköping University",
+2021,
+"Report",
+"https://www.ida.liu.se/~TDDE21/info/tdde21_droneid_2021.pdf"
+],
+[
+"The Feasibility of Radio Direction Finding for Swarm Localization (phase interferometry, GNU Radio)",
+"M. L. Don, ARL-TR-8114",
+2017,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD1040029.pdf"
+],
+[
+"Passive Direction Finding: three-antenna phase interferometry for an airborne platform",
+"Worcester Polytechnic Institute MQP",
+null,
+"Report",
+"https://dgtl-web-p-u01.wpi.edu/downloads/6395w8650?locale=fr"
+],
+[
+"DJI AeroScope manuals and antenna product information",
+"DJI",
+2023,
+"Datasheet",
+"https://www.dji.com/downloads/products/aeroscope"
+],
+[
+"DJI AeroScope drone detection platform (up to 50 km, stationary/mobile)",
+"DJI",
+null,
+"Datasheet",
+"https://dji.com/aeroscope"
+],
+[
+"DedroneSensor RF-300 (detection, classification, ±5° DF, PoE+)",
+"Dedrone",
+null,
+"Datasheet",
+"https://www.dedrone.com/products/drone-detection/rf-sensors/rf-300"
+],
+[
+"Dedrone RF sensors overview (AoA, triangulation, ~600 models)",
+"Dedrone",
+null,
+"Datasheet",
+"https://www.dedrone.com/products/hardware/rf-sensors/overview"
+],
+[
+"Dedrone RF-360 sensor (up to 5 km)",
+"Heliguy",
+null,
+"Datasheet",
+"https://heliguy.com/products/dedrone-rf-360-sensor"
+],
+[
+"US 12,461,538: sUAS detection and classification with multi-modal DNNs (hop-sequence extraction)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12461538"
+],
+[
+"US 11,644,523: Radio direction finding method and system (three-antenna phase shift)",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11644523"
+],
+[
+"US 7,961,147: Long baseline phase interferometer ambiguity resolution using frequency differences",
+"USPTO",
+2011,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7961147"
+],
+[
+"Drone-ID receiver for DJI OcuSync 2.0 (SDR, live and offline)",
+"RUB-SysSec, GitHub",
+2023,
+"Software",
+"https://github.com/RUB-SysSec/DroneSecurity"
+],
+[
+"opendroneid-core-c: encode/decode ASTM F3411 Remote ID messages",
+"Open Drone ID, GitHub",
+null,
+"Software",
+"https://raw.githubusercontent.com/opendroneid/opendroneid-core-c/master/README.md"
+],
+[
+"ExpressLRS: open-source long-range RC link (FHSS seeded by binding phrase)",
+"ExpressLRS project, GitHub",
+null,
+"Software",
+"https://github.com/ExpressLRS/ExpressLRS"
+],
+[
+"KrakenSDR network mapping direction finding software demos",
+"RTL-SDR.com",
+2022,
+"Article",
+"https://www.rtl-sdr.com/tag/krakensdr/page/4/"
+],
+[
+"KrakenSDR field reports (vehicle DF, TETRA location)",
+"KrakenRF, Crowd Supply",
+2022,
+"Article",
+"https://www.crowdsupply.com/krakenrf/krakensdr/updates/field-reports-and-new-software-updates"
+],
+[
+"KrakenSDR: five coherent RTL-SDRs for DF and passive radar",
+"Hackster.io",
+2021,
+"Article",
+"https://www.hackster.io/news/rtl-sdr-com-s-krakensdr-offers-five-software-defined-radios-in-a-single-passively-cooled-system-2a6c51ed2b4a"
+]
+],
+"gaps": [
+[
+"Signature + DF in one low-cost unit",
+"Commercial units (Aeroscope-type) are protocol-specific and costly; academic work does classification or DF separately.",
+"Hop-pattern/preamble library plus 3-antenna phase DF with beacon auto-calibration — your patent claim."
+],
+[
+"Wi-Fi false alarms",
+"Many drones use Wi-Fi-like OFDM; datasets rarely include dense campus Wi-Fi.",
+"Measure false-alarm rate on campus with labelled Wi-Fi traffic."
+],
+[
+"Bearing to the pilot",
+"Most RF work locates the drone; pilot DF needs uplink detection.",
+"Separate uplink (RC) from downlink (video) and DF the RC."
+],
+[
+"Dataset shift",
+"Models trained on lab datasets fail on new drones/environments (CDRF, DRFF-R2 motivation).",
+"Open-set recognition and field validation."
+],
+[
+"Remote ID coverage",
+"ASTM F3411 Remote ID is broadcast but not everywhere mandated; India rules differ.",
+"Fuse Remote ID decoding with RF signatures for cooperative + non-cooperative drones."
+]
+],
+"trends": [
+[
+"Large RF drone datasets",
+"RFUAV (2025), CageDroneRF and DRFF-R2 (2026).",
+"Training/benchmark data."
+],
+[
+"Protocol decoding",
+"DJI DroneID decoded with SDRs (2023).",
+"Feature for identification."
+],
+[
+"Low-cost coherent DF",
+"KrakenSDR characterized for DF (2023–2026).",
+"Hardware choice."
+],
+[
+"Remote ID standards",
+"ASTM F3411, IETF DRIP.",
+"Add cooperative ID channel."
+],
+[
+"Multi-sensor C-UAS",
+"EU JRC overview (2025), anti-UAV surveys.",
+"Position RF within fused systems."
+]
+]
+}

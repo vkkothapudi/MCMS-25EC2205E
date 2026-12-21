@@ -1,0 +1,439 @@
+{
+"reg": "2500040229",
+"project": "DopplerOrbit: multi-station orbit determination for student satellites",
+"updated": "2026-12-21",
+"refs": [
+[
+"Fisher Information Limits of Satellite RF Fingerprint Identifiability for Authentication",
+"H. Dong, O. B. Akan, IEEE TIFS (arXiv:2603.29766)",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2603.29766"
+],
+[
+"Non-Cooperative LEO Satellite Orbit Determination Using a Single Station for Opportunistic Positioning",
+"Remote Sensing 16(5):912",
+2024,
+"Journal",
+"https://mdpi.com/2072-4292/16/5/912"
+],
+[
+"Doppler frequency estimation for Orbcomm signals with chirp effect",
+"Electronics 13(24):4882",
+2024,
+"Journal",
+"https://www.mdpi.com/2079-9292/13/24/4882"
+],
+[
+"Ephemeris error modeling in opportunistic LEO satellite tracking with pseudorange and Doppler (Orbcomm, 7.1 km → 242 m)",
+"Z. Kassas et al., Ohio State",
+2023,
+"Journal",
+"https://people.engineering.osu.edu/sites/default/files/2023-10/Kassas_Ephemeris_error_modeling_in_opportunistic_LEO_satellite_tracking_with_pseudorange_and_Doppler_measurements.pdf"
+],
+[
+"LEOP orbit determination from GPS and TLE generation for ground station tracking (TUBIN)",
+"Aerospace 9(12):793",
+2022,
+"Journal",
+"https://mdpi.com/2226-4310/9/12/793"
+],
+[
+"Identity Management of Clustered Satellites with a Generalized Labeled Multi-Bernoulli Filter",
+"J. A. Gaebler, P. Axelrad, J. Guidance, Control, and Dynamics 43(11)",
+2020,
+"Journal",
+"https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2452548950"
+],
+[
+"Orbit Determination System with Reasonable Performance Using Low-Cost Ground Station for Nanosatellite Projects",
+"Y. Sakamoto, A. Yoneyama, Trans. JSASS Aerospace Tech. Japan 10",
+2012,
+"Journal",
+"https://www.jstage.jst.go.jp/article/tastj/10/ists28/10_Pf_9/_article/-char/en"
+],
+[
+"Improved orbit predictions using two-line elements",
+"arXiv:1002.2277",
+2011,
+"Journal",
+"https://arxiv.org/pdf/1002.2277"
+],
+[
+"Watch This Space: Securing Satellite Communication through Resilient Transmitter Fingerprinting (SatIQ)",
+"J. Smailes, S. Köhler et al., ACM CCS",
+2023,
+"Conference",
+"https://arxiv.org/pdf/2305.06947.pdf"
+],
+[
+"LEO SV ephemeris improvement over SGP4 with pseudorange/Doppler (Monte Carlo)",
+"NSF PAR",
+2022,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10413009"
+],
+[
+"TLE orbit determination in Orekit (improved TLE to ~100 m)",
+"ESA Space Debris Conference SDC8",
+2021,
+"Conference",
+"https://conference.sdo.esoc.esa.int/proceedings/sdc8/paper/10/SDC8-paper10.pdf"
+],
+[
+"Orbit Determination Using the SatNOGS Network and Orekit",
+"N. Janes, Open Source CubeSat Workshop",
+2019,
+"Conference",
+"https://events.libre.space/event/3/contributions/69/"
+],
+[
+"On-Orbit Ephemeris Determination with Radio Doppler Validation (identifying CubeSats among 20+ objects)",
+"N. Dallmann et al., LANL, SmallSat Conference",
+2016,
+"Conference",
+"https://www.osti.gov/servlets/purl/1237417"
+],
+[
+"SatNOGS architecture paper (Network, DB, Client, Ground Station)",
+"core.ac.uk",
+2016,
+"Conference",
+"https://core.ac.uk/download/220135989.pdf"
+],
+[
+"SatNOGS: Satellite Networked Open Ground Station",
+"D. J. White, I. Giannelos et al., Valparaiso University",
+2015,
+"Conference",
+"https://core.ac.uk/download/144552377.pdf"
+],
+[
+"Orbit determination approach for educational satellites using ground station networks",
+"M. Schmidt, University of Würzburg, IAC",
+2013,
+"Conference",
+"https://iafastro.directory/iac/archive/browse/IAC-13/E2/4/18850/"
+],
+[
+"Improved SSA through Orbit Determination of Two-Line Element Sets",
+"D. A. Vallado, B. Bastida Virgili, T. Flohrer, ESA Space Debris Conference",
+2013,
+"Conference",
+"https://conference.sdo.esoc.esa.int/proceedings/sdc6/paper/153/SDC6-paper153.pdf"
+],
+[
+"International Orbit Determination Network System for Micro and Nano Satellites (Doppler, 2 stations)",
+"Y. Sakamoto, JSME Annual Congress",
+2012,
+"Conference",
+"https://www.jstage.jst.go.jp/article/jsmemecj/2012/0/2012__S192026-1/_article/-char/en"
+],
+[
+"Revisiting Spacetrack Report #3 (SGP4 reference implementation)",
+"D. A. Vallado, P. Crawford, R. Hujsak, T. S. Kelso, AIAA 2006-6753",
+2006,
+"Conference",
+"https://celestrak.org/publications/AIAA/2006-6753/"
+],
+[
+"How long can you trust a Starlink TLE? SGP4 vs high-fidelity propagation",
+"arXiv:2605.19850",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2605.19850"
+],
+[
+"Jamming attacks on satellite transmitter fingerprinting",
+"arXiv:2402.05042",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2402.05042v2"
+],
+[
+"PAST-AI: Physical-layer Authentication of Satellite Transmitters via Deep Learning",
+"G. Oligeri, S. Raponi, S. Sciancalepore, R. Di Pietro, arXiv:2010.05470",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2010.05470.pdf"
+],
+[
+"Signals of Opportunity Positioning Using LEO Satellites (Doppler, TLE) (thesis)",
+"V. Voska, Czech Technical University",
+2024,
+"Thesis",
+"https://dspace.cvut.cz/bitstream/handle/10467/114680/F3-DP-2024-Voska-Vojtech-Signals of Opportunity Positioning Using LEO Satellites.pdf"
+],
+[
+"Architecture and Algorithms for Space-Based Global Wildlife Tracking (Doppler positioning model)",
+"CMU Robotics Institute MS thesis",
+2023,
+"Thesis",
+"https://www.ri.cmu.edu/app/uploads/2023/12/CMU_Masters_Thesis_FV_final.pdf"
+],
+[
+"DopTrack: satellite Doppler tracking with SDR (DopTrackBox thesis)",
+"TU Delft",
+2021,
+"Thesis",
+"https://repository.tudelft.nl/file/File_c5353d7e-d52f-4544-946f-3029f4e9edea"
+],
+[
+"Orbit estimation from noisy Doppler data with Levenberg–Marquardt least squares (thesis)",
+"R. Ziegler, San José State University",
+2019,
+"Thesis",
+"https://www.sjsu.edu/ae/docs/project-thesis/Robert.Ziegler-S19.pdf"
+],
+[
+"Low-cost scalable CubeSat tracking ground station with Doppler (thesis)",
+"University of Texas at Austin",
+2017,
+"Thesis",
+"https://core.ac.uk/download/211339555.pdf"
+],
+[
+"Accuracy in Orbital Propagation: A Comparison of Predictive Software Models (thesis)",
+"Naval Postgraduate School",
+2017,
+"Thesis",
+"https://apps.dtic.mil/sti/pdfs/AD1046583.pdf"
+],
+[
+"Single station Doppler tracking for satellite orbit prediction and propagation (thesis)",
+"University of Texas at Austin",
+2015,
+"Thesis",
+"https://repositories.lib.utexas.edu/handle/2152/31713?show=full"
+],
+[
+"GPS-disciplined clock frequency stability for Doppler tracking (thesis)",
+"TU Delft",
+null,
+"Thesis",
+"https://repository.tudelft.nl/file/File_aa76cd2f-7c61-45a9-8ae4-c1d216ec622a?preview=1"
+],
+[
+"Identification and Tracking Systems (online, 'CubeSat confusion', n! associations)",
+"NASA Small Spacecraft Systems Virtual Institute",
+2024,
+"Report",
+"https://www.nasa.gov/smallsat-institute/sst-soa/identification-and-tracking-systems"
+],
+[
+"Identification and Tracking Systems (Small Spacecraft State of the Art, ch. 12)",
+"NASA",
+2022,
+"Report",
+"https://www.nasa.gov/wp-content/uploads/2023/05/12.-soa-id-and-tracking-2022.pdf"
+],
+[
+"No More Lost in Space: Low-SWaP ID and Tracking Aids",
+"B. Braun, The Aerospace Corporation",
+2021,
+"Report",
+"https://www.nasa.gov/sites/default/files/atoms/files/low-swap_id_and_tracking_aids_otr_2021-00372.pdf"
+],
+[
+"VANTAGE: monitoring CubeSat deployments from the ISS deployer",
+"CU Boulder (P. Axelrad advisor)",
+2019,
+"Report",
+"https://core.ac.uk/download/224734937.pdf"
+],
+[
+"CubeSat Cluster Deployment Tracking (research project)",
+"TRID / University Transportation Center",
+2018,
+"Report",
+"https://trid.trb.org/View/1537228"
+],
+[
+"JSpOC Recommendations for Optimal CubeSat Operations",
+"JFCC SPACE / UNOOSA",
+2015,
+"Report",
+"https://www.unoosa.org/documents/pdf/psa/bsti/LaunchOpps/Recommendations_Optimal_Cubesat_Operations_V2.pdf"
+],
+[
+"US 12,306,322: Transient satellite Doppler signal processing for non-GPS PNT",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12306322"
+],
+[
+"US 11,960,018: Receiver design for Doppler positioning with LEO satellites (RTL-SDR Orbcomm)",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11960018"
+],
+[
+"US 11,763,107: Satellite identification tag (calibrated carriers for Doppler)",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11763107"
+],
+[
+"US 9,365,303: Position and elevation acquisition for orbit determination (ground ranging + Doppler)",
+"USPTO",
+2016,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9365303"
+],
+[
+"US 6,085,128: Orbit/covariance estimation and analysis (OCEAN) batch least squares",
+"USPTO",
+2000,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6085128"
+],
+[
+"Doppler-based Orbit Determination Using Network of Low-Cost Ground Stations (GSoC)",
+"A. Pak, AerospaceResearch.net",
+2020,
+"Software",
+"https://summerofcode.withgoogle.com/archive/2020/projects/6560599258955776"
+],
+[
+"Orekit orbit determination architecture (batch least squares, range-rate measurements)",
+"Orekit",
+null,
+"Software",
+"https://orekit.org/site-orekit-9.2/architecture/estimation.html"
+],
+[
+"SatNOGS Network (scheduling, public observations)",
+"Libre Space Foundation",
+null,
+"Software",
+"https://network.satnogs.org/"
+],
+[
+"SatNOGS documentation",
+"Libre Space Foundation",
+null,
+"Software",
+"https://docs.satnogs.org/en/latest/"
+],
+[
+"SatNOGS project page (500+ stations, 11 M observations by Jan 2025)",
+"Libre Space Foundation",
+2025,
+"Article",
+"https://www.libre.space/projects/satnogs/"
+],
+[
+"SOCIS 2019: Orbit Determination with SatNOGS (Orekit range-rate)",
+"Orekit forum",
+2019,
+"Article",
+"https://forum.orekit.org/t/socis-2019-orbit-determination-with-satnogs/534"
+],
+[
+"Tracking cubesats (MinXSS-2, PSLV 104-satellite deployment simulation)",
+"Aerospace America (AIAA)",
+2019,
+"Article",
+"https://aerospaceamerica.aiaa.org/departments/tracking-cubesats/"
+],
+[
+"Laser 'License Plate' Could Improve Identification of Cubesats (ELROI)",
+"Space.com",
+2018,
+"Article",
+"https://www.space.com/41479-laser-license-plate-for-cubesats.html"
+],
+[
+"SatNOGS: global network of ground stations (Hackaday Prize 2014)",
+"hackaday.io",
+2014,
+"Article",
+"https://hackaday.io/project/1340-satnogs-global-network-of-ground-stations"
+],
+[
+"Simplified perturbations models (SGP4/SDP4 overview)",
+"Wikipedia",
+null,
+"Article",
+"https://Www.wikipedia.org/wiki/SGP4"
+],
+[
+"CUBIT (CubeSat Identification Tag) RF transponder",
+"eoPortal / SRI International",
+null,
+"Article",
+"https://eoportal.org/other-space-activities/cubit"
+],
+[
+"SatNOGS wiki: introduction",
+"Libre Space Foundation",
+null,
+"Article",
+"https://wiki.satnogs.org/Intro"
+],
+[
+"SatNOGS (overview; ESA OPS-SAT post-launch observations)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/SatNOGS"
+]
+],
+"gaps": [
+[
+"Doppler + fingerprint identification",
+"Doppler OD and RF fingerprinting are separate research lines; ID after cluster deployment uses tags (CUBIT, ELROI) or radar.",
+"Combine multi-station Doppler curves with beacon fingerprints — your patent claim."
+],
+[
+"Time to identification",
+"Simulations claim identities within ~3 days with radar (GLMB filter).",
+"Measure hours-to-ID with 3–5 college stations."
+],
+[
+"Clock and frequency accuracy",
+"RTL-SDR oscillators drift; Doppler OD needs stable references.",
+"GNSS-disciplined clocks; calibrate with known satellites."
+],
+[
+"Indian launches",
+"PSLV rideshares deploy many CubeSats over India.",
+"Network of Indian college stations for early passes."
+],
+[
+"Open data",
+"SatNOGS records waterfalls but not standardised Doppler products.",
+"Publish Doppler measurement files compatible with Orekit."
+]
+],
+"trends": [
+[
+"Open ground station networks",
+"SatNOGS growth to 11 M observations (2025).",
+"Ready infrastructure."
+],
+[
+"LEO SOP positioning",
+"Doppler tracking of Orbcomm/Starlink (2022–2025).",
+"Algorithms transferable to CubeSats."
+],
+[
+"Satellite RF fingerprinting",
+"PAST-AI, SatIQ, Fisher limits (2020–2026).",
+"Feature design for beacons."
+],
+[
+"CubeSat ID and tracking",
+"NASA SoA chapter, Aerospace Corp low-SWaP aids.",
+"Problem statement."
+],
+[
+"TLE accuracy studies",
+"Starlink TLE trust analysis (2026).",
+"Baseline comparison for your OD."
+]
+]
+}

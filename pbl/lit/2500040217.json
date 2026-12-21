@@ -1,0 +1,453 @@
+{
+"reg": "2500040217",
+"project": "PassiveSky: FM-broadcast passive radar",
+"updated": "2026-12-21",
+"refs": [
+[
+"An Improved Extensive Cancellation Method for Clutter Removal in Passive Bistatic Radar",
+"Sensors 25(21):6748",
+2025,
+"Journal",
+"https://www.mdpi.com/1424-8220/25/21/6748"
+],
+[
+"Drone Detection With a LTE450-Based Passive Radar",
+"B. Demissie, C. Steffes, IET Radar, Sonar & Navigation",
+2025,
+"Journal",
+"https://publica-rest.fraunhofer.de/server/api/core/bitstreams/7eda759d-5477-4a8e-b6e8-a0377bc4a7c5/content"
+],
+[
+"UAV detection with marine solid-state radar and countermeasures (FM passive radar context)",
+"Vilnius University (Sensors)",
+2022,
+"Journal",
+"https://epublications.vu.lt/object/elaba:140562459/140562459.pdf"
+],
+[
+"Cooperative Fusion Based Passive Multistatic Radar Detection",
+"A. Asif, S. Kandeepan, Sensors 21(9):3209",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8125025/"
+],
+[
+"Investigation of passive radar target detection improvement using multiple co-located FM transmitters",
+"Pamukkale Univ. J. Eng. Sci. (DergiPark)",
+2020,
+"Journal",
+"https://dergipark.org.tr/tr/download/article-file/834870"
+],
+[
+"Passive Forward-Scattering Radar Using DVB-S Signals for Drone Detection",
+"R. S. A. Raja Abdullah et al., Remote Sensing 12",
+2020,
+"Journal",
+"https://repository.aaup.edu/bitstream/123456789/1439/1/Published-%20remotesensing-12-03075.pdf"
+],
+[
+"Passive Radar Tutorial",
+"H. Kuschel, D. Cristallini, K. E. Olsen, IEEE Aerospace and Electronic Systems Magazine",
+2019,
+"Journal",
+"https://www.scribd.com/document/883301488/Tutorial-Passive-Radar-Tutorial"
+],
+[
+"Experimental research of drone monitoring using multi-static passive radar (DTV)",
+"M. Lü, J. Yi, X. Wan, Y. Liu, The Journal of Engineering",
+2019,
+"Journal",
+"https://doaj.org/article/226783ff1f9c40f48f01a703ef2d6b19"
+],
+[
+"LTE-based passive radar for drone detection and its experimental results",
+"Wuhan University, The Journal of Engineering",
+2019,
+"Journal",
+"https://doaj.org/article/37b95353aed44ee3a722423e0bf12040"
+],
+[
+"Experimental Research of Multistatic Passive Radar With a Single Antenna for Drone Detection",
+"G. Fang, J. Yi, X. Wan, Y. Liu, H. Ke, IEEE Access",
+2018,
+"Journal",
+"https://doaj.org/article/b5b4b2f9735e444a9873f681aa7be6e9"
+],
+[
+"Elevation coverage of FM, DAB and DVB-T passive radar illuminators",
+"D. O'Hagan et al., UCL",
+2017,
+"Journal",
+"https://discovery-pp.ucl.ac.uk/id/eprint/10042417/1/DOH_Elevation_1_5.pdf"
+],
+[
+"Sliding Extensive Cancellation Algorithm for Disturbance Removal in Passive Radar",
+"F. Colone, C. Palmarini, T. Martelli, E. Tilli, IEEE Trans. AES 52(3)",
+2016,
+"Journal",
+"https://iris.uniroma1.it/bitstream/11573/906920/7/Colone_Sliding-extensive_post-print_2016.pdf"
+],
+[
+"CAPRI: passive FM radar for ionospheric irregularities with GNU Radio and USRP2",
+"Instituto Geofísico del Perú",
+2013,
+"Journal",
+"https://repositorio.igp.gob.pe/bitstreams/667accdb-d35b-4197-9aa4-67cc40f3071b/download"
+],
+[
+"Two-stage bistatic/Cartesian target tracking in passive radar",
+"Int. J. Electronics and Telecommunications (PAN)",
+2013,
+"Journal",
+"https://journals.pan.pl//Content/87237/PDF/47.pdf"
+],
+[
+"GPU real-time processing of PCL clutter cancellation (ECA vs NLMS)",
+"M. John, M. Inggs, D. Petri, University of Cape Town",
+2010,
+"Journal",
+"https://www.czasopisma.pan.pl//Content/86966/PDF/49.pdf"
+],
+[
+"Multistatic sonar/radar Bayesian fusion of FM and CW channels",
+"EURASIP J. Advances in Signal Processing",
+2010,
+"Journal",
+"https://asp-eurasipjournals.springeropen.com/counter/pdf/10.1155/2010/461538.pdf"
+],
+[
+"FM radio based bistatic radar",
+"P. E. Howland, D. Maksimiuk, G. Reitsma, IEE Proc. Radar, Sonar & Navigation",
+2005,
+"Journal",
+"https://theiet.org/media/11278/fm-radio-based-bistatic-radar.pdf"
+],
+[
+"Ambiguity analysis of HD FM waveforms for use in passive radar",
+"G. E. Smith, J. L. Garry, R. L. Ewing, C. J. Baker, Electronics Letters",
+2014,
+"Letter",
+"https://search.isc.ac/inventory/49/1766324.htm"
+],
+[
+"Multiple FM-Based Passive Bistatic Pairs for Robust Target Detection with Improved Position Accuracy",
+"Fraunhofer FKIE",
+2021,
+"Conference",
+"https://publica.fraunhofer.de/handle/publica/445405"
+],
+[
+"Simulation and Detection Performance Evaluation of a UAV-mounted Passive Radar",
+"E. Vinogradov, D. A. Kovalev, S. Pollin, KU Leuven",
+2018,
+"Conference",
+"https://lirias.kuleuven.be/retrieve/526705"
+],
+[
+"Tracking and Data Fusion in a Passive Radar System (FM/DAB/DVB-T)",
+"D. Fränken, S. Stroth, O. Zeeb, HENSOLDT, NATO STO-MP-SET-241",
+2017,
+"Conference",
+"https://www.sto.nato.int/publications/STO Meeting Proceedings/STO-MP-SET-241/MP-SET-241-4-3.pdf"
+],
+[
+"Passive forward scatter radar air target detection with FM, DAB and DVB signals",
+"NATO STO-MP-SET-231",
+2016,
+"Conference",
+"https://www.sto.nato.int/publications/STO Meeting Proceedings/STO-MP-SET-231/MP-SET-231-13.pdf"
+],
+[
+"Disturbance removal in passive radar via sliding ECA (ECA-S)",
+"C. Palmarini, T. Martelli, F. Colone, P. Lombardo, IEEE Radar Conference",
+2015,
+"Conference",
+"https://iris.uniroma1.it/bitstream/11573/877110/5/Palmarini_post-print_Disturance_2015.pdf"
+],
+[
+"Comparison of Different Approaches for a Multi-Frequency FM Based Passive Bistatic Radar",
+"P. Lombardo, F. Colone, C. Bongioanni, NATO RTO-MP-SET-125",
+2008,
+"Conference",
+"https://www.sto.nato.int/publications/STO Meeting Proceedings/RTO-MP-SET-125/MP-SET-125-15.pdf"
+],
+[
+"Range resolution improvement in PCL radar using multiple FM radio channels",
+"A. S. Taşdelen, H. Köymen, IET Forum on Waveform Diversity",
+2006,
+"Conference",
+"https://repository.bilkent.edu.tr/items/048cfb98-758d-464e-9d70-3f89d39deed4/full"
+],
+[
+"A radar network using FM radio broadcasters",
+"I. Papoutsis, C. J. Baker, H. D. Griffiths, UCL LCS",
+2004,
+"Conference",
+"https://www.ee.ucl.ac.uk/lcs/previous/LCS2004/39.pdf"
+],
+[
+"Statistical Properties of Target Localization Using Passive Radar Systems",
+"M. Viberg, D. Gerosa, T. McKelvey, T. Eriksson, arXiv:2601.20817",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2601.20817"
+],
+[
+"An Experimental Study of Passive UAV Tracking with Digital Arrays and Cellular Downlink Signals (incl. FM experiment table)",
+"Y. Sun et al., arXiv:2412.20788",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2412.20788"
+],
+[
+"A Range-Doppler-Angle Estimation Method for Passive Bistatic Radar (modified ECA)",
+"arXiv:1710.10387",
+2017,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/1710.10387"
+],
+[
+"Characterizing commercial signals for PCL via ambiguity function analysis (PhD)",
+"University of Central Florida",
+2017,
+"Thesis",
+"https://core.ac.uk/download/236296113.pdf"
+],
+[
+"Design and implementation of receiver architectures for FM-, WiFi-, DVB-SH-based passive bistatic radars (PhD)",
+"A. Macera, Sapienza University of Rome",
+2016,
+"Thesis",
+"https://iris.uniroma1.it/bitstream/11573/918154/3/Tesi_PhD_Macera_Antonio.pdf"
+],
+[
+"Tracking airborne targets with passive coherent location (PhD thesis)",
+"McMaster University",
+2012,
+"Thesis",
+"https://macsphere.mcmaster.ca/bitstream/11375/12645/1/fulltext.pdf"
+],
+[
+"Passive Coherent Location Radar using Software-Defined Radio techniques (USRP + GNU Radio, MSc)",
+"F. S. Heunis, University of Cape Town",
+2010,
+"Thesis",
+"https://ebe.uct.ac.za/radar-masters/research/msc-dissertation-sebastiaan-heunis"
+],
+[
+"FM PCL radar with USRP (MSc dissertation)",
+"University of Cape Town",
+2010,
+"Thesis",
+"https://ebe.uct.ac.za/media/181539"
+],
+[
+"Passive bistatic radar (PhD thesis)",
+"C. Bongioanni, Sapienza University of Rome",
+null,
+"Thesis",
+"https://iris.uniroma1.it/bitstream/11573/917871/1/Tesi_PhD_Carlo_Bongioanni.pdf"
+],
+[
+"Generalised passive radar processing with ECA-CD applied to FM (MSc)",
+"University of Cape Town (OpenUCT)",
+null,
+"Thesis",
+"https://open.uct.ac.za/bitstreams/da22ed96-d66d-4255-ba17-7b06a1937990/download"
+],
+[
+"Passive Coherent Locator History and Fundamentals",
+"NATO STO-EN-SET-243",
+2018,
+"Report",
+"https://www.sto.nato.int/publications/STO Educational Notes/STO-EN-SET-243/EN-SET-243-01.pdf"
+],
+[
+"PCL target tracking in bistatic and Cartesian coordinates",
+"NATO STO-EN-SET-243",
+2018,
+"Report",
+"https://www.sto.nato.int/publications/STO Educational Notes/STO-EN-SET-243/EN-SET-243-05.pdf"
+],
+[
+"Passive Coherent Location: Principles and ongoing activity at DIET",
+"F. Colone, P. Lombardo, Sapienza University of Rome",
+2017,
+"Report",
+"https://elearning.uniroma1.it/pluginfile.php/467875/mod_resource/content/5/PCL_at_DIET_2017.pdf"
+],
+[
+"Multistatic tracking and fusion in passive radar networks",
+"NATO STO-EN-SET-235",
+2017,
+"Report",
+"https://www.sto.nato.int/publications/STO Educational Notes/STO-EN-SET-235/EN-SET-235-05.pdf"
+],
+[
+"Advanced Target Tracking for Applications in Multistatic Systems",
+"NATO RTO-EN-SET-133",
+2012,
+"Report",
+"https://www.sto.nato.int/publications/STO Educational Notes/RTO-EN-SET-133/EN-SET-133-03.pdf"
+],
+[
+"Passive Bistatic Radar and Waveform Diversity (tutorial)",
+"H. D. Griffiths, Cranfield University / NATO RTO-EN-SET-119",
+2010,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/ADA567763.pdf"
+],
+[
+"Passive Bistatic Radar and Waveform Diversity (NATO educational notes)",
+"H. D. Griffiths, RTO-EN-SET-119(2010)",
+2010,
+"Report",
+"https://www.sto.nato.int/publications/STO Educational Notes/RTO-EN-SET-119-2010/EN-SET-119(2010)-03.pdf"
+],
+[
+"Twinvis passive radar (FM/DAB/DVB-T, 3D air picture)",
+"HENSOLDT",
+null,
+"Datasheet",
+"https://www.hensoldt.net/products/twinvis-passive-radar-surveillance-of-noiseless-objects"
+],
+[
+"US 11,195,394: Analyzing radio transmission for detecting whether a drone is filming",
+"USPTO",
+2021,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11195394"
+],
+[
+"KrakenSDR passive radar documentation",
+"KrakenRF, GitHub wiki",
+null,
+"Software",
+"https://github.com/krakenrf/krakensdr_docs/wiki/08.-Passive-Radar/191d28c9f2a665558d40f99d526fbfe0e13d2361"
+],
+[
+"KrakenSDR passive radar code (community fork)",
+"ss32, GitHub",
+null,
+"Software",
+"https://github.com/ss32/krakensdr_pr"
+],
+[
+"Passive radar with RTL-SDR and coherent dual-channel SDRs (SDRDue, WHY 2025 talk)",
+"RTL-SDR.com",
+2025,
+"Article",
+"https://www.rtl-sdr.com/tag/passive-radar/"
+],
+[
+"Hensoldt unveils a deployable package of its Twinvis passive radar",
+"Defense News",
+2023,
+"Article",
+"https://www.defensenews.com/global/europe/2023/08/10/hensoldt-unveils-a-deployable-package-of-its-twinvis-passive-radar/"
+],
+[
+"HENSOLDT explains Twinvis passive radar",
+"Army Recognition",
+2023,
+"Article",
+"https://armyrecognition.com/news/army-news/2023/hensoldt-explains-twinvis-passive-radar-system-for-silent-surveillance-of-silent-targets"
+],
+[
+"Build a Passive Radar With Software-Defined Radio (KrakenSDR + TV antennas)",
+"S. Cass, IEEE Spectrum",
+2022,
+"Article",
+"https://spectrum.ieee.org/passive-radar-with-sdr"
+],
+[
+"KrakenSDR January 2022 update: 2-channel passive radar with ADS-B comparison",
+"KrakenRF, Crowd Supply",
+2022,
+"Article",
+"https://crowdsupply.com/krakenrf/krakensdr/updates/january-update"
+],
+[
+"KrakenSDR field reports (backyard passive radar guide)",
+"KrakenRF, Crowd Supply",
+2022,
+"Article",
+"https://www.crowdsupply.com/krakenrf/krakensdr/updates/field-reports-and-new-software-updates"
+],
+[
+"KrakenSDR: five coherent RTL-SDRs for DF and passive radar",
+"Hackster.io",
+2021,
+"Article",
+"https://www.hackster.io/news/rtl-sdr-com-s-krakensdr-offers-five-software-defined-radios-in-a-single-passively-cooled-system-2a6c51ed2b4a"
+],
+[
+"Twinvis passive radar story (250 km radius)",
+"HENSOLDT",
+2019,
+"Article",
+"https://hensoldt.net/stories/twinvis-passive-radar"
+],
+[
+"Passive radar (overview)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.com/wiki/Passive_Radar"
+]
+],
+"gaps": [
+[
+"Multi-station fusion with two cheap receivers",
+"Multistatic FM PBR fusion exists (Fraunhofer, Hensoldt) on high-end receivers.",
+"Fuse several FM stations from one site with two RTL-SDRs — your patent claim."
+],
+[
+"Clock calibration",
+"Coherent low-cost receivers need phase/clock sync; KrakenSDR solves it in hardware.",
+"Automatic calibration of two independent dongles using the direct-path signal."
+],
+[
+"Small drone detection with FM",
+"FM bandwidth (~100 kHz) gives poor range resolution; drones mostly studied with DTV/LTE.",
+"Measure detection range vs RCS; quantify where FM fails."
+],
+[
+"Ground truth",
+"Many low-cost demos lack quantitative error analysis.",
+"Compare tracks with ADS-B (dump1090) for position error."
+],
+[
+"Indian broadcast geometry",
+"Studies are European/Chinese; Indian FM transmitter density differs.",
+"Map usable FM illuminators near the campus."
+]
+],
+"trends": [
+[
+"Commercial PCL",
+"Hensoldt Twinvis deployed 2023.",
+"Motivation for low-cost alternatives."
+],
+[
+"Low-cost coherent SDRs",
+"KrakenSDR, open-source PR code.",
+"Hardware baseline."
+],
+[
+"Passive drone detection",
+"DTV/LTE/LTE450 passive radars (2018–2025).",
+"Compare FM with these illuminators."
+],
+[
+"Improved clutter cancellation",
+"ECA variants (2015–2025).",
+"Start from ECA-B/ECA-S."
+],
+[
+"Statistical localization analysis",
+"2026 statistical properties of PR localization.",
+"Error-budget section."
+]
+]
+}
