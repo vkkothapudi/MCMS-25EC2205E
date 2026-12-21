@@ -1,0 +1,411 @@
+{
+"reg": "2500040225",
+"project": "NavIC Guard: GNSS jamming and spoofing alarm with jammer locator",
+"updated": "2026-12-21",
+"refs": [
+[
+"Participatory Detection and Localization of a GNSS Jammer (journal)",
+"NAVIGATION 73",
+2026,
+"Journal",
+"https://navi.ion.org/content/73/1/navi.747"
+],
+[
+"Jammer and spoofer localization with KrakenSDR at Jammertest 2023",
+"NAVIGATION 73",
+2026,
+"Journal",
+"https://navi.ion.org/content/73/1/navi.735"
+],
+[
+"Recent Advances on Jamming and Spoofing Detection in GNSS",
+"Sensors 24(13):4210",
+2024,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC11244045/"
+],
+[
+"Self-calibrating C/N0-based jamming detection over 900 CORS receivers",
+"Virginia Tech (NAVIGATION)",
+2024,
+"Journal",
+"https://vtechworks.lib.vt.edu/bitstreams/30e3afa4-97ce-41bf-b93c-1f0f3d7f4079/download"
+],
+[
+"Software Defined Radio for GNSS RF Interference Localization",
+"Sensors 24(1):72",
+2023,
+"Journal",
+"https://mdpi.com/1424-8220/24/1/72"
+],
+[
+"Multi GNSS (IRNSS-L5, IRNSS-S1, GPS-L1) Hybrid Simulator: low-cost SDR solution",
+"B. Sathish Nayak et al., Defence Science Journal",
+2022,
+"Journal",
+"https://publications.drdo.gov.in/ojs/index.php/dsj/article/download/17873/7803/70556"
+],
+[
+"GPS spoofing attacks on UAVs: taxonomy and survey",
+"PMC8114815",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8114815"
+],
+[
+"Bayesian crowdsourced jamming detection and coverage maps",
+"Sensors (PMC8309901)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8309901"
+],
+[
+"Situational Awareness: Mapping Interference Sources in Real-Time Using a Smartphone App",
+"Sensors 18(12):4130",
+2018,
+"Journal",
+"https://dx.doi.org/10.3390/s18124130"
+],
+[
+"GNSS Spoofing and Detection",
+"M. L. Psiaki, T. E. Humphreys, Proceedings of the IEEE 104(6)",
+2016,
+"Journal",
+"https://rnl.ae.utexas.edu/images/stories/files/papers/gnss_spoofing_detection.pdf"
+],
+[
+"A Survey and Analysis of the GNSS Spoofing Threat and Countermeasures",
+"ACM Computing Surveys",
+2016,
+"Journal",
+"https://api.crossref.org/works/10.1145%2F2897166"
+],
+[
+"GNSS interference: impact and detection (C/N0 and AGC joint detection)",
+"Politecnico di Torino (Proc. IEEE)",
+2016,
+"Journal",
+"https://iris.polito.it/retrieve/handle/11583/2646380/e384c42f-05dc-d4b2-e053-9f05fe0a1d67/Impact%20and%20detection%20part%203.pdf"
+],
+[
+"Field Detection of GNSS Interference Using Smartphones at Jammertest 2025 (CrowdShield)",
+"EU Joint Research Centre",
+2025,
+"Conference",
+"https://publications.jrc.ec.europa.eu/repository/handle/JRC144749"
+],
+[
+"GNSS Interference Source Localization Using ADS-B data",
+"Z. Liu, S. Lo, T. Walter, ION ITM",
+2022,
+"Conference",
+"https://web.stanford.edu/group/scpnt/gpslab/pubs/papers/Liu_ION_ITM_2022_ADSB.pdf"
+],
+[
+"GNSS Spoofing Detection using Two-Antenna Differential Carrier Phase",
+"M. L. Psiaki et al., ION GNSS+",
+2014,
+"Conference",
+"https://gps.mae.cornell.edu/Paper_E6b_1_ION_GNSS_2014b.pdf"
+],
+[
+"GNSS Spoofing Detection Using High-Frequency Antenna Motion and Carrier-Phase Data",
+"M. L. Psiaki, S. P. Powell, B. W. O'Hanlon, ION GNSS",
+2013,
+"Conference",
+"https://gps.mae.cornell.edu/Paper_F5_8_ION_GNSS_2013b.pdf"
+],
+[
+"Civilian GPS Spoofing Detection based on Dual-Receiver Correlation of Military Signals",
+"M. L. Psiaki et al., ION GNSS",
+2011,
+"Conference",
+"https://gps.mae.cornell.edu/Paper_E4_2_ION_GNSS_2011b.pdf"
+],
+[
+"GNSS Spoofing in Mobile Devices: A Survey on Impact and Countermeasures (multi-frequency L1/L5 checks)",
+"arXiv:2610.01294",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2610.01294"
+],
+[
+"GNSS Jamming Detection with AGC and C/N0 Observables from a COTS receiver (rail)",
+"S. A. Kazim, A. Darwich, J. Marais, arXiv:2602.12688",
+2026,
+"Preprint",
+"https://arxiv.org/abs/2602.12688"
+],
+[
+"GNSS Jamming and Spoofing Monitoring Using Low-Cost COTS Receivers (u-blox F9P + Raspberry Pi)",
+"A. Kriezis, Y.-H. Chen, D. Akos, S. Lo, T. Walter, arXiv:2509.13600",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2509.13600"
+],
+[
+"Meta-Learning Based RF Fingerprinting for GNSS Spoofing Detection (TEXBAT, OAKBAT)",
+"arXiv:2511.00491",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2511.00491"
+],
+[
+"Using Mobile Phones for Participatory Detection and Localization of a GNSS Jammer",
+"G. K. Olsson, S. Nilsson, E. Axell, E. G. Larsson, P. Papadimitratos, arXiv:2305.02038",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2305.02038"
+],
+[
+"Spotr: GPS Spoofing Detection via Device Fingerprinting (TEXBAT)",
+"arXiv:2005.08787",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2005.08787"
+],
+[
+"Automatic Gain Control Measurements as a GPS L1 Interference Detection Metric (MS thesis)",
+"N. S. Levigne, University of Colorado",
+2019,
+"Thesis",
+"https://scholar.colorado.edu/downloads/nz8060020"
+],
+[
+"IS 19321:2025 NavIC Receiver — Specification",
+"Bureau of Indian Standards",
+2025,
+"Standard",
+"https://www.bis.gov.in/wp-content/uploads/2025/10/Standard-of-the-week-09102025.pdf"
+],
+[
+"NavIC receiver draft standard (robustness to CW interference)",
+"Bureau of Indian Standards",
+2024,
+"Standard",
+"https://services.bis.gov.in/tmp/WCLITD33025216_06092024_2.pdf"
+],
+[
+"NavIC System and Applications – Status & Update (L5 1176.45, S 2492.028 MHz)",
+"A. Reddy, ISRO (UNOOSA ICG)",
+2022,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2022/Tokyo2022/NavIC_GNSS_Training2022.pdf"
+],
+[
+"NavIC Messaging Receiver (technology transfer)",
+"SAC, ISRO",
+null,
+"Report",
+"https://new1.isro.gov.in/media_isro/pdf/pdf_archives/ttid_navic_messaging_receiver-ien.pdf"
+],
+[
+"NavIC Messaging and Positioning Receiver",
+"NSIL India",
+null,
+"Report",
+"https://nsilindia.co.in/sites/default/files/u1/2.11 NavIC Messaging and Positioning Receiver.pdf"
+],
+[
+"PTNAVBOB-SK02ZV1 GNSS receiver breakout with IRNSS (SkyTraQ PX1125S)",
+"ParryTech",
+2023,
+"Datasheet",
+"https://robu.in/wp-content/uploads/2023/03/ptnavbob-sk02zv1-data-sheet.pdf"
+],
+[
+"Quectel LG69T automotive dual-band GNSS with NavIC, DR/RTK",
+"Quectel",
+2021,
+"Datasheet",
+"https://www.quectel.com/wp-content/uploads/2021/03/Quectel_LG69T_GNSS_Specification_V1.1.pdf"
+],
+[
+"Quectel L89 R2.0 dual-band NavIC-enabled GNSS module",
+"Quectel",
+null,
+"Datasheet",
+"https://cdn.soselectronic.com/productdata/ad/ed/c541bcc9/l89hd-s90.pdf"
+],
+[
+"Quectel L89 R2.0 product page (hardware design, protocol spec)",
+"Quectel",
+null,
+"Datasheet",
+"https://www.quectel.com/product/l89.htm"
+],
+[
+"Quectel LC79H dual-band multi-GNSS incl. NavIC",
+"Quectel",
+null,
+"Datasheet",
+"https://www.quectel.com/blog/document/gnss-lc79h-series/"
+],
+[
+"Quectel LC99T high-precision timing GNSS with NavIC",
+"Quectel",
+null,
+"Datasheet",
+"https://www.quectel.com/blog/document/gnss-lc99t/"
+],
+[
+"S2525F8-GI2 NavIC + GAGAN/GPS SMD receiver module",
+"Antrix/Accord",
+null,
+"Datasheet",
+"https://www.scribd.com/document/503724908/S2525F8-GI2-v0-6"
+],
+[
+"IRNSS Click (Quectel L89, L1+L5)",
+"MikroElektronika",
+null,
+"Datasheet",
+"https://static6.arrow.com/aropdfconversion/684c1f95f476c6494a656d51cb5384d070a68ad5/irnss_click.pdf"
+],
+[
+"AeroNav-1 dual-band GNSS (NavIC supported) for ArduPilot",
+"TeraVolt Labs / ArduPilot",
+null,
+"Datasheet",
+"https://ardupilot.org/rover/docs/common-AeroNav-1.html"
+],
+[
+"US 12,704,640: GNSS spoofer detection with high integrity error bounding using coasting solutions",
+"USPTO",
+2026,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12704640"
+],
+[
+"US 12,493,122: Determining correct location in the presence of GNSS spoofing",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12493122"
+],
+[
+"US 12,461,246: Detecting GNSS spoofing using slant range distance (multi-constellation)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12461246"
+],
+[
+"US 12,222,426: Spoofing detection in a GNSS receiver (constellation consistency)",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12222426"
+],
+[
+"US 11,906,633: Navigation system spoofing detection using a plurality of antennas",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11906633"
+],
+[
+"US 11,709,274: Determining correct location in the presence of GNSS spoofing (multi-band)",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11709274"
+],
+[
+"US 11,640,003: Spoofing detection in a multi-frequency multi-constellation receiver",
+"USPTO",
+2023,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11640003"
+],
+[
+"US 10,545,246: GNSS spoofer identification using C/N0 signatures",
+"USPTO",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10545246"
+],
+[
+"Dataset: Oak Ridge Spoofing and Interference Test Battery (OAKBAT) – Galileo",
+"A. Albright, S. Powers, J. Bonior, F. Combs, ORNL",
+2020,
+"Software",
+"https://doi.ccs.ornl.gov/ui/doi/102"
+],
+[
+"Dataset: OAKBAT – Pure Tones (equipment characterization)",
+"ORNL",
+2020,
+"Software",
+"https://doi.ccs.ornl.gov/dataset/bbfb3077-078e-5d65-8d15-5fc2152a2c3e"
+],
+[
+"Dataset: Texas Spoofing Test Battery (TEXBAT) and other public datasets",
+"UT Austin Radionavigation Lab",
+null,
+"Software",
+"https://radionavlab.ae.utexas.edu/research/public-datasets-and-code/"
+],
+[
+"Innovation: Monitoring GNSS interference and spoofing — a low-cost approach",
+"GPS World",
+2023,
+"Article",
+"https://www.gpsworld.com/innovation-monitoring-gnss-interference-and-spoofing-a-low-cost-approach/"
+]
+],
+"gaps": [
+[
+"NavIC–GPS cross-consistency",
+"Multi-constellation consistency is known (patents), but NavIC L5 vs GPS L1 checks on low-cost modules are rarely studied.",
+"Position/time/C/N0 agreement tests between NavIC and GPS — your patent claim."
+],
+[
+"Crowd localisation in India",
+"Crowd jammer localization tested in Europe (Jammertest).",
+"Fleet of vehicle modules reporting C/N0 drops; localise jammers on Indian highways."
+],
+[
+"Datasets with NavIC",
+"TEXBAT/OAKBAT are GPS/Galileo only.",
+"Create NavIC+GPS replay scenarios with SDR simulator in a shielded box."
+],
+[
+"Module observables",
+"Low-cost NavIC modules may expose limited AGC/C/N0 data.",
+"Characterise what L89/LC79H report and calibrate."
+],
+[
+"Standards",
+"IS 19321:2025 defines NavIC receiver requirements.",
+"Map alarm thresholds to standard test cases."
+]
+],
+"trends": [
+[
+"Low-cost RFI monitors",
+"u-blox F9P monitors (2023–2025).",
+"Baseline design."
+],
+[
+"Crowdsourced interference",
+"Smartphone AGC/C/N0 (2023–2026).",
+"Server-side fusion approach."
+],
+[
+"Multi-frequency spoof detection",
+"L1/L5 comparisons in phones and patents.",
+"Use NavIC L5 as the independent band."
+],
+[
+"NavIC adoption",
+"IS 19321:2025; dual-band modules; L1 NavIC.",
+"Indian market relevance."
+],
+[
+"RF fingerprinting",
+"Meta-learning spoof detectors (2025).",
+"Future-work section."
+]
+]
+}
