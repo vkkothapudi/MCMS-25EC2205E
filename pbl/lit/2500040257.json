@@ -1,0 +1,418 @@
+{
+"reg": "2500040257",
+"project": "SeaLink SOS: beyond-coverage boat-to-shore link",
+"updated": "2026-12-21",
+"refs": [
+[
+"Proper Sea Surface Roughness Enhances the Performance of Near-Shore Maritime Networks",
+"Dong et al., IEEE Trans. Communications (arXiv:2608.19730)",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2608.19730"
+],
+[
+"Proper sea-surface roughness and maritime network coverage (published version)",
+"University of Southampton",
+2026,
+"Journal",
+"https://www.southampton.ac.uk/~sqc/listP/TCOM2026-Sept.pdf"
+],
+[
+"Q-learning and DNN relay selection for multi-hop UAV-assisted maritime links",
+"Applied Sciences 15(3):1160",
+2025,
+"Journal",
+"https://www.mdpi.com/2076-3417/15/3/1160"
+],
+[
+"Multi-hop maritime relay with beamforming and modified two-ray off-shore channel",
+"KoreaScience",
+2024,
+"Journal",
+"https://koreascience.kr/article/JAKO202415157710841.pdf"
+],
+[
+"Maritime Communications: A Survey on Enabling Technologies, Opportunities, and Challenges",
+"F. S. Alqurashi, A. Trichili et al., IEEE IoT Journal (arXiv:2204.12824)",
+2023,
+"Journal",
+"https://arxiv.org/pdf/2204.12824"
+],
+[
+"Ship-to-ship maritime wireless channel modeling under various sea states (REL model)",
+"F. Li et al., Frontiers in Marine Science 10",
+2023,
+"Journal",
+"https://frontiersin.org/articles/10.3389/fmars.2023.1134286/pdf"
+],
+[
+"Unveiling LoRa's Oceanic Reach: Coverage of the Azores LoRaWAN Network from an Island",
+"Sensors 23(17):7394",
+2023,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10490279/"
+],
+[
+"An Overview of Emergency Communication Networks",
+"Q. Wang et al., Remote Sensing 15(6):1595",
+2023,
+"Journal",
+"https://doi.org/10.3390/rs15061595"
+],
+[
+"LoRa in the Ligurian Sea: passenger and research vessel end-nodes",
+"CNR (J. Marine Sci. Eng.)",
+2022,
+"Journal",
+"https://iris.cnr.it/retrieve/ec295c25-fd50-4fdf-bfdb-3ef126d134cb/prod_459744-doc_179058.pdf"
+],
+[
+"Hybrid Satellite-Terrestrial Communication Networks for the Maritime IoT (evaporation duct links)",
+"T. Wei et al., IEEE IoT Journal (arXiv:1903.11814)",
+2021,
+"Journal",
+"https://arxiv.org/pdf/1903.11814.pdf"
+],
+[
+"Experimental evaluation of LoRa/LoRaWAN in a fully operational marine scenario (110 km over sea)",
+"J. Marine Science and Engineering",
+2021,
+"Journal",
+"https://doaj.org/article/57799a5f21484c4f8da85fe823bed31d"
+],
+[
+"Cooperative multicast with offshore relay nodes for maritime networks",
+"University of Southampton",
+2020,
+"Journal",
+"https://eprints.soton.ac.uk/437599/1/maritime_relay_network_revised_clean.pdf"
+],
+[
+"Cognitive routing for maritime wireless ad hoc networks",
+"Hanyang University",
+2019,
+"Journal",
+"https://imc.hanyang.ac.kr/publications/displayFile?idx=163"
+],
+[
+"LoRa-based sailing monitoring (Optimist class) in coastal areas",
+"Electronics 8(1):15",
+2019,
+"Journal",
+"https://www.doi.org/10.3390/electronics8010015"
+],
+[
+"Internet of Marine Things with VHF and hybrid MANET/DTN routing (MADNET)",
+"University of Essex, IEEE IoT Journal",
+2018,
+"Journal",
+"https://repository.essex.ac.uk/21236/1/08251720.pdf"
+],
+[
+"LoRa links over seawater at 868 and 434 MHz (22 km LOS with rubber-duck antennas)",
+"Sensors 18(9):2853",
+2018,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC6163321"
+],
+[
+"An IoT enabled System for Marine Data Acquisition and Cartography (SANET, 80% delivery)",
+"Manchester Metropolitan University",
+2017,
+"Journal",
+"https://e-space.mmu.ac.uk/630377/1/An%20IOT%20enabled%20System%20for%20Marine%20Data%20Acquisition%20and%20Cartography.pdf"
+],
+[
+"3-ray path loss model with evaporation duct for tropical maritime 5 GHz links",
+"Y. H. Lee et al., Radioengineering",
+2014,
+"Journal",
+"https://personal.ntu.edu.sg/eyhlee/Prof%20Lee/2014RadioEng.pdf"
+],
+[
+"Distance-dependence of ducting in air-to-sea propagation over tropical ocean",
+"Y. H. Lee et al., Radioengineering",
+2012,
+"Journal",
+"https://personal.ntu.edu.sg/eyhlee/Prof%20Lee/2012REDuct.pdf"
+],
+[
+"Self-adaptive decentralised relay mechanisms for ship communication (cluster-based routing)",
+"University of Bologna, IEEE ACSOS",
+2025,
+"Conference",
+"https://cris.unibo.it/retrieve/69e6305c-44bd-429f-bc64-eb0f43851cf9/paper-2025-acsos-ship-comm-cr.pdf"
+],
+[
+"Review of maritime communication with ad hoc networks and SDRs",
+"iSCSS 2024 (IMarEST)",
+2024,
+"Conference",
+"https://library.imarest.org/record/11154/files/iSCSS_24_paper_26.pdf"
+],
+[
+"Marine Communication for Shipping: Using Ad-Hoc Networks at Sea (SANET)",
+"Hamburg Int. Conf. of Logistics",
+2022,
+"Conference",
+"https://tore.tuhh.de/bitstreams/1418e310-0a18-4b45-a555-47e4f5868fa8/download"
+],
+[
+"Quantifying the Relay-Coverage Trade-off in Mobile Multihop Flooding",
+"arXiv:2610.39561",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2610.39561"
+],
+[
+"Reflections over the Sea: RIS for Maritime Self-Powered Communications (two-/three-ray model)",
+"arXiv:2601.13618",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2601.13618"
+],
+[
+"Modeling and Analysis of Land-to-Ship Maritime Wireless Channels at 5.8 GHz (SWIFT fading, enhanced two-ray)",
+"arXiv:2507.15969",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2507.15969"
+],
+[
+"UAV-based Maritime Communications: Relaying to Enhance the Link Quality",
+"arXiv:2304.08650",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2304.08650"
+],
+[
+"ITU-R M.1371-6: Technical characteristics for VHF AIS using TDMA in the maritime mobile service",
+"ITU-R",
+2026,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-6-202602-I!!PDF-E.pdf"
+],
+[
+"ITU-R M.2092-2: VHF Data Exchange System (VDES) in the maritime mobile service",
+"ITU-R",
+2026,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2092-2-202602-I!!PDF-E.pdf"
+],
+[
+"ITU-R M.2092-1: VDES technical characteristics (ASM, ACM)",
+"ITU-R",
+2022,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2092-1-202202-I!!PDF-E.pdf"
+],
+[
+"Preliminary draft revision of ITU-R M.1371-5 (AIS-AMRD)",
+"ITU-R WP5B",
+2020,
+"Standard",
+"https://www.itu.int/dms_pub/itu-r/md/19/wp5b/c/R19-WP5B-C-0093!N03!MSW-E.docx"
+],
+[
+"ITU-R M.1371-4: AIS technical characteristics (Class B SOTDMA/CSTDMA)",
+"ITU-R",
+2010,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-4-201004-S!!PDF-E.pdf"
+],
+[
+"SAGARMITRA: National Network for Emergency Messaging by Fishermen (DAT-SG)",
+"ISRO, ICG-17",
+2023,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2023/ICG-17/icg17_wgb_15.pdf"
+],
+[
+"NavIC Messaging Service – An Update (INCOIS PFZ, cyclone and high-wave alerts)",
+"A. Dwivedi, N. Tirmal, ISRO, ICG-16",
+2022,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2022/ICG16/wgc-04.pdf"
+],
+[
+"NavIC Messaging Receiver for fishermen: lessons learned",
+"ISRO, ICG-16 WG-B",
+2022,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2022/ICG16/WG-B/ICG16_WG-B_19c.pdf"
+],
+[
+"NavIC Messaging Service: tele-commanding and alert dissemination",
+"ISRO, ICG-15",
+2021,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2021/ICG15/WGS/icg15_wgs_11.pdf"
+],
+[
+"Lok Sabha answer: NavIC messaging receivers distributed (250 per state)",
+"Parliament of India",
+2021,
+"Report",
+"https://eparlib.nic.in/bitstream/123456789/972692/1/AU3897.pdf"
+],
+[
+"NavIC and MSS based Messaging and Surveillance Applications (Distress Alert Transmitter via INSAT DRT)",
+"G. J. Doshi, ISRO, ICG-14",
+2019,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2019/icg14/15.pdf"
+],
+[
+"Lok Sabha answer: NavIC devices for fishermen (Kerala/Tamil Nadu)",
+"Parliament of India",
+2019,
+"Report",
+"https://eparlib.nic.in/bitstream/123456789/956640/1/AU858.pdf"
+],
+[
+"NavIC messaging receivers for fishermen pilot (Kerala, TN, AP, Karnataka)",
+"ISRO, ICG-13",
+2018,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2018/icg13/wgb/wgb_21.pdf"
+],
+[
+"NavIC Messaging and Positioning Receiver (technology transfer)",
+"NSIL India",
+null,
+"Report",
+"https://nsilindia.co.in/sites/default/files/u1/2.11 NavIC Messaging and Positioning Receiver.pdf"
+],
+[
+"NavIC Messaging Receiver (SAC/ISRO technology transfer document)",
+"SAC, ISRO",
+null,
+"Report",
+"https://new1.isro.gov.in/media_isro/pdf/pdf_archives/ttid_navic_messaging_receiver-ien.pdf"
+],
+[
+"Quectel L89 R2.0 dual-band NavIC-enabled GNSS module",
+"Quectel",
+null,
+"Datasheet",
+"https://cdn.soselectronic.com/productdata/ad/ed/c541bcc9/l89hd-s90.pdf"
+],
+[
+"Semtech SX1261/SX1262 LoRa transceivers (+22 dBm)",
+"Mouser India",
+null,
+"Datasheet",
+"https://www.mouser.in/new/semtech/semtech-sx1261-2-lora-transceivers/"
+],
+[
+"US 12,574,842: Methods and apparatuses for maritime communication (jurisdiction-aware ad hoc)",
+"USPTO",
+2026,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12574842"
+],
+[
+"US 12,574,748: Methods and apparatuses for maritime communication (vessel proximity)",
+"USPTO",
+2026,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12574748"
+],
+[
+"US 12,071,206: Communication among electronic devices associated with watercraft (ad hoc relaying)",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12071206"
+],
+[
+"US 10,433,357: Marine telecommunications network for small boats (relay via boats in range)",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10433357"
+],
+[
+"ISRO to set up satellite terminals on fishing boats in 13 coastal states",
+"Sea Safety South Asia",
+2023,
+"Article",
+"https://groups.google.com/g/seasafetysouthasia/c/E6ZIboRmyU8"
+],
+[
+"Isro to give 200 NavIC receivers to TN fishers (after Cyclone Ockhi)",
+"Deccan Chronicle",
+2018,
+"Article",
+"https://www.deccanchronicle.com/science/science/300118/isro-to-give-200-navic-receivers-to-tn-fishers.html"
+],
+[
+"TN fishermen get NavIC-powered ISRO gadgets for timely alerts",
+"Business Standard (PTI)",
+2018,
+"Article",
+"https://business-standard.com/article/pti-stories/tn-fishermen-get-navic-powered-isro-gadgets-for-timely-alerts-118121700868_1.html"
+],
+[
+"NavIC: home-grown GPS system to alert fishermen about disasters and maritime boundary",
+"Business Standard (PTI)",
+2018,
+"Article",
+"https://business-standard.com/amp/article/pti-stories/navic-home-grown-gps-system-to-alert-fishermen-about-natural-disasters-maritime-boundary-118090700727_1.html"
+]
+],
+"gaps": [
+[
+"Two-way link for fishermen",
+"NavIC Messaging is one-way; DAT-SG uses satellite transponders that are costly.",
+"Low-cost boat-to-boat-to-shore uplink for SOS and short messages."
+],
+[
+"Sea-state-aware relay choice",
+"Maritime relay papers use SNR/Q-learning; sea state enters only channel models.",
+"Use position + measured sea-state fading to pick relay chains — your patent claim."
+],
+[
+"Small-boat field data",
+"Channel studies mostly at 5.8 GHz or on large ships; few VHF/sub-GHz small-boat trials in India.",
+"Measure delivery vs distance off Andhra/Tamil coasts."
+],
+[
+"Spectrum and regulation",
+"AIS/VDES need certified equipment; ISM sub-GHz power limits.",
+"Compare VHF marine band vs 865–867 MHz LoRa options legally."
+],
+[
+"Integration with NavIC alerts",
+"Boat units receive NavIC alerts but cannot acknowledge.",
+"Close the loop: acknowledgement relayed through the mesh."
+]
+],
+"trends": [
+[
+"Maritime IoT and hybrid networks",
+"Surveys 2021–2023.",
+"Architecture framing."
+],
+[
+"LoRa over sea",
+"20–110 km links demonstrated (2018–2023).",
+"Feasibility evidence."
+],
+[
+"Sea-surface roughness modelling",
+"2025–2026 two-/three-ray refinements.",
+"Use for link budget."
+],
+[
+"VDES rollout",
+"ITU-R M.2092-2 (2026).",
+"Future compatibility path."
+],
+[
+"NavIC for fishermen",
+"Messaging service + SAGARMITRA (2018–2023).",
+"Indian context and stakeholders."
+]
+]
+}
