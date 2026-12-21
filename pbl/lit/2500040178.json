@@ -1,0 +1,418 @@
+{
+"reg": "2500040178",
+"project": "ProxyProof: ultrasonic OFDM attendance",
+"updated": "2026-12-21",
+"refs": [
+[
+"Evaluating Acoustic Data Transmission Schemes for Ad-Hoc Communication Between Nearby Smart Devices",
+"F. Putz et al., ACM Trans. IoT",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2602.02249"
+],
+[
+"A Vision-Assisted Acoustic Channel Modeling Framework for Smartphone Indoor Localization (room impulse response, near-ultrasonic)",
+"C. Xue, H. Zhuge, Z. Wang, Sensors 26:717",
+2026,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12846212/"
+],
+[
+"Robust Indoor Positioning with Smartphone by Utilizing Encoded Chirp Acoustic Signal",
+"Sensors 24(19):6332",
+2024,
+"Journal",
+"https://www.mdpi.com/1424-8220/24/19/6332/htm"
+],
+[
+"Characterising smartphones for acoustic localization in the 18–22 kHz band",
+"Sensors 23(18):7852",
+2023,
+"Journal",
+"https://mdpi.com/1424-8220/23/18/7852"
+],
+[
+"Indoor Smartphone SLAM With Acoustic Echoes (echo fingerprints)",
+"W. Luo, Q. Song, Z. Yan, R. Tan, G. Lin, IEEE Trans. Mobile Computing (DOI 10.1109/TMC.2023.3323393)",
+2023,
+"Journal",
+"https://repository.tudelft.nl/file/File_9e8ff419-2f3b-4f40-a66b-8e9b1d4ec2b6"
+],
+[
+"Short-Range Audio Channels Security: Survey of Mechanisms, Applications, and Research Challenges",
+"arXiv:2001.02877 (IEEE Comms Surveys & Tutorials)",
+2020,
+"Journal",
+"https://arxiv.org/pdf/2001.02877"
+],
+[
+"Ultrasonic Communication Using Consumer Hardware (Google Nearby, 18.5–20 kHz)",
+"P. Getreuer, C. Gnegy, R. F. Lyon, R. A. Saurous, IEEE Trans. Multimedia 20(6):1277",
+2018,
+"Journal",
+"https://www.academia.edu/164596957/Ultrasonic_Communication_Using_Consumer_Hardware"
+],
+[
+"Acoustic NLOS Identification Using Acoustic Channel Characteristics for Smartphone Indoor Localization",
+"L. Zhang, D. Huang, X. Wang, C. Schindelhauser, Z. Wang, Sensors",
+2017,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421687/"
+],
+[
+"On the Privacy and Security of the Ultrasound Ecosystem (uXDT)",
+"V. Mavroudis et al., PoPETs 2017(2)",
+2017,
+"Journal",
+"https://www.petsymposium.org/popets/2017/popets-2017-0018.pdf"
+],
+[
+"Smartphone attendance cheating detection using QR, IMEI, timestamp and GPS",
+"Universiti Teknologi PETRONAS, IJSECS",
+null,
+"Journal",
+"https://journal.ump.edu.my/ijsecs/article/download/705/143"
+],
+[
+"B.A.S.I.R.: RFID + face + liveness attendance; proxy success 8.2% vs 89.5% for QR",
+"UiTM PITRAM",
+2026,
+"Conference",
+"https://ir.uitm.edu.my/id/eprint/145622/"
+],
+[
+"Fraud Mitigation in Attendance Monitoring Systems (geofencing, dynamic QR)",
+"A. Nwabuwe et al., Nottingham Trent University",
+2023,
+"Conference",
+"https://ueaeprints.uea.ac.uk/93712/1/Paper_104_Fraud_Mitigation_in_Attendance_Monitoring_Systems.pdf"
+],
+[
+"Proximity-Echo: Secure Two Factor Authentication Using Active Sound Sensing",
+"Y. Ren, P. Wen, H. Liu et al., IEEE INFOCOM",
+2021,
+"Conference",
+"https://www.winlab.rutgers.edu/~yychen/papers/(INFOCOM'21) Proximity-Echo Secure Two Factor Authentication Using Active Sound Sensing.pdf"
+],
+[
+"BatComm: inaudible acoustic communication with high throughput (OFDM)",
+"ACM SenSys (DOI 10.1145/3384419.3430773)",
+2020,
+"Conference",
+"https://www.doi.org/10.1145/3384419.3430773"
+],
+[
+"DoubleEcho: Mitigating Context-Manipulation Attacks in Copresence Verification (acoustic room impulse response)",
+"H. T. T. Truong, J. Toivonen, T. D. Nguyen, C. Soriente, S. Tarkoma, N. Asokan, IEEE PerCom",
+2019,
+"Conference",
+"https://arxiv.org/pdf/1803.07211.pdf"
+],
+[
+"Proximity-Proof: Secure and Usable Mobile Two-Factor Authentication (two-way acoustic ranging)",
+"D. Han, Y. Chen, T. Li, R. Zhang, Y. Zhang, T. Hedgpeth, ACM MobiCom",
+2018,
+"Conference",
+"https://www.eecis.udel.edu/~ruizhang/paper/Han-MobiCom18.pdf"
+],
+[
+"Attendance Monitoring in Classroom Using Smartphone Wi-Fi Fingerprinting (IEEE T4E)",
+"Amrita Vishwa Vidyapeetham",
+2017,
+"Conference",
+"https://www.amrita.edu/?p=66429"
+],
+[
+"Privacy Threats through Ultrasonic Side Channels on Mobile Devices",
+"D. Arp, E. Quiring, C. Wressnegger, K. Rieck, IEEE EuroS&P",
+2017,
+"Conference",
+"https://vamos.mlsec.org/docs/2017a-eurosp.pdf"
+],
+[
+"A Smartphone-based Tool for Checking Attendance of Students in Classroom Automatically (BLE/Wi-Fi geofence)",
+"M. Kwak, J. Song, S. Chun, T. Kwon, S. Chi, ASEE",
+2016,
+"Conference",
+"https://mmlab.snu.ac.kr/html/publications/docs/attendance_mckwak.pdf"
+],
+[
+"A Tool for Checking Attendance of Students in Classroom Automatically (ASEE paper)",
+"T. Kwon, Seoul National University",
+2016,
+"Conference",
+"https://peer.asee.org/26474.pdf"
+],
+[
+"Sound-Proof: Usable Two-Factor Authentication Based on Ambient Sound",
+"N. Karapanos, C. Marforio, C. Soriente, S. Čapkun, USENIX Security",
+2015,
+"Conference",
+"https://arxiv.org/abs/1503.03790v3"
+],
+[
+"Sound-Proof (USENIX Security 15 presentation page)",
+"USENIX",
+2015,
+"Conference",
+"https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/karapanos"
+],
+[
+"Ultrasonic occupancy estimation from chirp reverberation",
+"CMU, ACM/IEEE ICCPS",
+2015,
+"Conference",
+"https://users.ece.cmu.edu/~agr/resources/publications/iccps15.pdf"
+],
+[
+"ALPS: An Ultrasonic Localization System",
+"P. Lazik, N. Rajagopal, B. Sinopoli, A. Rowe, CMU (ACM/IEEE IPSN)",
+2014,
+"Conference",
+"https://www.microsoft.com/en-us/research/wp-content/uploads/2014/10/ipsn_lazik.pdf"
+],
+[
+"Opo: face-to-face proximity sensing with ultrasonic ranging",
+"W. Huang, S. Kuo, P. Pannuto, P. Dutta, ACM SenSys",
+2014,
+"Conference",
+"https://lab11.eecs.berkeley.edu/content/pubs/huang14opo.pdf"
+],
+[
+"Indoor Pseudo-ranging of Mobile Devices using Ultrasonic Chirps",
+"P. Lazik and A. Rowe, ACM SenSys",
+2012,
+"Conference",
+"https://users.ece.cmu.edu/~agr/resources/publications/p99-lazik.pdf"
+],
+[
+"Ultrasonic sonar for user presence detection on computers",
+"Northwestern University, UbiComp",
+2009,
+"Conference",
+"https://users.cs.northwestern.edu/~pdinda/Papers/ubicomp09.pdf"
+],
+[
+"BeepBeep: A High Accuracy Acoustic Ranging System using COTS Mobile Devices",
+"C. Peng et al., ACM SenSys",
+2007,
+"Conference",
+"https://www.microsoft.com/en-us/research/?p=155459"
+],
+[
+"AttenFace: A Real Time Attendance System Using Face Recognition",
+"A. Rao, IIIT Hyderabad, arXiv:2211.07582",
+2022,
+"Preprint",
+"https://www.arxiv.org/pdf/2211.07582"
+],
+[
+"High Data Rate Near-Ultrasonic Communication with Consumer Devices (18–20 kHz, adaptive equalisation)",
+"G. Tabak, X. E. Lin, A. C. Singer, arXiv:2103.11261",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2103.11261"
+],
+[
+"Ultrasonic threshold detection: which side of a doorway a device is on (FX Palo Alto)",
+"arXiv:2002.00091",
+2019,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2002.00091"
+],
+[
+"Proximity Verification Based on Acoustic Room Impulse Response (R-Prox, arXiv v1)",
+"H. T. T. Truong et al., arXiv:1803.07211v1",
+2018,
+"Preprint",
+"https://arxiv.org/abs/1803.07211v1"
+],
+[
+"Sensor-based Proximity Detection in the Face of Active Adversaries",
+"arXiv:1511.00905 (IEEE TMC)",
+2015,
+"Preprint",
+"https://arxiv.org/pdf/1511.00905"
+],
+[
+"An Introduction to Relay Attacks and Distance Bounding (book chapter)",
+"Springer, Security of Ubiquitous Computing Systems",
+2021,
+"Book",
+"https://link.springer.com/chapter/10.1007/978-3-030-10591-4_7"
+],
+[
+"Mobile Threat Catalogue: Tracking via Ultrasonic Beacons (PRI-0)",
+"NIST",
+null,
+"Standard",
+"https://pages.nist.gov/mobile-threat-catalogue/privacy-threats/PRI-0.html"
+],
+[
+"Bat in the Mobile: A Study on Ultrasonic Device Tracking",
+"D. Arp et al., TU Braunschweig report 2016-02",
+2016,
+"Report",
+"https://mlsec.tu-berlin.de/docs/2016-batmobile.pdf"
+],
+[
+"US 12,253,596 B2: Ad hoc positioning of mobile devices using near ultrasound signals (Sonitor)",
+"USPTO",
+2025,
+"Patent",
+"https://patentsgazette.uspto.gov/week11/OG/html/1532-3/US12253596-20250318.html"
+],
+[
+"US 12,111,712: Detect proximity using near-ultrasonic sound waves",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12111712"
+],
+[
+"US 11,316,594: Robust ultrasound communication signal format (DTMF vs OFDM in near-ultrasound)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11316594"
+],
+[
+"US 11,436,311: Secure and usable mobile two-factor authentication (acoustic ranging)",
+"Justia Patents",
+2022,
+"Patent",
+"https://patents.justia.com/patent/11436311"
+],
+[
+"US 11,528,612: Preventing a physical layer relay attack (ultrasonic time of flight)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11528612"
+],
+[
+"US 10,938,833: Multi-factor authentication based on room impulse response",
+"USPTO",
+2021,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10938833"
+],
+[
+"US 10,551,496: Verifying participation in a meeting using sound signals (classroom attendance)",
+"USPTO",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10551496"
+],
+[
+"US 10,690,762: Determining an upper bound on the distance between devices",
+"USPTO",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10690762"
+],
+[
+"US 9,769,607: Determining proximity of computing devices using ultrasonic audio signatures",
+"USPTO",
+2017,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9769607"
+],
+[
+"ggwave: data-over-sound library",
+"G. Gerganov (GitHub)",
+null,
+"Software",
+"https://raw.githubusercontent.com/ggerganov/ggwave/master/README.md"
+],
+[
+"Talking behind your back: ultrasound cross-device tracking study",
+"Bentham's Gaze (UCL)",
+2017,
+"Article",
+"https://www.benthamsgaze.org/?p=1414"
+],
+[
+"Ultrasonic tracking signals in apps (234 Android apps)",
+"The Hacker News",
+2017,
+"Article",
+"https://thehackernews.com/2017/05/ultrasonic-tracking-signals-apps.html"
+],
+[
+"Cross-device tracking",
+"Wikipedia",
+null,
+"Article",
+"https://Www.Wikipedia.org/wiki/Cross-device_tracking"
+],
+[
+"Ultrasonic beacons: a silent threat to your privacy",
+"NordVPN blog",
+null,
+"Article",
+"https://nordvpn.com/?p=35742"
+],
+[
+"Cross-device tracking (course notes)",
+"Coastal Carolina University",
+null,
+"Article",
+"https://ww2.coastal.edu/mmurphy2/materials/privacy/pervasive/cross-device"
+]
+],
+"gaps": [
+[
+"OFDM channel estimate as room fingerprint",
+"DoubleEcho/R-Prox use audible chirps for RIR; attendance systems use BLE/Wi-Fi geofence or a sound code only.",
+"Verify the token with the room's multipath fingerprint from the inaudible OFDM channel estimate (patent claim)."
+],
+[
+"Relay/recording attacks on attendance",
+"Sound-code attendance (patent 10,551,496) and QR can be relayed.",
+"Measure false-accept rate for relay and replay."
+],
+[
+"Phone diversity",
+"Near-ultrasound response varies widely across phones (Getreuer et al.).",
+"Test across 20+ Indian phone models."
+],
+[
+"Classroom acoustics",
+"RIR copresence studied in offices/homes, not large lecture halls with 100+ students.",
+"Characterise lecture halls at KL University."
+],
+[
+"Privacy-respecting design",
+"Ultrasonic beacons have a tracking reputation (SilverPush).",
+"Opt-in, on-device verification, no tracking."
+]
+],
+"trends": [
+[
+"Near-ultrasonic communication on phones",
+"Google Nearby, Tabak et al. (2018–2021).",
+"Base PHY."
+],
+[
+"Acoustic copresence",
+"DoubleEcho, Proximity-Echo (2018–2021).",
+"Security baseline."
+],
+[
+"Inaudible high-rate OFDM",
+"BatComm, UltraComm (2020–2023).",
+"OFDM design ideas."
+],
+[
+"Ultrasonic privacy concerns",
+"EuroS&P 2017, PoPETs 2017, NIST MTC.",
+"Ethics/privacy section."
+],
+[
+"Smart attendance",
+"BLE/Wi-Fi geofence apps (2016+).",
+"Comparison table."
+]
+]
+}
