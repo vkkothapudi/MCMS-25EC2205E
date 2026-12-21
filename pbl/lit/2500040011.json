@@ -1,0 +1,648 @@
+{
+"reg": "2500040011",
+"project": "RDS-Wake: disaster-alert FM receiver",
+"updated": "2026-12-21",
+"refs": [
+[
+"Low-Power RF Wake-Up Receivers: Analysis, Tradeoffs, and Design (invited)",
+"P. P. Mercier, B. H. Calhoun, P.-H. P. Wang et al., IEEE Open Journal of the Solid-State Circuits Society",
+2022,
+"Journal",
+"https://bioee.ucsd.edu/papers/Low-Power%20RF%20Wake-Up%20Receivers-%20Analysis,%20Tradeoffs,%20and%20Design%20-%20Bowers%20(OJSSC,%202022).pdf"
+],
+[
+"A Near-Zero-Power Wake-Up Receiver Achieving −69-dBm Sensitivity",
+"H. Jiang, P.-H. P. Wang, L. Gao et al. (UC San Diego), IEEE Journal of Solid-State Circuits",
+2018,
+"Journal",
+"https://bioee.ucsd.edu/papers/A%20Near-Zero-Power%20Wake-Up%20Receiver%20Achieving%20-69-dBm%20Sensitivity%20-%20Hall%20(JSSC,%202018).pdf"
+],
+[
+"A 22.3-nW, 4.55 cm² Temperature-Robust Wake-Up Receiver Achieving a Sensitivity of −69.5 dBm at 9 GHz",
+"H. Jiang et al., D. A. Hall, P. P. Mercier, IEEE Journal of Solid-State Circuits, vol. 55, no. 6",
+2020,
+"Journal",
+"https://bioee.ucsd.edu/papers/A%2022.3-nW,%204.55%20cm2%20Temperature-Robust%20Wake-Up%20Receiver%20Achieving%20a%20Sensitivity%20of%20%E2%88%9269.5%20dBm%20at%209%20GHz%20-%20Mercier%20(JSSC,%202020).pdf"
+],
+[
+"Ultra Low Power Wake-Up Radios: A Hardware and Networking Survey",
+"R. Piyare, A. L. Murphy, C. Kiraly, P. Tosato, D. Brunelli, IEEE Communications Surveys & Tutorials",
+2017,
+"Journal",
+"https://iris.unitn.it/bitstream/11572/178985/5/2017-IEEE%20COMST-%20Rajeev.pdf"
+],
+[
+"Ultralow-Power Receivers: Overcoming Battery Limitations to Facilitate Self-Powered Operation",
+"University of Michigan WICS group, IEEE Solid-State Circuits Magazine (Summer)",
+2021,
+"Article",
+"https://wics.engin.umich.edu/wp-content/uploads/sites/35/2021/09/Ultralow-Power-Receivers_-Overcoming-Battery-Limitations-to-Facilitate-Self-Powered-Operation.pdf"
+],
+[
+"Wake-up radio receiver based power minimization techniques for wireless sensor networks: A review",
+"University College Cork (peer-reviewed journal article)",
+null,
+"Journal",
+"https://research.ucc.ie/en/publications/wake-up-radio-receiver-based-power-minimization-techniques-for-wi/"
+],
+[
+"A Study on the Synchronous Signal Detection and Error Correction in Radio Data System",
+"Journal of the Korean Institute of Telematics and Electronics A, vol. 29A, no. 8, pp. 1–9",
+1992,
+"Journal",
+"https://koreascience.kr/article/JAKO199211920701160.pub"
+],
+[
+"A 4.5 nW Wake-Up Radio with −69 dBm Sensitivity",
+"H. Jiang, P.-H. P. Wang, L. Gao, P. Sen, Y.-H. Kim, G. M. Rebeiz, D. A. Hall, P. P. Mercier, IEEE ISSCC, session 24.5",
+2017,
+"Conference",
+"https://bioee.ucsd.edu/papers/A%204.5nW%20Wake-Up%20Radio%20with%20-69dBm%20Sensitivity%20-%20Mercier%20(ISSCC,%202017).pdf"
+],
+[
+"A 0.42 nW 434 MHz −79.1 dBm Wake-Up Receiver with a Time-Domain Integrator",
+"IEEE ISSCC, session 28.1 (11-bit OOK wake-up code with on-chip correlator)",
+2019,
+"Conference",
+"https://global-uploads.webflow.com/5e10d18b946b125bbbb06e55/614a509d630a3f65eae109dc_WiLO_Networks-Executive_Summary.pdf"
+],
+[
+"A 400 MHz 4.5 nW −63.8 dBm Sensitivity Wake-up Receiver Employing an Active Pseudo-Balun Envelope Detector",
+"P.-H. P. Wang, H. Jiang, L. Gao et al., ESSCIRC (slides)",
+2017,
+"Conference",
+"https://bioee.ucsd.edu/papers/A%20400%20MHz%204.5%20nW%20-63.8%20dBm%20Sensitivity%20Wake-up%20Receiver%20Employing%20an%20Active%20Pseudo-Balun%20Envelope%20Detector%20-%20Hall%20(ESSCIRC,%202017)%20-%20Slides.pdf"
+],
+[
+"A 5 nW Wake-Up Receiver With Better Than −63 dBm Sensitivity via an Active Pseudo-Differential Envelope Detector",
+"P. P. Mercier, P.-H. P. Wang, H. Jiang et al., UC San Diego (DTIC)",
+null,
+"Conference",
+"https://apps.dtic.mil/sti/pdfs/AD1052575.pdf"
+],
+[
+"An 8.3 nW −72 dBm Event Driven IoE Wake up Receiver RF Front End",
+"J. Moody, P. Bassirian, A. Roy et al., B. Calhoun, S. M. Bowers, European Microwave Integrated Circuits Conference (EuMIC)",
+2017,
+"Conference",
+"https://www.eumwa.org/knowledge-center/EUMW2017/EUMIC17/MI170331.PDF"
+],
+[
+"Nanowatt wake-up receivers: exploring power and sensitivity trade-offs",
+"IEEE International Microwave Symposium (IMS) workshop talk",
+2018,
+"Conference",
+"https://2018.ims-ieee.org/paper_abstract/610"
+],
+[
+"Building Resilient Telecommunications Infrastructure for Cyclone Disaster Management: Lessons from Cyclone Biparjoy",
+"S. Gautam (Department of Telecommunications, India), ITU Kaleidoscope Academic Conference",
+2024,
+"Conference",
+"https://www.itu.int/net/epub/TSB/2024-Kaleidoscope-Academic-Conference-Proceedings/files/basic-html/page293.html"
+],
+[
+"Communicating Life-Saving Information in Emergencies: Implementation of Multi-Hazard Early Warning System in India",
+"C-DOT, EGU General Assembly 2024, EGU24-16207",
+2024,
+"Conference",
+"https://meetingorganizer.copernicus.org/EGU24/EGU24-16207.html"
+],
+[
+"A Study on Application of Emergency Warning Broadcasting System by Analogue Radio for Overseas Expansion",
+"M. Kamei (NHK), ITE Technical Report vol. 41, no. 18",
+2017,
+"Conference",
+"https://www.jstage.jst.go.jp/article/itetr/41.18/0/41.18_29/_article/-char/en"
+],
+[
+"RDS on software-defined radio: FM transmitter and receiver in GNU Radio with a USRP, following the ANATEL RDS specification (paper in Portuguese)",
+"Brazilian Telecommunications Symposium (SBrT)",
+null,
+"Conference",
+"https://biblioteca.sbrt.org.br/articlefile/573.pdf"
+],
+[
+"A Schottky-Diode-Based Wake-Up Receiver for IoT Applications",
+"M. Elhebeary, S. Hanna, S. Pamarti, D. Cabric, C.-K. K. Yang, arXiv:2106.00140",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2106.00140v1.pdf"
+],
+[
+"PhD dissertation on near-zero-power event-driven wake-up receivers (correlator, comparator and oscillator design)",
+"Haowei Jiang, University of California San Diego (advisers P. P. Mercier, G. M. Rebeiz)",
+2019,
+"Thesis",
+"https://escholarship.org/content/qt6m01s3vf/qt6m01s3vf.pdf"
+],
+[
+"RDS: The Radio Data System",
+"D. Kopitz and B. Marks, Artech House (ISBN 0-89006-744-9)",
+1998,
+"Book",
+"https://www.worldradiohistory.com/BOOKSHELF-ARH/Technology/Technology-Radio/RDS-%20The-Radio-Data-System-Kopitz-Marks-1999.pdf"
+],
+[
+"Emergency Alert and Warning Systems: Current Knowledge and Future Research Directions",
+"National Academies of Sciences, Engineering, and Medicine (book/report)",
+2018,
+"Book",
+"https://www.nationalacademies.org/read/24935/chapter/8"
+],
+[
+"Broadcast and New Media, ch. 4-4: Emergency Warning Broadcast",
+"S. Namba, Engineering and Technology History Wiki (Japan)",
+null,
+"Book",
+"https://ethw.org/w/images/1/1b/-8-_BROADCAST_AND_NEW_MEDIA_English.pdf"
+],
+[
+"IEC 62106 ed. 2.0: Specification of the Radio Data System (RDS) for VHF/FM sound broadcasting (clause 6.2.7: coding of Emergency Warning Systems)",
+"International Electrotechnical Commission (preview)",
+2009,
+"Standard",
+"https://webstore.iec.ch/p-preview/info_iec62106%7Bed2.0%7Den.pdf"
+],
+[
+"IEC 62106-2: RDS, Part 2: Message format, coding and definitions of RDS features",
+"International Electrotechnical Commission (preview)",
+2021,
+"Standard",
+"https://www.vde-verlag.de/iec-normen/preview-pdf/info_iec62106-2{ed2.0}en.pdf"
+],
+[
+"IEC 62106-3: RDS, Part 3: Usage and registration of Open Data Applications (ODAs), incl. RDS2 data-streams",
+"International Electrotechnical Commission",
+2018,
+"Standard",
+"https://standards.iteh.ai/catalog/standards/iec/f17956a2-bcc0-47c0-b959-3e5a59413b85/iec-62106-2015"
+],
+[
+"IEC 62106-6: RDS, Part 6: Compilation of technical specifications for Open Data Applications in the public domain",
+"International Electrotechnical Commission (preview)",
+2023,
+"Standard",
+"https://www.vde-verlag.de/iec-normen/preview-pdf/info_iec62106-6{ed2.0}en.pdf"
+],
+[
+"Recommendation ITU-R BT.1774-3: Use of satellite and terrestrial broadcast infrastructures for public warning, disaster mitigation and relief",
+"ITU-R",
+2025,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1774-3-202504-I!!PDF-E.pdf"
+],
+[
+"Recommendation ITU-R BO.1774-2: Public warning systems for broadcasting (EWS for analogue and digital broadcasting)",
+"ITU-R",
+2015,
+"Standard",
+"https://itu.int/dms_pubrec/itu-r/rec/bo/R-REC-BO.1774-2-201510-I!!TOC-HTM-E.htm"
+],
+[
+"Recommendation ITU-R BT.1774-0 (first edition): EWS over analogue broadcasting, automatic activation of receivers",
+"ITU-R",
+2006,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1774-0-200607-S!!PDF-E.pdf"
+],
+[
+"ETSI TS 104 089 V1.1.1: Digital Audio Broadcasting (DAB); Emergency Warning System (EWS); Definition and rules of behaviour",
+"ETSI",
+2024,
+"Standard",
+"https://www.etsi.org/deliver/etsi_TS/104000_104099/104089/01.01.01_60/ts_104089v010101p.pdf"
+],
+[
+"Turning digital networks into lifelines: Early warnings for saving lives (cell broadcast, satellite direct-to-device, 5G broadcast, CAP)",
+"ITU-D",
+2026,
+"Report",
+"https://www.itu.int/dms_pub/itu-d/opb/gen/D-GEN-DIGITAL-2026-TOC-HTM-E.htm"
+],
+[
+"India's SACHET Public Warning System: A Case Study in Mobile Alerting",
+"GSMA Mobile for Humanitarian Innovation",
+2025,
+"Report",
+"https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2025/05/Indias-SACHET-Public-Warning-System.pdf"
+],
+[
+"Cell Broadcast for Early Warning Systems: A review of the technology and how to implement it",
+"O. Parsons and Z. Hamilton, GSMA",
+2023,
+"Report",
+"https://www.gsma.com/mobilefordevelopment/wp-content/uploads/2023/11/Cell-Broadcast_R.pdf"
+],
+[
+"Public Warning Systems, 2019 update",
+"EENA (European Emergency Number Association)",
+2019,
+"Report",
+"https://eena.org/wp-content/uploads/2019/10/2019_09_25_PWS_Document_FINAL_Compressed.pdf"
+],
+[
+"Strengthening India's Disaster Preparedness with Technology: A Case for Effective Early Warning Systems",
+"S. Wadhawan, Council on Energy, Environment and Water (CEEW)",
+2023,
+"Report",
+"https://www.ceew.in/node/3248"
+],
+[
+"Workshop on Common Alerting Protocol (CAP) and SACHET System, report",
+"National Institute of Disaster Management, Govt. of India",
+2025,
+"Report",
+"https://nidm.gov.in/PDF/TrgReports/2025/February/Report_07February2025pk.pdf"
+],
+[
+"Accessible Common Alerting Protocol Radio Data System Demonstration: Gulf Coast States",
+"U.S. DHS Science and Technology Directorate, First Responders Group",
+null,
+"Report",
+"https://dhs.gov/publication/accessible-common-alerting-protocol-radio-data-system-demonstration-gulf-coast-states"
+],
+[
+"Research brief: FM Radio and RBDS-Based Emergency Alerting",
+"Wireless RERC, Georgia Institute of Technology",
+2018,
+"Report",
+"https://wirelessrerc.gatech.edu/sites/default/files/research_brief_-_2018_fm_radio_and_rbds-based_emergency_alerting_final_pdf.pdf"
+],
+[
+"Research brief: FM Radio and RBDS-Based Emergency Alerting: Possibilities and Potholes",
+"Wireless RERC, Georgia Institute of Technology",
+2013,
+"Report",
+"https://wirelessrercarchive.gatech.edu/sites/default/files/content/newroom/RESEARCH%20BRIEF%20-%20FM%20radio%20and%20RDS%20FINAL.docx"
+],
+[
+"Save Lives, Withstand Catastrophe, and Stimulate the Marketplace: FM chip activation and RBDS alerting (paper brief)",
+"Wireless RERC, Georgia Institute of Technology",
+null,
+"Report",
+"https://wirelessrerc.gatech.edu/sites/default/files/fm_chip_research_brief_2-pager_save_lives_withstand_catastrophe_and_stimulate_the_marketplace_final_pdf.pdf"
+],
+[
+"ALERT FM/RDS Emergency Alert System (Annex 5G of the ITU-R disaster-broadcasting handbook material)",
+"ITU-R",
+null,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/oth/0a/07/R0A070000370015MSWE.docx"
+],
+[
+"Digital Radio Mondiale: Emergency Warning Functionality (Annex 5A)",
+"ITU-R",
+null,
+"Report",
+"https://www.itu.int/dms_pub/itu-r/oth/0a/07/R0A070000370009MSWE.docx"
+],
+[
+"Emergency Warning Broadcast System (EWBS): remote activation of AM/FM radio and ISDB-T receivers",
+"NHK Engineering Administration Dept., ITU-R SG6 / EBU workshop",
+2023,
+"Report",
+"https://itu.int/en/ITU-R/study-groups/workshops/sg6-itu-ebu-btc-2023/Documents/Emergency%20Warning%20Broadcast%20System%20-%20EWBS.pdf"
+],
+[
+"Emergency Warning Broadcasting System (EWBS) and its implementation in the ABU region",
+"K. Shogen, NHK Science and Technical Research Laboratories, ITU workshop",
+2006,
+"Report",
+"https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Documents/Thailand_2006/final1/Session%209/SESSION%209%20%5BNHK%5D%20Dr%20Kazuyoshi%20SHOGEN.pdf"
+],
+[
+"DRM Digital Radio Social Benefits: Emergency Warning Functionality (EWF)",
+"A. Zink and R. Obreja, DRM Consortium, ITU-R SG6 workshop",
+2023,
+"Report",
+"https://itu.int/en/ITU-R/study-groups/workshops/sg6-itu-ebu-btc-2023/PublishingImages/Pages/Presentations-9-March-2023/03-%20DRM%20Digital%20Radio%20Social%20Emergency%20Warning%20Functionality%20(EWF).pdf"
+],
+[
+"EWF: Emergency Warning Functionality for Digital Radio DRM and DAB(+)",
+"A. Zink, Fraunhofer IIS, ITU Global Forum on Emergency Telecommunications",
+2016,
+"Report",
+"https://www.itu.int/en/ITU-D/Emergency-Telecommunications/Documents/2016/GET/D3S2/D3S1-GET2016-zink.pdf"
+],
+[
+"DAB+ emergency broadcasting and warnings (factsheet)",
+"WorldDAB",
+2021,
+"Report",
+"https://www.worlddab.org/public_document/file/1451/DAB__Emergency_warning_factsheet.pdf"
+],
+[
+"DAB EWF: Emergency Warning & Alert Functionality",
+"B. Linz, Fraunhofer IIS, WorldDMB workshop at iTVF Istanbul",
+2014,
+"Report",
+"https://www.worlddab.org/files/document/file/3128/07_WorldDMB_iTVF_2014_Bernd_Linz_Fraunhofer.pdf"
+],
+[
+"Emergency Warning Functionality for Digital Radio (product sheet)",
+"Fraunhofer IIS",
+null,
+"Whitepaper",
+"https://www.iis.fraunhofer.DE/content/dam/iis/de/doc/ame/FraunhoferIIS_Product-Sheet_EWF.pdf"
+],
+[
+"Fraunhofer IIS presents first integration of EWS/ASA (Automatic Safety Alert) wake-from-standby into DAB+ head-end and receivers",
+"Fraunhofer IIS press release",
+2024,
+"Article",
+"https://www.iis.fraunhofer.de/en/pr/2024/20241113_new_emergency_warning_feature_dab.html"
+],
+[
+"C-DOT CAP Integrated Alert System (brochure: SMS, cell broadcast, TV, radio, coastal sirens, satellite)",
+"Centre for Development of Telematics (C-DOT)",
+null,
+"Whitepaper",
+"https://cdot.in/cdotweb/assets/docs/products/dms/cap.pdf"
+],
+[
+"NDMA operationalises SACHET; Cell Broadcast being implemented in addition to SMS",
+"Press Information Bureau, Ministry of Communications",
+2025,
+"Report",
+"https://pib.gov.in/PressReleasePage.aspx?PRID=2140843"
+],
+[
+"Cyclone Arnab: intra-circle roaming across affected districts of Andhra Pradesh; network availability by district",
+"Press Information Bureau, Ministry of Communications",
+2026,
+"Report",
+"https://pib.gov.in/PressReleasePage.aspx?PRID=2330702"
+],
+[
+"DoT preparedness for Cyclone Montha: 24×7 control room, ICR and Cell Broadcast testing (SOP-2020)",
+"Press Information Bureau, Ministry of Communications",
+2025,
+"Report",
+"https://pib.gov.in/PressReleasePage.aspx?PRID=2183556"
+],
+[
+"Si4734/35 Broadcast AM/FM/SW/LW Radio Receiver (RDS on Si4735), data short",
+"Skyworks Solutions (formerly Silicon Labs)",
+null,
+"Datasheet",
+"https://www.skyworksinc.com/-/media/skyworks/sL/documents/public/data-shorts/si4734-35-short.pdf"
+],
+[
+"Si4730/31/34/35-D60 Broadcast AM/FM/SW/LW Radio Receiver, full datasheet",
+"Silicon Laboratories",
+2013,
+"Datasheet",
+"https://cdn.sparkfun.com/assets/a/d/3/5/b/AMFM_Si4730-31-34-35-D60.pdf"
+],
+[
+"Si4704/05-D50 FM/RDS/RBDS Receiver",
+"Skyworks Solutions",
+null,
+"Datasheet",
+"https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4704-05-D50.pdf"
+],
+[
+"Si4703-B16 Broadcast FM Radio Tuner for Portable Applications (RDS/RBDS processor)",
+"Silicon Laboratories",
+2007,
+"Datasheet",
+"https://datasheet.sic-components.com/Si4703-B16.pdf"
+],
+[
+"AN243: Using RDS/RBDS with the Si4701/03",
+"Silicon Laboratories",
+2007,
+"Datasheet",
+"https://docs.rs/crate/rds-rs/latest/source/docs/AN243.pdf"
+],
+[
+"AN332: Si47xx Programming Guide (commands and properties for the FM/RDS receivers)",
+"Skyworks Solutions",
+null,
+"Datasheet",
+"https://www.skyworksinc.com/-/media/skyworks/sL/documents/public/application-notes/aN332.pdf"
+],
+[
+"RDA5807M Single-Chip Broadcast FM Radio Tuner (RDS/RBDS, 50–115 MHz)",
+"RDA Microelectronics",
+2011,
+"Datasheet",
+"https://www.radiolocman.com/datasheet/pdf.html?di=173681"
+],
+[
+"RDA5807MP Single-Chip Broadcast FM Radio Tuner",
+"RDA Microelectronics (LCSC copy)",
+2015,
+"Datasheet",
+"https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1806121226_RDA-Microelectronics-RDA5807MP_C167245.pdf"
+],
+[
+"Grove I2C FM Receiver module (RDA5807M, RDS/RBDS), product datasheet",
+"Seeed Studio",
+2026,
+"Datasheet",
+"https://files.seeedstudio.com/Bazaar/product_pdf/107020006.pdf"
+],
+[
+"ALERT FM receivers and Remote Siren Control Unit (FM-RDS GSSNet data channel)",
+"Global Security Systems (product page)",
+null,
+"Datasheet",
+"https://www.alertfm.com/product"
+],
+[
+"EP0942402: System and signalling apparatus for broadcasting an emergency warning (RDS-compatible format)",
+"European Patent Office",
+null,
+"Patent",
+"https://data.epo.org/publication-server/rest/v1.2/patents/EP0942402NWA2/document.pdf"
+],
+[
+"US 11,070,966: Public warning system notifications in a mobile device using alternative wireless technologies (RDS PTY 31 tune-to-emergency)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11070966"
+],
+[
+"US 10,804,946: Low power wake-up receiver",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10804946"
+],
+[
+"US 8,649,469: Signal reception (RDS block synchronisation probability vs time and SNR)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8649469"
+],
+[
+"US 8,296,629: RDS compatible receiver and RDS data receiving method (false offset-word lock)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8296629"
+],
+[
+"US 7,907,680: Tolerable synchronization circuit of RDS receiver",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7907680"
+],
+[
+"US 8,498,349 B2: Demodulation and decoding for FM receivers with RDS or RBDS",
+"Google Patents",
+null,
+"Patent",
+"https://patents.google.com/patent/US8498349B2"
+],
+[
+"US 8,126,091: RDS/RBDS decoder with reliable values",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8126091"
+],
+[
+"US 6,195,783: Process and apparatus for synchronizing the block counter in an RDS radio data receiver",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6195783"
+],
+[
+"US 4,956,875: Emergency radio alerting and message transmitting system directable to selected classes and numbers of receivers",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4956875"
+],
+[
+"gr-rds: GNU Radio FM RDS/TMC transceiver (rds_rx.grc example flowgraph)",
+"B. Bloessl et al., GitHub",
+null,
+"Software",
+"https://github.com/bastibl/gr-rds"
+],
+[
+"rdsdemod: capture FM RDS from RTL-SDR with GNU Radio and export groups for RDS Spy",
+"GitHub (es5nhc)",
+null,
+"Software",
+"https://github.com/es5nhc/rdsdemod"
+],
+[
+"FM receiver application with RDS and spectrum scanning (GNU Radio, Google Summer of Code)",
+"GSoC 2025 project page",
+2025,
+"Software",
+"https://studhamza.github.io/hamza-folio/projects/gsoc_2025"
+],
+[
+"Alert FM uses RBDS to deliver messages (county emergency-manager user report)",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/tech-and-gear/alert-fm-uses-rbds-to-deliver-messages"
+],
+[
+"RDS can help earthquake warnings (ShakeAlert over RDS; ~585 partner FM stations)",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/news-and-business/rds-can-help-earthquake-warnings"
+],
+[
+"Applied Technology: GSS Alert FM (countywide delivery in under 60 s)",
+"M. Straeb, Radio World",
+2010,
+"Article",
+"https://www.radioworld.com/?p=62549"
+],
+[
+"Indonesia's RRI implements DRM Emergency Warning Functionality on its DRM FM transmitters",
+"Radio World",
+null,
+"Article",
+"https://www.radioworld.com/?p=107587"
+]
+],
+"gaps": [
+[
+"Region-coded RDS alerting for India",
+"No RDS emergency-data service was found for India; SACHET reaches people by SMS, cell broadcast, TV, radio audio and sirens.",
+"Define a district/taluk code inside an RDS ODA or EWS group and show that only the addressed area wakes."
+],
+[
+"Always-listening receiver for 57 kHz BPSK",
+"The nanowatt wake-up receivers in this list listen for OOK codes in ISM bands, not for an RDS subcarrier inside a broadcast FM signal.",
+"A duty-cycled front end that wakes on the RDS sync/offset word before turning on full FM demodulation: the patent claim."
+],
+[
+"Duty cycle vs missed-alert probability",
+"No published curve of average current against wake-up delay and missed-alert probability at a given RF level for RDS.",
+"Measure and model this trade-off; it is the core result for the IEEE Transactions on Broadcasting paper."
+],
+[
+"Alert authenticity",
+"RDS has no authentication; anyone with a small FM transmitter could send a fake alert.",
+"Add a short message-authentication code or time code in the RDS payload and measure the extra groups needed."
+],
+[
+"Field data under cyclone conditions",
+"Tower outage data exist (PIB, ITU Kaleidoscope 2024) but there is no measurement of FM/RDS reception during and after a cyclone.",
+"Log RDS block-error rate on local FM stations through a monsoon season with RTL-SDR."
+],
+[
+"Local-language audio on a low-cost receiver",
+"DAB+/DRM EWF carries multilingual text; analog RDS receivers mostly show short English text.",
+"Pre-stored Telugu/Hindi voice prompts indexed by an alert code, played without internet."
+],
+[
+"How many Indian FM stations transmit RDS today?",
+"No public survey was found.",
+"A one-week RTL-SDR scan of 88–108 MHz in Vijayawada/Guntur that logs which stations carry RDS: a short paper on its own."
+]
+],
+"trends": [
+[
+"Common Alerting Protocol (CAP) everywhere",
+"India's SACHET (C-DOT/NDMA) is CAP-based and feeds SMS, cell broadcast, TV and radio.",
+"Take a CAP alert as the input of your RDS encoder so the product plugs into SACHET."
+],
+[
+"Cell broadcast rollout in India",
+"Indigenous cell broadcast being added to SMS for very short lead-time hazards (2025–26).",
+"Position RDS-Wake as the fallback when towers lose power, not as a competitor."
+],
+[
+"Wake-from-standby on digital radio",
+"ETSI TS 104 089 (2024) and EWS/ASA in DAB+; DRM EWF re-tunes and switches on receivers.",
+"Borrow the alert-signalling rules and area coding for your analog RDS design."
+],
+[
+"Nanowatt wake-up receivers with correlators",
+"4.5 nW at −69 dBm (JSSC 2018) and 0.42 nW with a time-domain integrator (ISSCC 2019).",
+"Use their power-vs-sensitivity figures of merit to benchmark your RDS wake-up stage."
+],
+[
+"RDS2 and Open Data Applications",
+"IEC 62106-3/-6 (2018–2023) add extra data streams and public ODAs.",
+"Register or emulate an ODA for the alert so ordinary RDS radios ignore it safely."
+],
+[
+"Satellite direct-to-device and 5G broadcast for alerts",
+"ITU-D 2026 report lists satellite D2D and 5G broadcast as new alert channels.",
+"Mention as future work: same alert code over several bearers."
+],
+[
+"Low-cost RDS receiver ICs",
+"Si4735/Si4703/RDA5807M decode RDS on chip at tens of mA.",
+"Compare chip-based RDS (simple) against your duty-cycled design (low power)."
+]
+]
+}
