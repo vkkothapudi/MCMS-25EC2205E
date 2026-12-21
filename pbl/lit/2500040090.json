@@ -1,0 +1,439 @@
+{
+"reg": "2500040090",
+"project": "AquaLink: underwater modem for aquaculture and harbour security",
+"updated": "2026-12-21",
+"refs": [
+[
+"Underwater wireless sensor networks: a survey, future directions and novel proposals (SALSA stack)",
+"A. S. Ghazy, N. Adam, G. Kaddoum et al., IEEE",
+2026,
+"Journal",
+"https://espace2.etsmtl.ca/33766/1/Kaddoum-G-2026-33766.pdf"
+],
+[
+"Prototype of Hydrochemical Regime Monitoring System for Fish Farms (DO prediction, LoRaWAN)",
+"PMC12846227",
+2026,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12846227/"
+],
+[
+"Underwater acoustic communications (review)",
+"Z. Li et al., Nature Reviews Electrical Engineering",
+2025,
+"Journal",
+"https://arl.nus.edu.sg/wp-content/uploads/2025/03/Underwater-acoustic-communications.pdf"
+],
+[
+"A Systematic Review on Shallow-Water Internet of Things: Challenges, Architectures, and Emerging Technologies",
+"R. E. Mohamed, A. Far, Y. Rong, S. Azam, Curtin University",
+2025,
+"Journal",
+"https://ddfe.curtin.edu.au/yurong/Overview.pdf"
+],
+[
+"Review of underwater communication technologies: challenges and innovations",
+"Telecommunication Systems (Springer)",
+2025,
+"Journal",
+"https://link.springer.com/10.1007/s11235-025-01279-x"
+],
+[
+"Adaptive Modulation and Coding with Feedback Scheduling for an Underwater Acoustic Link",
+"S. Wu, M. Chitre, P. Anjangi, ARL NUS",
+2025,
+"Journal",
+"https://arl.nus.edu.sg/wp-content/uploads/2025/11/Adaptive-Modulation-and-Coding-with-Feedback.pdf"
+],
+[
+"Acoustic Energy Harvested Wireless Sensing for Aquaculture Monitoring",
+"China Agricultural University, Inventions 10(3):41",
+2025,
+"Journal",
+"https://www.mdpi.com/2411-5134/10/3/41"
+],
+[
+"A Review on Electromagnetic, Acoustic, and New Emerging Technologies for Submarine Communication",
+"Z. Qu, M. Lai, IEEE Access 12:12110–12125",
+2024,
+"Journal",
+"https://doaj.org/article/7ea03e92eda647c69d5641471c7d8b1f"
+],
+[
+"Underwater acoustic channel prediction: a review",
+"Remote Sensing 16(9):1546",
+2024,
+"Journal",
+"https://digitalcommons.mtu.edu/michigantech-p2/753"
+],
+[
+"A Modular Smart Ocean Observatory for Sensors, Underwater Communication and Environmental Surveillance (aquaculture station)",
+"Sensors (PMC11510905)",
+2024,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11510905/"
+],
+[
+"A Survey on Physical Layer Techniques and Challenges in Underwater Communication Systems",
+"Journal of Marine Science and Engineering 11(4):885",
+2023,
+"Journal",
+"https://mdpi.com/2077-1312/11/4/885"
+],
+[
+"Deep reinforcement learning-based adaptive modulation for OFDM underwater acoustic communication system",
+"X. Cui, P. Yan, J. Li, S. Li, J. Liu, EURASIP J. Adv. Signal Process. 2023:1",
+2023,
+"Journal",
+"https://link.springer.com/10.1186/s13634-022-00961-5"
+],
+[
+"Communication for Underwater Sensor Networks: A Comprehensive Summary (extended)",
+"A. Pal et al. (NSF PAR)",
+2023,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10422760"
+],
+[
+"Communication for Underwater Sensor Networks: A Comprehensive Summary",
+"A. Pal, F. Campagnaro, K. Ashraf, M. R. Rahman, A. Ashok, H. Guo, ACM Trans. Sensor Networks 19(1):22",
+2022,
+"Journal",
+"https://www.cse.iitk.ac.in/users/amitangshu/3546827.pdf"
+],
+[
+"Deep Reinforcement Learning-Based Adaptive Modulation for Underwater Acoustic Communication with Outdated CSI",
+"Y. Zhang, J. Zhu, H. Wang, X. Shen, B. Wang, Remote Sensing",
+2022,
+"Journal",
+"https://doaj.org/article/6674b540d2fd469eb4fbcb02b4759722"
+],
+[
+"ahoi: Inexpensive, Low-power Communication and Localization for Underwater Sensor Networks and μAUVs",
+"B.-C. Renner, J. Heitmann, F. Steinmetz, ACM Trans. Sensor Networks 16(2):18 (DOI 10.1145/3376921)",
+2020,
+"Journal",
+"https://tore.tuhh.de/bitstreams/24394579-75c4-4a18-9d2b-c464a753ba49/download"
+],
+[
+"Channel Modeling for Underwater Acoustic Network Simulation (BELLHOP-based)",
+"N. Morozs, W. Gorma, B. Henson, L. Shen, P. Mitchell, Y. Zakharov, IEEE Access 8:136151–136175",
+2020,
+"Journal",
+"https://eprints.whiterose.ac.uk/165430/8/09146662.pdf"
+],
+[
+"Open-source Suites for Underwater Networking: WOSS and DESERT Underwater",
+"P. Casari, C. Tapparello, F. Guerra et al., IEEE Network",
+2014,
+"Journal",
+"https://signet.dei.unipd.it/underwater/media/download/413"
+],
+[
+"Underwater acoustic communication channels: propagation models and statistical characterization",
+"M. Stojanovic and J. Preisig, IEEE Communications Magazine",
+2009,
+"Journal",
+"https://stuff.mit.edu/people/millitsa/resources/pdfs/chmj-print.pdf"
+],
+[
+"A low-cost software-defined acoustic modem with one-way travel-time ranging (MODA)",
+"University of Padova, IEEE Internet of Things Magazine",
+null,
+"Journal",
+"https://research.unipd.it/bitstream/11577/3478368/1/MODA_modem_iotm-6.pdf"
+],
+[
+"Energy-efficient underwater acoustic communication based on Dyna-Q with an adaptive action space",
+"C. Fan, Z. Wang, K. Yang, Michigan Tech",
+null,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10593307"
+],
+[
+"Adaptive Underwater Acoustic Communications with Limited Feedback: An AoI-Aware Hierarchical Bandit Approach",
+"IEEE GLOBECOM 2025 (arXiv:2602.20105)",
+2025,
+"Conference",
+"https://arxiv.org/pdf/2602.20105"
+],
+[
+"Low-cost and low-power acoustic modems: review of recent developments",
+"TUHH / Univ. Padova",
+2023,
+"Conference",
+"https://tore.tuhh.de/bitstreams/82a1a80b-e546-4ae9-ac74-d75be2eeb094/download"
+],
+[
+"Overview of low-cost underwater acoustic modems and applications",
+"SIGNET, University of Padova",
+2023,
+"Conference",
+"https://signet.dei.unipd.it/wp-content/uploads/2023/11/low-cost.pdf"
+],
+[
+"Software Defined Underwater Communications: an Experimental Platform for Research (DESERT + low-cost SDM)",
+"R. Francescon, F. Campagnaro, F. Favaro, F. Guerra, M. Zorzi, IEEE/MTS OCEANS",
+2023,
+"Conference",
+"https://research.unipd.it/retrieve/3defa009-9890-4d92-8dea-f3d4ac60a512/Oceans2023_SDM_paper%20%281%29.pdf"
+],
+[
+"Adaptive Switching for Multimodal Underwater Acoustic Communications Based on Reinforcement Learning",
+"C. Fan and Z. Wang, ACM WUWNet '21",
+2021,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10314505"
+],
+[
+"IMPAQT Miniaturized Underwater Acoustic Telemetry Platform: Transmitter Node System Design (aquaculture)",
+"H. Jafarzadeh, M. Belcastro, B. O'Flynn, SENSORCOMM",
+2020,
+"Conference",
+"https://cora.ucc.ie/server/api/core/bitstreams/d95e3754-f660-49a6-b990-4e74ba1efd7b/content"
+],
+[
+"Resilience against Shipping Noise and Interference of the AHOI Acoustic Underwater Modem",
+"F. Steinmetz and C. Renner, FGSN '19",
+2019,
+"Conference",
+"https://tore.tuhh.de/bitstreams/3a233b9e-36ff-4cab-a32c-d7b571049a78/download"
+],
+[
+"SEANet: software-defined platform for the Internet of Underwater Things",
+"NSF SEANet project",
+2018,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10084222"
+],
+[
+"UnetStack: an Agent-based Software Stack and Simulator for Underwater Networks",
+"M. Chitre et al., IEEE OCEANS",
+2014,
+"Conference",
+"https://arl.nus.edu.sg/wp-content/publications/Oceans14unetstack.pdf"
+],
+[
+"The UNET-2 modem – An extensible tool for underwater networking research",
+"M. Chitre, I. Topor, T.-B. Koay, IEEE OCEANS",
+2012,
+"Conference",
+"https://arl.nus.edu.sg/wp-content/publications/Chitre2012ys.pdf"
+],
+[
+"Statistical modeling of a shallow water acoustic communication channel",
+"P. Qarabaqi and M. Stojanovic, UAM conference",
+2009,
+"Conference",
+"https://www.mit.edu/~millitsa/resources/pdfs/nafplio.pdf"
+],
+[
+"µNet: open-source, open-architecture testbed for mobile underwater acoustic networks",
+"NSF-funded (ACM WUWNet)",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10324638"
+],
+[
+"Integrating a software-defined acoustic modem (UnetStack) with a commercial AUV (Iver3, MOOS-IvP)",
+"Univ. Alabama / Georgia Tech",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10391108"
+],
+[
+"Next Generation IMPAQT Miniaturized Underwater Transmitter System Design (acoustic + underwater LoRa)",
+"Tyndall / UCC",
+null,
+"Conference",
+"https://cora.ucc.ie/bitstreams/d7ec9130-2e34-4276-88ea-11ec4464e200/download"
+],
+[
+"Underwater Acoustic Channel Library (open field-measured channels)",
+"Z. Li, M. Chitre, D. A. Cuji, J. Preisig, A. C. Singer, M. Stojanovic, P. van Walree, arXiv:2609.03207",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2609.03207"
+],
+[
+"A Quasi-deterministic Channel Model for Underwater Acoustic Communication Systems",
+"Y. Yang, Y. Ma, H. Chang, C.-X. Wang, arXiv:2501.04238",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2501.04238"
+],
+[
+"Design and Evaluation of SEANet: a Software-defined Networking Platform for the Internet of Underwater Things",
+"arXiv:2403.01009",
+2024,
+"Preprint",
+"https://arxiv.org/html/2403.01009v1"
+],
+[
+"A Robust UWOC-assisted Multi-hop Topology for Underwater Sensor Network Nodes",
+"arXiv:2403.19180",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2403.19180"
+],
+[
+"Underwater and Air-Water Wireless Communication: State-of-the-art, Channel Characteristics, Security, and Open Problems",
+"W. Aman, S. Al-Kuwari et al., arXiv:2203.02667",
+2022,
+"Preprint",
+"https://arxiv.org/abs/2203.02667v2"
+],
+[
+"Flexible water quality monitoring system for pond aquaculture (pH, temperature, DO)",
+"EasyChair preprint",
+null,
+"Preprint",
+"https://easychair.org/publications/preprint/NTJJ/open"
+],
+[
+"A low-cost modular underwater acoustic communication system (MS thesis, open-source)",
+"C. Xia, MIT Media Lab (advisor J. Paradiso)",
+2020,
+"Thesis",
+"https://dspace.mit.edu/entities/publication/dc0c642c-d0d6-45b7-b4b6-3397fc14ee30"
+],
+[
+"Characterization and network consequences of low spreading loss in underwater acoustic networks (PhD)",
+"J. W. Partan, UMass Amherst",
+2013,
+"Thesis",
+"https://web.cs.umass.edu/publication/docs/2013/UM-CS-PhD-2013-007.pdf"
+],
+[
+"Reinforcement-learning-based adaptive underwater acoustic communication (PhD dissertation)",
+"C. Fan, Michigan Technological University",
+null,
+"Thesis",
+"https://digitalcommons.mtu.edu/etdr/1687"
+],
+[
+"Micromodem-2 User's Guide (latest)",
+"WHOI Acoustic Communications Group",
+2026,
+"Datasheet",
+"https://acomms.whoi.edu/wp-content/uploads/sites/20/2026/04/Micromodem2-Users-Guide.pdf"
+],
+[
+"Modem M64: 64 bps half-duplex acoustic modem datasheet",
+"Water Linked / Blue Robotics",
+2019,
+"Datasheet",
+"https://bluerobotics.com/wp-content/uploads/2019/02/W-MK-19009-1_Modem-M64_Datasheet.pdf"
+],
+[
+"Micromodem-2 User's Guide",
+"WHOI Acoustic Communications Group",
+2018,
+"Datasheet",
+"https://acomms.whoi.edu/wp-content/uploads/sites/20/2018/01/Micromodem2-Users-Guide-2018-01-10-v1-1.pdf"
+],
+[
+"Micro-Modem Software Interface Guide v3.24",
+"WHOI",
+2014,
+"Datasheet",
+"https://acomms.whoi.edu/wp-content/uploads/sites/20/2014/09/401040-SIG-Micromodem-Software-Interface-Guide.pdf"
+],
+[
+"WHOI Micromodem overview (Blackfin DSP acoustic modem)",
+"Woods Hole Oceanographic Institution",
+null,
+"Datasheet",
+"https://acomms.whoi.edu/micro-modem"
+],
+[
+"WHOI Micromodem transducers, arrays and towfish (25/28 kHz ring transducers)",
+"WHOI",
+null,
+"Datasheet",
+"https://acomms.whoi.edu/micro-modem/transducers-arrays-and-towfish"
+],
+[
+"US 12,302,871: Robotic aquaculture system and methods",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12302871"
+],
+[
+"UnetStack: the Underwater Network Stack (runs on Subnero modems)",
+"Subnero",
+null,
+"Software",
+"https://subnero1.github.io/products/unet"
+],
+[
+"UNET: the underwater networks project (UnetStack community edition + Unet audio SDM)",
+"ARL, National University of Singapore",
+null,
+"Software",
+"https://arl.nus.edu.sg/research-posts/unet-the-underwater-networks-project"
+],
+[
+"A New Wave of Underwater Comms Is Coming: low-cost Raspberry Pi acoustic modem",
+"IEEE Spectrum",
+null,
+"Article",
+"https://spectrum.ieee.org/amp/underwater-communication-2669001230"
+]
+],
+"gaps": [
+[
+"Aquaculture ponds as a channel",
+"Most low-cost modem papers test lakes, harbours or tanks; aerator noise in shrimp ponds is not characterised.",
+"Measure multipath and noise in AP shrimp ponds with aerators on/off — a first dataset."
+],
+[
+"Probe-then-choose adaptation",
+"RL/DRL adaptive modulation papers are mostly simulations needing feedback channels.",
+"A short probe before each burst picks BPSK/QPSK — simple, low-power, patentable."
+],
+[
+"Cost",
+"WHOI/commercial modems cost >US$10,000; ahoi/MODA lower but not in India.",
+"A ₹5,000-class buoy modem using piezo discs + audio codec."
+],
+[
+"Energy per bit",
+"Few low-cost modems report J/bit vs range in very shallow water.",
+"Report energy per delivered bit vs range."
+],
+[
+"Indian deployments",
+"No published low-cost acoustic link from Indian aquaculture found.",
+"Partner with local farms; publish in OCEANS / JOE."
+]
+],
+"trends": [
+[
+"Low-cost open modems",
+"ahoi (2020), MODA, Padova SDM (2023), MIT open design.",
+"Reuse hardware ideas; compare."
+],
+[
+"Learning-based adaptive modulation",
+"DRL/bandit AM (2021–2025).",
+"Baseline for your probe method."
+],
+[
+"Software-defined underwater networks",
+"UnetStack, DESERT, SEANet (2012–2024).",
+"Simulate before field tests."
+],
+[
+"Smart aquaculture IoT",
+"DO prediction, acoustic energy harvesting (2024–2026).",
+"Application pull for the product."
+],
+[
+"Surveys",
+"Nature Reviews EE (2025), shallow-water IoT review (2025).",
+"Start your literature review here."
+]
+]
+}

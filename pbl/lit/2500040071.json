@@ -1,0 +1,465 @@
+{
+"reg": "2500040071",
+"project": "IQ-Print: radio-fingerprint authentication for meters and drones",
+"updated": "2026-12-21",
+"refs": [
+[
+"Physical Layer-Based Device Fingerprinting for Wireless Security: From Theory to Practice",
+"J. Zhang, F. Ardizzon, M. Piana, G. Shen, S. Tomasin, IEEE Transactions on Information Forensics and Security 20:5296–5325",
+2025,
+"Journal",
+"https://livrepository.liverpool.ac.uk/3192723/"
+],
+[
+"A Survey of Machine Learning-based Physical-Layer Authentication in Wireless Communications",
+"R. Meng, B. Xu, X. Xu, M. Sun, B. Wang, S. Han, S. Lv, P. Zhang, Journal of Network and Computer Applications (arXiv:2411.09906)",
+2024,
+"Journal",
+"https://arxiv.org/html/2411.09906v2"
+],
+[
+"A Comprehensive Survey on Deep Learning-Based LoRa Radio Frequency Fingerprinting Identification",
+"A. Ahmed, B. Quoitin, A. Gros, V. Moeyaert, Sensors 24(13):4411",
+2024,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244599/"
+],
+[
+"UAV identification using transient signals of telemetry radios (CNN + self-organising map)",
+"Sensors (PMC11359342)",
+2024,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC11359342"
+],
+[
+"Physical Layer Security for Authentication, Confidentiality, and Malicious Node Detection: A Paradigm Shift in Securing IoT Networks",
+"E. Illi, M. Qaraqe, S. Althunibat, W. Aman, S. Al-Kuwari, IEEE Communications Surveys & Tutorials (DOI 10.1109/COMST.2023.3327327)",
+2023,
+"Journal",
+"https://ieeexplore.ieee.org/abstract/document/10296091"
+],
+[
+"Towards Scalable and Channel-Robust Radio Frequency Fingerprint Identification for LoRa",
+"G. Shen, J. Zhang, A. Marshall, J. Cavallaro, IEEE Transactions on Information Forensics and Security (arXiv:2107.02867)",
+2022,
+"Journal",
+"https://arxiv.org/pdf/2107.02867.pdf"
+],
+[
+"Towards Length-Versatile and Noise-Robust Radio Frequency Fingerprint Identification",
+"G. Shen, J. Zhang, A. Marshall, M. Valkama, J. Cavallaro (arXiv:2207.03001)",
+2022,
+"Journal",
+"https://export.arxiv.org/pdf/2207.03001"
+],
+[
+"WiSig: A Large-Scale WiFi Signal Dataset for Receiver and Channel Agnostic RF Fingerprinting",
+"S. Hanna, S. Karunaratne, D. Cabric (arXiv:2112.15363)",
+2022,
+"Journal",
+"https://www.arxiv.org/pdf/2112.15363"
+],
+[
+"A novel multi-stage distributed authentication scheme for smart meter communication",
+"M. Hegde, A. Anwar, K. Kotegar, Z. Baig, R. Doss, PeerJ Computer Science",
+2021,
+"Journal",
+"https://peerj.com/articles/cs-643.pdf"
+],
+[
+"Radio Frequency Fingerprint Identification for LoRa Using Deep Learning",
+"G. Shen, J. Zhang, A. Marshall, L. Peng, X. Wang, IEEE Journal on Selected Areas in Communications 39(8):2604–2616 (DOI 10.1109/JSAC.2021.3087250)",
+2021,
+"Journal",
+"https://livrepository.liverpool.ac.uk/3112081/"
+],
+[
+"More is Better: Data Augmentation for Channel-Resilient RF Fingerprinting (accuracy 99% → 56% across channels)",
+"N. Soltani, K. Sankhe, J. Dy, S. Ioannidis, K. Chowdhury, IEEE Communications Magazine",
+2020,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10293169"
+],
+[
+"No Radio Left Behind: Radio Fingerprinting Through Deep Learning of Physical-Layer Hardware Impairments",
+"K. Sankhe, M. Belgiovine, F. Zhou, L. Angioloni, F. Restuccia, S. D'Oro, T. Melodia, S. Ioannidis, K. Chowdhury, IEEE Transactions on Cognitive Communications and Networking",
+2019,
+"Journal",
+"https://genesys-lab.org/papers/08882379.pdf"
+],
+[
+"Location-based key management and kNN meter authentication for AMI using RSS",
+"Energies 9(9):691",
+2016,
+"Journal",
+"https://www.doi.org/10.3390/EN9090691"
+],
+[
+"RFFI for IoT (LoRa, NB-IoT, ZigBee, BLE): physical-layer authentication review",
+"G. Shen, J. Zhang, X. Wang, S. Mao, IEEE journal (NSF PAR)",
+null,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10656988"
+],
+[
+"Device-status-effect-robust RF fingerprint recognition under temperature/load variation",
+"Zhejiang University of Technology et al., AAAI",
+2026,
+"Conference",
+"https://ojs.aaai.org/index.php/AAAI/article/view/37034/40996"
+],
+[
+"Drone RF Signal Detection and Fingerprinting: UAVSig Dataset and Deep Learning Approach",
+"T. Zhao, B. W. Domae, C. Steigerwald, L. B. Paradis, T. Chabuk, D. Cabric, IEEE MILCOM",
+2024,
+"Conference",
+"https://cores.ee.ucla.edu/?p=1465"
+],
+[
+"The Day-After-Tomorrow: On the Performance of Radio Fingerprinting over Time (power cycle halves accuracy)",
+"S. AlHazbi, S. Sciancalepore, G. Oligeri, ACSAC",
+2023,
+"Conference",
+"https://ssciancalepore.win.tue.nl/publications_pdf/2023_Alhazbi_ACSAC.pdf"
+],
+[
+"Radio Frequency Fingerprint Identification for LoRa Using Spectrogram and CNN (97.61% for 20 devices)",
+"G. Shen, J. Zhang, A. Marshall, L. Peng, X. Wang, IEEE INFOCOM",
+2021,
+"Conference",
+"https://arxiv.org/pdf/2101.01668v1.pdf"
+],
+[
+"Comprehensive RF Dataset Collection and Release: A Deep Learning-Based Device Fingerprinting Use Case (25 LoRa devices)",
+"A. Elmaghbub and B. Hamdaoui, Oregon State University",
+2021,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10330002"
+],
+[
+"High-accuracy RF-PUF for authentication using the ORACLE 16-USRP dataset",
+"Purdue SPARC Lab, IEEE/MTT-S IMS",
+2021,
+"Conference",
+"https://engineering.purdue.edu/~shreyas/SparcLab/static/pdfs/c/IMS_MFB_High%20Accuracy%20RF-PUF.pdf"
+],
+[
+"Advanced Metering Infrastructures: Security Risks and Mitigation (ARES 2020)",
+"arXiv:2105.04272",
+2020,
+"Conference",
+"https://arxiv.org/pdf/2105.04272"
+],
+[
+"AirID: Injecting a Custom RF Fingerprint for Enhanced UAV Identification using Deep Learning",
+"S. Mohanti, N. Soltani, K. Sankhe, D. Jaisinghani, M. Di Felice, K. Chowdhury, IEEE GLOBECOM",
+2020,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10193346"
+],
+[
+"ORACLE: Optimized Radio clAssification through Convolutional neuraL nEtworks (16 identical USRP X310)",
+"K. Sankhe, M. Belgiovine, F. Zhou, S. Riyaz, S. Ioannidis, K. Chowdhury, IEEE INFOCOM",
+2019,
+"Conference",
+"https://arxiv.org/pdf/1812.01124"
+],
+[
+"Analysis of the Security Anomalies in the Smart Metering Infrastructure and Its Impact on Energy Profiling and Measurement",
+"P. Ganguly, S. Poddar, S. Dutta, M. Nasipuri (CESC Kolkata / Jadavpur Univ.)",
+2016,
+"Conference",
+"https://www.scitepress.org/PublishedPapers/2016/57923/pdf/index.html"
+],
+[
+"Wireless Device Identification with Radiometric Signatures (PARADIS: >130 identical 802.11 NICs)",
+"V. Brik, S. Banerjee, M. Gruteser, S. Oh, ACM MobiCom (DOI 10.1145/1409944.1409959)",
+2008,
+"Conference",
+"https://www.winlab.rutgers.edu/~gruteser/papers/brik-paradis08.pdf"
+],
+[
+"Experimental study of RF fingerprinting sensitivity to changes in the network operating environment",
+"Oregon State University (NSF PAR)",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10330003"
+],
+[
+"Warm-up-phase robust RF fingerprinting with new WiFi datasets including thermal drift",
+"arXiv:2602.00338",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2602.00338v1"
+],
+[
+"Dataset and Experimental Testbed for Deep Learning-Based Bluetooth Device Fingerprinting (warm-up, channel, ageing subsets)",
+"arXiv:2611.00332",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2611.00332"
+],
+[
+"Building The Ph(ysical)AI Layer Of Machine Intelligence (ORACLE benchmark challenge)",
+"arXiv:2606.04106",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2606.04106"
+],
+[
+"Fighting Fire with Fire: Channel-Independent RF Fingerprinting via the Ratio of Linear to Logarithmic Differential Spectrum",
+"T. Chen, A. Hu, S. Zhang, arXiv:2503.22378",
+2025,
+"Preprint",
+"https://arxiv.org/html/2503.22378v1"
+],
+[
+"Towards Channel-Robust and Receiver-Independent Radio Frequency Fingerprint Identification",
+"J. Ma, J. Zhang, G. Shen, L. Peng, A. Marshall, arXiv:2512.12070",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2512.12070v1"
+],
+[
+"RFUAV: A Benchmark Dataset for Unmanned Aerial Vehicle Detection and Identification",
+"C. Ma et al. (NUDT), arXiv:2503.09033",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2503.09033v2"
+],
+[
+"CrossRF: A Domain-Invariant Deep Learning Approach for RF Fingerprinting (UAVSig, adversarial learning)",
+"F. E. Tiras, arXiv:2505.18200",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2505.18200"
+],
+[
+"Robustness and Security Enhancement of RFFI in Time-Varying Channels (enrolment/authentication impersonation attacks)",
+"arXiv:2410.07591",
+2024,
+"Preprint",
+"https://arxiv.org/html/2410.07591v1"
+],
+[
+"Towards Adaptive RF Fingerprint-based Authentication of IIoT devices",
+"arXiv:2311.15888",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2311.15888"
+],
+[
+"Improving RF-DNA Fingerprinting Performance in an Indoor Multipath Environment Using Semi-Supervised Learning",
+"arXiv:2304.00648",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2304.00648"
+],
+[
+"A Two-Dimensional Deep Network for RF-based Drone Detection and Identification Towards Secure Coverage Extension",
+"arXiv:2308.13906",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2308.13906"
+],
+[
+"A Comprehensive Survey on Radio Frequency (RF) Fingerprinting: Traditional Approaches, Deep Learning, and Open Challenges",
+"A. Jagannath, J. Jagannath, P. S. P. V. Kumar, arXiv:2201.00680",
+2022,
+"Preprint",
+"https://arxiv.org/abs/2201.00680"
+],
+[
+"Stay Connected, Leave no Trace: obfuscating radiometric fingerprints in WiFi",
+"arXiv:2011.12644",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2011.12644"
+],
+[
+"Deep learning RF fingerprints robust to clock drift and channel distribution shift (confounding factors)",
+"arXiv:2002.10791",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2002.10791.pdf"
+],
+[
+"End-to-End Radio Fingerprinting with Neural Networks (ResNet, 16 devices × 11 distances)",
+"arXiv:2010.05169",
+2020,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2010.05169"
+],
+[
+"Low-SNR drone controller classification with CNN on spectrogram images (15 controllers)",
+"arXiv:2009.05519",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2009.05519v2.pdf"
+],
+[
+"Device Fingerprinting in Wireless Networks: Challenges and Opportunities",
+"arXiv:1501.01367",
+2015,
+"Preprint",
+"https://arxiv.org/pdf/1501.01367"
+],
+[
+"Indian Telecom Security Assurance Requirements (ITSAR): Smart Electricity Meter (draft for comments)",
+"NCCS, Department of Telecommunications",
+2024,
+"Standard",
+"https://dot.gov.in/sites/default/files/Draft%20for%20Comments%20Smart%20electricity%20meter%20%20ITSAR.pdf"
+],
+[
+"Making India's Advanced Metering Infrastructure Resilient: Analysis from a Cyber Security Perspective (250 million smart meters target)",
+"D. Aggarwal, S. Kalra, S. Agrawal, CEEW Issue Brief",
+2023,
+"Report",
+"https://www.ceew.in/sites/default/files/electricity-power-grid-cyber-security-making-advanced-metering-infrastructure-resilient.pdf"
+],
+[
+"Low-Cost Mitigation of Privacy Loss due to Radiometric Identification",
+"OSTI",
+null,
+"Report",
+"https://www.osti.gov/servlets/purl/1108383"
+],
+[
+"ADALM-PLUTO evaluation board page (design files, user guide)",
+"Analog Devices",
+2026,
+"Datasheet",
+"https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html"
+],
+[
+"ADALM-PLUTO SDR Active Learning Module (AD9363 + Zynq Z-7010) product highlight",
+"Analog Devices",
+2017,
+"Datasheet",
+"https://www.farnell.com/datasheets/2291359.pdf"
+],
+[
+"AD9363 RF Agile Transceiver datasheet (325 MHz–3.8 GHz, 12-bit, Tx EVM −34 dB)",
+"Analog Devices",
+2016,
+"Datasheet",
+"https://www.analog.com:443/media/en/technical-documentation/data-sheets/AD9363.pdf"
+],
+[
+"US 12,438,599 B2: RF fingerprint profile generation via airborne radios",
+"USPTO Official Gazette",
+2025,
+"Patent",
+"https://patentsgazette.uspto.gov/week40/OG/html/1539-1/US12438599-20251007.html"
+],
+[
+"US 10,397,080: Secure wireless network using radiometric signatures",
+"Justia Patents",
+null,
+"Patent",
+"https://patents.justia.com/patent/10397080"
+],
+[
+"US 10,805,018 / 9,673,920 / 11,581,962: Intrusion detection and radio fingerprint tracking",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11581962"
+],
+[
+"US 5,005,210: Method and apparatus for characterizing a radio transmitter (turn-on transient)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5005210"
+],
+[
+"UAVSig dataset: drone and remote-controller RF fingerprinting captures",
+"UCLA CORES Lab",
+2024,
+"Software",
+"https://cores.ee.ucla.edu/downloads/datasets/uavsig"
+],
+[
+"Datasets for RF Fingerprinting of Bit-similar USRP X310 Radios (ORACLE)",
+"Genesys Lab, Northeastern University",
+2019,
+"Software",
+"https://genesys-lab.org/oracle"
+],
+[
+"Safeguarding the Grid: Cybersecurity imperatives for India's smart meter roll-out (unencrypted RF/Zigbee risks)",
+"Power Line magazine",
+2025,
+"Article",
+"https://powerline.net.in/2025/11/18/safeguarding-the-grid-cybersecurity-imperatives-for-indias-smart-meter-roll-out/"
+],
+[
+"AMI and cybersecurity challenges for distribution utilities in India (RF mesh, PLC, cellular)",
+"Enlit World",
+null,
+"Article",
+"https://www.enlit.world/library/ami-and-cybersecurity-challenges-for-distribution-utilities-in-india"
+]
+],
+"gaps": [
+[
+"Fingerprint drift with temperature and age",
+"DAT effect: accuracy halves after power cycles (ACSAC 2023); thermal warm-up drift (2026 preprints); most systems are enrolled once and frozen.",
+"Enrolment-plus-drift tracking that updates the template slowly for genuine devices but rejects clones (patent claim)."
+],
+[
+"Channel vs device features",
+"Accuracy falls from 99% to 56% when the channel changes (IEEE Comm. Mag. 2020).",
+"Use CFO, IQ imbalance and EVM-based features that are measured after equalisation; report cross-day, cross-location accuracy."
+],
+[
+"Low-cost receivers",
+"Most datasets use USRP receivers; receiver-independent RFFI is still open (2025 preprint).",
+"Build and test with HackRF/Pluto; quantify receiver-swap effect."
+],
+[
+"Meters and drones in India",
+"Published RFFI targets LoRa, Wi-Fi, BLE and drones in lab; little on smart meters deployed in India (e.g. RF mesh meters).",
+"Field dataset from a small set of identical modules (LoRa or sub-GHz) over months."
+],
+[
+"Open-set and clone detection",
+"Most work is closed-set classification; impersonation attacks are only beginning to be formalised (2024).",
+"Evaluate with a cloned transmitter (same firmware, different board) as the attacker."
+],
+[
+"Gateway-level lightweight models",
+"Deep models are heavy; few studies target Raspberry Pi-class gateways.",
+"Use small CNN or feature + SVM and report latency/energy on the gateway."
+]
+],
+"trends": [
+[
+"Deep-learning RFFI for IoT",
+"LoRa RFFI (JSAC 2021), channel-robust and length-versatile RFFI (2022), surveys (2022, 2024).",
+"Core literature and baselines."
+],
+[
+"Robustness to time, temperature and channel",
+"DAT effect (2023), thermal datasets (2026), channel-independent spectra (2025).",
+"Your drift-tracking protocol answers this exact trend."
+],
+[
+"Public datasets",
+"ORACLE, WiSig, UAVSig, RFUAV, LoRa datasets.",
+"Pre-train on public data, fine-tune on your devices."
+],
+[
+"Drone identification",
+"UAVSig (MILCOM 2024), CrossRF (2025), AirID (2020).",
+"Drone side of the project."
+],
+[
+"Physical-layer security alongside crypto",
+"RFFI as a zero-trust layer for beyond-5G (survey 2022).",
+"Position IQ-Print as a second factor, not a replacement."
+]
+]
+}
