@@ -1,0 +1,453 @@
+{
+"reg": "2500040234",
+"project": "ScintiWatch: ionospheric scintillation monitor for NavIC",
+"updated": "2026-12-21",
+"refs": [
+[
+"ScintPi measurements of low-latitude irregularity drifts using spaced receivers and SBAS signals",
+"J. Gomez Socola, F. S. Rodrigues et al., Atmos. Meas. Tech. 18",
+2025,
+"Journal",
+"https://amt.copernicus.org/articles/18/909/2025/"
+],
+[
+"Feasibility of scintillation monitoring with low-cost GNSS receivers using geodetic detrending",
+"Chinese Journal of Aeronautics (UPC gAGE)",
+2025,
+"Journal",
+"https://server.gage.upc.edu/papers/2025/CJA2025.pdf"
+],
+[
+"Multi-Instrument Analysis of EPBs over Indian and SE Asian Longitudes During the 19–20 April 2024 Storm",
+"S. K. Panda et al. (KLEF), Remote Sensing 17(6):1100",
+2025,
+"Journal",
+"https://mdpi.com/2072-4292/17/6/1100"
+],
+[
+"Prediction of equatorial plasma bubble formation using ionosonde observations from India (99.86%)",
+"A. K. Patra, S. K. Das, AGU Advances 6",
+2025,
+"Journal",
+"https://eos.org/editor-highlights/prediction-of-equatorial-plasma-bubbles-for-navigation-and-communication"
+],
+[
+"Systematic Study of Ionospheric Scintillation over the Indian Low-Latitudes during Low Solar Activity (NavIC S4C, Indore/Hyderabad)",
+"S. Chakraborty, A. Datta et al., Advances in Space Research (arXiv:2209.00708)",
+2023,
+"Journal",
+"https://ar5iv.labs.arxiv.org/html/2209.00708"
+],
+[
+"Scintillation occurrence over Indian low-latitude GNSS stations vs solar/geomagnetic indices",
+"Earth Science Informatics",
+2023,
+"Journal",
+"https://api.crossref.org/works/10.1007%2FS12145-023-01070-Z"
+],
+[
+"Performance of different GNSS receivers at low latitude under moderate and strong scintillation",
+"Earth and Space Science",
+2023,
+"Journal",
+"https://par.nsf.gov/biblio/10454008-performance-different-global-navigation-satellite-system-receivers-low-latitude-under-moderate-strong-scintillation"
+],
+[
+"Trailing EPB occurrences at a low-latitude location (KL University, Guntur) via multi-GNSS STEC depletions, solar cycle 25",
+"R. K. Vankadara, S. K. Panda et al., Remote Sensing 15(20):4944",
+2023,
+"Journal",
+"https://www.mdpi.com/2072-4292/15/20/4944/xml"
+],
+[
+"ScintPi 2.0 and 3.0: low-cost GNSS-based monitors of ionospheric scintillation and TEC",
+"J. Gomez Socola, F. S. Rodrigues, Earth, Planets and Space",
+2022,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10434950"
+],
+[
+"ScintPi 2.0 and 3.0 (journal page)",
+"Earth, Planets and Space",
+2022,
+"Journal",
+"https://link.springer.com/doi/10.1186/s40623-022-01743-x"
+],
+[
+"Low-cost monitors for studies beyond irregularities (L1/L2 fading up to 13 dB-Hz)",
+"NSF PAR 10385394",
+2022,
+"Journal",
+"https://par.nsf.gov/biblio/10385394"
+],
+[
+"Analysis of Ionospheric Scintillations Measurement on NavIC Signals (L5 and S1 S4)",
+"K. Praveena, P. Naveen Kumar, D. Krishna Reddy, IJEAT",
+2022,
+"Journal",
+"https://www.doi.org/10.35940/ijeat.B3950.1212222"
+],
+[
+"A study of ionospheric effects on IRNSS/NavIC positioning at equatorial latitudes (BITS Goa)",
+"Advances in Space Research",
+2021,
+"Journal",
+"https://www.doi.org/10.1016/J.ASR.2020.09.038"
+],
+[
+"Characterization of multi-scale ionospheric irregularities using ground- and space-based GNSS",
+"Y. Peng et al., Satellite Navigation 2:14",
+2021,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10284853"
+],
+[
+"Smartphone dual-frequency GNSS measurement quality (C/N0) in realistic environments",
+"PMC8577807",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577807"
+],
+[
+"Survey on Signal Processing for GNSS under Ionospheric Scintillation: Detection, Monitoring, and Mitigation",
+"J. Vilà-Valls, N. Linty, P. Closas, F. Dovis, J. T. Curran, NAVIGATION 67",
+2020,
+"Journal",
+"https://iris.polito.it/retrieve/e384c432-4833-d4b2-e053-9f05fe0a1d67/Survey_on_Signal_Processing_for_GNSS_under_Ionospheric_Scintillation__Detection__Monitoring_and_Mitigation%20%281%29.pdf"
+],
+[
+"Survey on signal processing for GNSS under ionospheric scintillation (HAL)",
+"HAL",
+2020,
+"Journal",
+"https://hal.archives-ouvertes.fr/hal-03033036"
+],
+[
+"Signal processing for scintillation (NAVIGATION article page; GPStation-6, PolaRx5S)",
+"ION NAVIGATION",
+2020,
+"Journal",
+"https://navi.ion.org/node/6031"
+],
+[
+"ScintPi: A Low-Cost, Easy-to-Build GPS Ionospheric Scintillation Monitor for DASI Studies, Education, and Citizen Science",
+"F. S. Rodrigues, A. O. Moraes, Earth and Space Science 6",
+2019,
+"Journal",
+"https://doi.org/10.1029/2019EA000588"
+],
+[
+"Space weather effects on GNSS receivers: impact and mitigation (scintillation maps)",
+"Geoscience Letters",
+2016,
+"Journal",
+"https://link.springer.com/10.1186/s40562-016-0057-0"
+],
+[
+"Scintillation and loss of signal lock from poleward moving auroral forms (GPStation-6)",
+"arXiv:1606.02654",
+2016,
+"Journal",
+"https://arxiv.org/pdf/1606.02654"
+],
+[
+"A Microcomputer-based GNSS Scintillation Monitor using a Low-Cost Receiver (u-blox EVK-6T + Raspberry Pi 4, S4c)",
+"M. A. Orongan et al., E3S Web of Conferences",
+2025,
+"Conference",
+"https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/129/e3sconf_staclim2024_01008.pdf"
+],
+[
+"ScintPi: Advancing ground-based observational capabilities for space weather",
+"J. Gomez Socola, Space Weather Workshop",
+2025,
+"Conference",
+"https://cpaess.ucar.edu/abstract-sww-2025/scintpi-advancing-ground-based-observational-capabilities-space-weather"
+],
+[
+"Monitoring the Effects of the October 10–11, 2024 Solar Storm Using a GNSS SDR Receiver",
+"I. Mehr et al., Politecnico di Torino",
+2025,
+"Conference",
+"https://iris.polito.it/retrieve/handle/11583/3001269/916821"
+],
+[
+"On the use of ScintPi monitors in research, education, and citizen science",
+"F. S. Rodrigues et al., URSI AT-RASC",
+2024,
+"Conference",
+"https://www.ursi.org/proceedings/procAT24/papers/1537.pdf"
+],
+[
+"Ionospheric Scintillation Forecasting Using Machine Learning",
+"S. Halawa et al., IEEE IGARSS (arXiv:2409.00118)",
+2024,
+"Conference",
+"https://arxiv.org/pdf/2409.00118"
+],
+[
+"Study of Low-latitude Ionospheric Scintillation using NavIC",
+"S. Chakraborty, A. Datta, arXiv:2302.06138",
+2023,
+"Conference",
+"https://arxiv.org/pdf/2302.06138"
+],
+[
+"Ascension Island scintillation campaign: commercial vs low-cost receivers (u-blox ZED-F9P)",
+"ISWI 2023 / UNOOSA",
+2023,
+"Conference",
+"https://www.unoosa.org/documents/pdf/psa/activities/2023/ISWI2023/presentations/ISWI2023_03_03.pdf"
+],
+[
+"Ionik2: IoT system and app (ScintApp) for real-time scintillation from ScintPi networks",
+"NSF PAR",
+2022,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10347677"
+],
+[
+"Distributed observations of ionospheric irregularities and scintillation using low-cost GNSS-based monitors",
+"J. G. Socola, I. G. Wright, F. S. Rodrigues, Jicamarca workshop",
+2022,
+"Conference",
+"https://www.igp.gob.pe/observatorios/radio-observatorio-jicamarca/wp-content/uploads/2022/08/Fabiano Rodrigues_ Distributed observations of ionospheric irregularities and scintillation using low-cost GNSS-based monitors.pdf.zip"
+],
+[
+"ScintPi 3.0 poster (HamSCI workshop)",
+"J. G. Socola, F. S. Rodrigues",
+2022,
+"Conference",
+"https://hamsci.org/sites/default/files/pages/hamsci_workshop_2022/posters/1600z-P09%20Josemaria%20Gomez%20Socola.pdf"
+],
+[
+"On the use of ScintPi to monitor and study ionospheric irregularities (~US$100)",
+"F. S. Rodrigues, AGU Fall Meeting",
+2020,
+"Conference",
+"https://ui.adsabs.harvard.edu/abs/2020AGUFMSA0310011R"
+],
+[
+"Ionospheric Scintillation of GNSS Signals: Impacts and Mitigation",
+"K. Groves, C. Carrano, UN/Fiji GNSS workshop",
+2019,
+"Conference",
+"https://www.unoosa.org/documents/pdf/psa/activities/2019/UN_Fiji_2019/S4-22.pdf"
+],
+[
+"SBAS support in GBAS ionospheric threat model over equatorial/low latitudes",
+"S. Sunda et al., Beacon Satellite Symposium",
+2016,
+"Conference",
+"https://dauntless.bc.edu/bss2016/Sessions/Posters/Navigation/Sunda.pdf"
+],
+[
+"Equatorial plasma bubbles during intense geomagnetic storms of Solar Cycle 25",
+"N. Imtiaz et al., EGUsphere",
+2025,
+"Preprint",
+"https://egusphere.copernicus.org/preprints/2025/egusphere-2025-86/egusphere-2025-86-manuscript-version4.pdf"
+],
+[
+"GNSS Jamming and Spoofing Monitoring Using Low-Cost COTS Receivers (C/N0 calibration on u-blox F9P)",
+"A. Kriezis et al., arXiv:2509.13600",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2509.13600"
+],
+[
+"Ionospheric irregularities over India with NavIC GEO/GSO signals (PSD, ROTI)",
+"IIT Indore / IIG, arXiv:2410.10386",
+2024,
+"Preprint",
+"https://arxiv.org/html/2410.10386v1"
+],
+[
+"NavIC and GPS S4 observations at Indore (EIA crest)",
+"arXiv:2302.06181",
+2023,
+"Preprint",
+"https://pdf.arxiv.org/pdf/2302.06181"
+],
+[
+"First results of low-latitude ionospheric irregularities measured by NavIC and GPS near the anomaly crest and magnetic equator",
+"IIT Indore / PRL, arXiv:2203.02218",
+2022,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2203.02218"
+],
+[
+"Exploiting New GNSS Signals to Monitor, Model and Mitigate Ionospheric Effects (PhD)",
+"Z. G. Elmas, University of Nottingham",
+2013,
+"Thesis",
+"https://eprints.nottingham.ac.uk/28418/1/606541.pdf"
+],
+[
+"Ionospheric Effects, Monitoring, and Mitigation Techniques (book chapter)",
+"H. Bourne, B. Breitsch, C. L. Rino, Z. Yang, Y. J. Morton, PNT Technologies in the 21st Century",
+2020,
+"Book",
+"https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........85bdccaa02a7234cd0a519d73b59ea07"
+],
+[
+"Distributed low-cost ScintPi network observations (UCAR CPAESS)",
+"UCAR",
+2023,
+"Report",
+"https://cpaess.ucar.edu/print/pdf/node/26453"
+],
+[
+"NavIC System and Applications – Status & Update",
+"ISRO (UNOOSA ICG)",
+2022,
+"Report",
+"https://www.unoosa.org/documents/pdf/icg/2022/Tokyo2022/NavIC_GNSS_Training2022.pdf"
+],
+[
+"Analysis of the effect of ionosphere on GAGAN system",
+"India, ICAO APAC ISTF/4",
+2014,
+"Report",
+"https://www.icao.int:443/APAC/Meetings/2014 ISTF4/IP02_ISTF4_India Analysis of the effect of Ionosphere on GAGAN system revA.pdf"
+],
+[
+"Update on Ionospheric Studies under GAGAN (scintillation monitor tool, 3D maps)",
+"Airports Authority of India, ICAO ISTF/3",
+2013,
+"Report",
+"https://www.icao.int:443/APAC/Meetings/2013 ISTF3/IP11_India AI. 5 -  Iono Update.pdf"
+],
+[
+"A Beginner's Guide to Space Weather and GPS",
+"P. M. Kintner Jr., Cornell University",
+2006,
+"Report",
+"https://gps.ece.cornell.edu/SpaceWeatherIntro_ed2_10-31-06_ed.pdf"
+],
+[
+"Ionospheric Scintillations: How Irregularities Perturb Satellite Navigation (SBAS IWG white paper)",
+"GPS World Innovation",
+2012,
+"Whitepaper",
+"https://gge.ext.unb.ca/Resources/gpsworld.april12.pdf"
+],
+[
+"Septentrio PolaRx5S ionospheric monitoring GNSS receiver (100 Hz, Phi60 0.03 rad)",
+"Septentrio",
+null,
+"Datasheet",
+"https://cdn.shopify.com/s/files/1/0509/5178/2559/files/Septentrio_PolaRx5S_A4_LR.pdf"
+],
+[
+"PolaRx5S product page (TEC and scintillation indices)",
+"Septentrio",
+null,
+"Datasheet",
+"https://septentrio.com/en/products/gps/gnss-reference-receivers/polarx5s"
+],
+[
+"PolaRx5S user manual",
+"Septentrio",
+null,
+"Datasheet",
+"https://ftp.space.dtu.dk/pub/bm/Septentrio/polarx5s_User_Manual_1%200%202%20(1).pdf"
+],
+[
+"Septentrio reference receivers brochure (scintillation section)",
+"Septentrio / ION",
+null,
+"Datasheet",
+"https://www.ion.org/membership/upload/files/420_Septentrio_Reference_Receivers_brochure_A5_LR.pdf"
+],
+[
+"Quectel L89 R2.0 dual-band NavIC-enabled GNSS module",
+"Quectel",
+null,
+"Datasheet",
+"https://cdn.soselectronic.com/productdata/ad/ed/c541bcc9/l89hd-s90.pdf"
+],
+[
+"Quectel LC79H dual-band multi-GNSS incl. NavIC",
+"Quectel",
+null,
+"Datasheet",
+"https://www.quectel.com/blog/document/gnss-lc79h-series/"
+],
+[
+"Public datasets incl. Cornell Scintillation Simulation Toolkit",
+"UT Austin Radionavigation Lab",
+null,
+"Software",
+"https://radionavlab.ae.utexas.edu/research/public-datasets-and-code/"
+],
+[
+"First Galileo scintillation observations in Antarctica with PolaRx5S (DemoGRAPE)",
+"Inside GNSS",
+2018,
+"Article",
+"https://insidegnss.com/?p=26699"
+],
+[
+"ScintPi project page (low-cost scintillation/TEC monitors)",
+"UT Dallas, F. S. Rodrigues lab",
+null,
+"Article",
+"https://labs.utdallas.edu/rodrigues/scintpi"
+]
+],
+"gaps": [
+[
+"NavIC S4 from consumer modules",
+"S4 from low-cost GPS/Galileo receivers shown (ScintPi); NavIC studies use ISRO IGS receivers.",
+"Compute S4 from NavIC L5 C/N0 on L89/LC79H and calibrate vs reference — your patent claim."
+],
+[
+"Sampling-rate limits",
+"Consumer receivers output C/N0 at 1–10 Hz with 1 dB resolution; specialist receivers use 50–100 Hz.",
+"Quantify bias and develop correction for low-rate S4."
+],
+[
+"Dense Indian network",
+"Indian studies use a few stations (Indore, Hyderabad, Goa).",
+"Low-cost multi-campus network across south India."
+],
+[
+"Real-time user warnings",
+"Most studies are post-processed science.",
+"Alert service: lead time before position degradation."
+],
+[
+"Interference vs scintillation",
+"Interference can mimic scintillation (Septentrio note).",
+"Combine with NavIC Guard-style RFI checks."
+]
+],
+"trends": [
+[
+"Low-cost scintillation monitors",
+"ScintPi 1.0 → 3.0 (2019–2025), drift measurements.",
+"Template design."
+],
+[
+"NavIC ionospheric science",
+"IIT Indore/PRL NavIC studies (2022–2024).",
+"Collaboration and comparison data."
+],
+[
+"ML scintillation forecasting",
+"2024 IGARSS ML forecasting.",
+"Extend with Indian data."
+],
+[
+"Solar cycle 25 maximum",
+"High scintillation activity around 2024–2026.",
+"Timely data collection window."
+],
+[
+"Signal processing mitigation",
+"Robust tracking surveys (2020).",
+"Future-work section."
+]
+]
+}
