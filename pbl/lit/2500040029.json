@@ -1,0 +1,463 @@
+{
+"reg": "2500040029",
+"project": "PhaseVib: contactless pump-vibration sensor",
+"updated": "2026-12-21",
+"refs": [
+[
+"Romeo: Fault Detection of Rotating Machinery via Fine-Grained mmWave Velocity Signature",
+"Y. Yang, P. Hu, J. Luo, Z. An, J. Cao, D. Yu, X. Cheng, IEEE Transactions on Mobile Computing 24(1):227–242",
+2025,
+"Journal",
+"https://research.polyu.edu.hk/en/publications/romeo-fault-detection-of-rotating-machinery-via-fine-grained-mmwa/"
+],
+[
+"Contactless Detection of Electrical Machine Bearing Faults: A Radar-Based Solution (880 experiments, >98% accuracy)",
+"Y. E. Acar and S. B. Çetinkal, Black Sea Journal of Engineering and Science 8(5):1328–1338",
+2025,
+"Journal",
+"https://dergipark.org.tr/en/doi/10.34248/bsengineering.1673237"
+],
+[
+"Experimental Analysis of Accuracy and Precision in Displacement Measurement Using Millimeter-Wave FMCW Radar (77–81 GHz)",
+"Analog Devices KK et al., Applied Sciences 15(6):3316",
+2025,
+"Journal",
+"https://mdpi.com/2076-3417/15/6/3316"
+],
+[
+"Measuring Vibrations in Large Structures with Laser-Doppler Vibrometry and Unmanned Aerial Systems: A Review and Outlook",
+"C. Rembe et al., Advanced Devices & Instrumentation (DOI 10.34133/adi.0103)",
+2025,
+"Journal",
+"https://opus.lib.uts.edu.au/bitstream/10453/192981/2/adi.0103.pdf"
+],
+[
+"Radar-based remote physiological sensing: Progress, challenges, and opportunities",
+"Frontiers (PMC9592800)",
+2022,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592800/"
+],
+[
+"A Review on Low-Cost Microwave Doppler Radar Systems for Structural Health Monitoring",
+"D. V. Q. Rodrigues and C. Li, Sensors 21(8):2612",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8068160/"
+],
+[
+"Non-Invasive Inspections: A Review on Methods and Tools (radar for machine health)",
+"M. Alotaibi, B. Honarvar Shakibaei Asli, M. Khan, Sensors 21(24):8474",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8705398"
+],
+[
+"Vital Sign Detection during Large-Scale and Fast Body Movements Based on an Adaptive Noise Cancellation Algorithm Using a Single Doppler Radar Sensor (10 GHz)",
+"Z.-K. Yang, H. Shi, S. Zhao, X.-D. Huang, Sensors",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7436249"
+],
+[
+"A Review of Early Fault Diagnosis Approaches and Their Applications in Rotating Machinery",
+"Y. Wei, Y. Li, M. Xu, W. Huang, Entropy 21(4):409",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7514898/"
+],
+[
+"A procedure for condition-based maintenance and diagnostics of submersible well pumps through vibration monitoring",
+"A. Bianchini, J. Rossi, L. Antipodi, Int. J. System Assurance Engineering and Management 9(5)",
+2018,
+"Journal",
+"https://ideas.repec.org/a/spr/ijsaem/v9y2018i5d10.1007_s13198-018-0711-3.html"
+],
+[
+"Software Defined Doppler Radar as a Contactless Multipurpose Microwave Sensor for Vibrations Monitoring",
+"A. Raffo, S. Costanzo, G. Di Massa, Sensors 17(1):115",
+2017,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298688/"
+],
+[
+"Non-Contact Sensor for Long-Term Continuous Vital Signs Monitoring: A Review on Intelligent Phased-Array Doppler Sensor Design",
+"Sensors 17(11):2632",
+2017,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5713025/"
+],
+[
+"Short-Range Noncontact Sensors for Healthcare and Other Emerging Applications: A Review (incl. mechanical vibration sensing)",
+"C. Gu, Sensors 16(8):1169",
+2016,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5017335/"
+],
+[
+"Noncontact Distance and Amplitude-Independent Vibration Measurement Based on an Extended DACM Algorithm",
+"J. Wang, X. Wang, L. Chen, J. Huangfu, C. Li, L. Ran, IEEE Transactions on Instrumentation and Measurement 63(1):145–153 (DOI 10.1109/TIM.2013.2277530)",
+2014,
+"Journal",
+"https://researchhub.com/paper/8798743/noncontact-distance-and-amplitude-independent-vibration-measurement-based-on-an-extended-dacm-algorithm"
+],
+[
+"A Review on Recent Advances in Doppler Radar Sensors for Noncontact Healthcare Monitoring",
+"C. Li, V. M. Lubecke, O. Boric-Lubecke, J. Lin, IEEE Transactions on Microwave Theory and Techniques 61(5):2046–2060",
+2013,
+"Journal",
+"https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-c265t-d59c570cca2afcfab99d1a11f1838ec9d3dba39efd282e20f2e41895d4c7618f3"
+],
+[
+"Comprehensive analysis of principal slot harmonics as reliable indicator of inter-turn faults in submersible induction motors (230 HP)",
+"J. Bonet-Jara, J. Pons-Llinares, K. Gyftakis, IEEE journal (accepted manuscript)",
+null,
+"Journal",
+"https://riunet.upv.es/bitstream/10251/194671/3/Bonet-JaraPonsGyftakis%20-%20Comprehensive%20Analysis%20of%20Principal%20Slot%20Harmonics%20as%20Reliable%20Indicator....pdf"
+],
+[
+"Laser Doppler Vibrometer on moving platforms: review of enablers, applications and open problems",
+"TU Delft repository (journal review)",
+null,
+"Journal",
+"https://repository.tudelft.nl/file/File_0bf86619-eb61-4b2f-9ed6-3d27be1ef2eb"
+],
+[
+"Null detection points in self-injection-locked oscillator (SILO) radar and dual null-point removal",
+"IEEE journal article (NSF PAR)",
+null,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10353214"
+],
+[
+"Noncontact Large-Scale Displacement Tracking: Doppler Radar for Water Level Gauging",
+"C. Gu, W. Xu, G. Wang, T. Inoue, J. A. Rice, L. Ran, C. Li, IEEE Microwave and Wireless Components Letters 24(12):899",
+2014,
+"Letter",
+"https://cse.buffalo.edu/~wenyaoxu/papers/journal/xu-mwcl2014.pdf"
+],
+[
+"Radar Vibrometry: Investigating the Potential of RF microwaves to measure vibrations",
+"K. A. Tsolis, C. J. Baker, University College London (LCS 2004)",
+2004,
+"Conference",
+"https://www.ee.ucl.ac.uk/lcs/previous/LCS2004/34.pdf"
+],
+[
+"Robust field structural vibration monitoring with a 5.8-GHz Doppler radar: median filtering and revised circle fitting to remove phase jumps",
+"NSF Public Access Repository (conference paper)",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10163220"
+],
+[
+"Null/Optimum Point Optimization for Indoor Passive Radar Motion Sensing",
+"A. B. Carman and C. Li, Texas Tech University",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10457358"
+],
+[
+"A DC-coupled Biomedical Radar Sensor with Analog DC Offset Calibration Circuit",
+"D. Tang, J. Wang, Z. Peng, Y.-C. Chiang, C. Li",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10074165"
+],
+[
+"Respiratory displacement measurement with dynamic DC-offset calibration for quadrature CW Doppler radar",
+"NSF Public Access Repository",
+null,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10547786"
+],
+[
+"Non-contact Vital Signs Detection in Dynamic Environments",
+"arXiv:2505.08366",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2505.08366"
+],
+[
+"Fusing Spectral Correlation Density Imaging with Deep Learning for Intelligent Fault Diagnosis in Rotating Machinery",
+"arXiv:2509.16580",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2509.16580"
+],
+[
+"DC-offset-robust heartbeat detection with CW Doppler radar using phase demodulation and PCA",
+"arXiv:2106.15054",
+2021,
+"Preprint",
+"https://www.arxiv.org/pdf/2106.15054"
+],
+[
+"A 60-GHz Radar Sensor for Micron-Scale Motion Detection",
+"arXiv:2107.10993",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2107.10993"
+],
+[
+"A Novel RF-assisted-Strobe System for Unobtrusive Vibration Detection of Machine Parts",
+"D. Roy, A. Sinharay, B. Bhowmick, R. Rakshit, T. Chakravarty, A. Pal (TCS Research), arXiv:2006.00209",
+2020,
+"Preprint",
+"https://arxiv.org/abs/2006.00209v1"
+],
+[
+"A Doppler Radar Lock-in Demodulation Algorithm for Machine Vibration Sensing (SM thesis)",
+"L. Wampler, advisor K. Youcef-Toumi, MIT",
+2023,
+"Thesis",
+"https://dspace.mit.edu/handle/1721.1/150125"
+],
+[
+"Noncontact Distance and Vibration Measurement (arctangent and EDACM; undergraduate research thesis)",
+"M. Boden, University of Southern Queensland",
+2023,
+"Thesis",
+"https://sear.unisq.edu.au/52932/2/Boden_M_Leis_Redacted.pdf"
+],
+[
+"ISO 20816-1:2026 Mechanical vibration — Measurement and evaluation of machine vibration — Part 1: General guidelines",
+"ISO",
+2026,
+"Standard",
+"https://www.iso.org/contents/data/standard/08/99/89921.html"
+],
+[
+"ISO 20816-3:2022 Industrial machinery above 15 kW, 120–30 000 r/min (replaces ISO 10816-3)",
+"ISO",
+2022,
+"Standard",
+"https://www.iso.org/standard/78311.html"
+],
+[
+"ISO 20816-5:2018 Machine sets in hydraulic power generating and pump-storage plants",
+"ISO",
+2018,
+"Standard",
+"https://www.iso.org/standard/67919.html"
+],
+[
+"ISO 10816-7: Rotodynamic pumps for industrial applications (vibration zones and limits)",
+"BSI Knowledge",
+null,
+"Standard",
+"https://knowledge.bsigroup.com/products/mechanical-vibration-evaluation-of-machine-vibration-by-measurements-on-non-rotating-parts-rotodynamic-pumps-for-industrial-applications-including-measurements-on-rotating-shafts"
+],
+[
+"Vibration-Based Fault Diagnosis in Rotating Machinery (publication trend and key papers)",
+"Nature Index topic page",
+null,
+"Report",
+"https://www.nature.com/nature-index/topics/l4/vibration-based-fault-diagnosis-in-rotating-machinery"
+],
+[
+"BGT24ATR22 24 GHz radar transceiver MMIC datasheet",
+"Infineon",
+2024,
+"Datasheet",
+"https://www.mouser.com/datasheet/3/70/1/Infineon_BGT24ATR22_DataSheet_v01_00_EN.pdf"
+],
+[
+"AN598: DEMO SENSE2GOL PULSE – XENSIV 24 GHz radar platform (BGT24LTR11)",
+"Infineon application note",
+2023,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/196/Infineon_AN598_BGT24LTR11_Demo_Sense2GoL_Pulse_App-3131956.pdf"
+],
+[
+"K-LC5 24 GHz short-range transceiver datasheet (Rev. G)",
+"RFbeam Microwave GmbH",
+2021,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/1565/K_LC5_Datasheet-3446643.pdf"
+],
+[
+"K-LC6 24 GHz dual-channel I/Q Doppler radar transceiver datasheet (Rev. E)",
+"RFbeam Microwave GmbH",
+2020,
+"Datasheet",
+"https://mouser.com/datasheet/2/1565/K_LC6_Datasheet-3446702.pdf"
+],
+[
+"BGT24LTR22 low-power multichannel 24 GHz radar MMIC datasheet",
+"Infineon",
+2020,
+"Datasheet",
+"https://www.infineon.com/assets/row/public/documents/24/49/infineon-bgt24ltr22-datasheet-en.pdf"
+],
+[
+"K-LC2 24 GHz miniature I/Q transceiver datasheet",
+"RFbeam Microwave GmbH",
+null,
+"Datasheet",
+"https://mouser.com/datasheet/2/1565/K_LC2_Datasheet-3446845.pdf"
+],
+[
+"K-MC1_LP low-current 24 GHz Doppler module datasheet",
+"RFbeam Microwave GmbH",
+null,
+"Datasheet",
+"https://www.mouser.com/datasheet/2/1565/K_MC1_LP_Datasheet-3446814.pdf"
+],
+[
+"US 12,117,371: Full-field vibration measurement via microwave sensing",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12117371"
+],
+[
+"US 7,848,896: Non-contact measurement of frequency and amplitude of mechanical vibration (nonlinear phase modulation)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7848896"
+],
+[
+"US 10,722,123: Detecting heart rate/respiratory rate (null and optimum points λ/8 apart)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10722123"
+],
+[
+"US 9,924,906 / 9,477,812: Random body movement cancellation for non-contact vital sign detection (arctangent with DC calibration)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9924906"
+],
+[
+"US 11,041,939: Signal demodulation device having IQ mixer and demodulation method",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11041939"
+],
+[
+"US 11,051,703: Detecting a vital sign using a phase-locked loop (null-point discussion)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11051703"
+],
+[
+"US 12,517,011: Monitoring a rotating machine to detect a bearing fault",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12517011"
+],
+[
+"US 8,602,754: System for monitoring an electrical submersible pump",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8602754"
+],
+[
+"US 11,378,947: Failure prediction and prevention for rotating electrical machinery (ESP)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11378947"
+],
+[
+"US 10,113,549: Monitoring an electric submersible pump for failures",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10113549"
+],
+[
+"US 6,933,693: Detecting disturbances in a centrifugal pump from motor voltage and current",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6933693"
+],
+[
+"US 12,078,177: Submersible electric machine with internal vibration sensor",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12078177"
+],
+[
+"SU RF Sensing Lab bearing-fault radar dataset (Kaggle, cited in Acar & Çetinkal 2025)",
+"Black Sea Journal of Engineering and Science article page",
+2025,
+"Software",
+"https://dergipark.org.tr/en/pub/bsengineering/article/1673237"
+]
+],
+"gaps": [
+[
+"Null points in the field",
+"Arctangent/EDACM demodulation and DC-offset calibration are mature for vital signs; field installation guidance for pumps is missing.",
+"An automatic installation routine that finds and avoids null points on site (patent claim)."
+],
+[
+"Pumps in Indian farms",
+"Radar fault papers use lab rigs or industrial motors (Romeo 2025, Acar 2025); none on borewell/canal pump sets in Indian conditions.",
+"Field dataset from 3–5 farm pumps with an accelerometer as reference."
+],
+[
+"Calibration to ISO severity",
+"ISO 20816/10816 define severity zones in mm/s velocity measured by contact sensors.",
+"Convert radar displacement to velocity and map to ISO zones; report agreement."
+],
+[
+"Low-cost radar vs FMCW",
+"Many recent papers use 60–81 GHz FMCW; low-cost 10/24 GHz CW modules are less studied for machines.",
+"Show what a ₹1,000-class K-band CW module can and cannot detect."
+],
+[
+"Housing vs internal motion",
+"Radar sees housing surface vibration; submersible motors hide the bearing deep inside.",
+"Study transfer from bearing defect to housing vibration for surface pumps only; state limits clearly."
+],
+[
+"Interference and multipath in pump rooms",
+"SHM radar papers note jumps from clutter (5.8 GHz study); little work in cluttered pump houses.",
+"Use circle-fitting DC estimation and median filtering; measure robustness."
+]
+],
+"trends": [
+[
+"mmWave radar for machine health",
+"Romeo (IEEE TMC 2025), mmWave FMCW displacement accuracy studies (2025).",
+"Benchmark your CW design against mmWave results."
+],
+[
+"Learning-based fault classification",
+"CNN/SCD-image fault diagnosis (2025), radar bearing datasets on Kaggle.",
+"Train a small classifier on radar spectra; use the public dataset first."
+],
+[
+"Phase demodulation without small-angle limits",
+"EDACM, DC-offset calibration, large-displacement interferometry.",
+"Core signal-processing chain of PhaseVib."
+],
+[
+"Updated vibration standards",
+"ISO 20816-1:2026 and ISO 20816-3 revision.",
+"Use current severity zones in reports."
+],
+[
+"Low-power 24 GHz radar MMICs",
+"Infineon BGT24LTR22/ATR22 and RFbeam K-LC modules.",
+"Hardware choice and power budget."
+],
+[
+"Contactless monitoring beyond healthcare",
+"Same radar methods used for SHM, water level, vital signs.",
+"Borrow algorithms from the much larger vital-sign literature."
+]
+]
+}
