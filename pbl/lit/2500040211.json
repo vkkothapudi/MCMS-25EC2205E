@@ -1,0 +1,432 @@
+{
+"reg": "2500040211",
+"project": "MeshTalk: network-coded disaster radio",
+"updated": "2026-12-21",
+"refs": [
+[
+"Multi-Hop and Mesh for LoRa Networks: Recent Advancements, Issues, and Recommended Applications",
+"A. W.-L. Wong et al., ACM Computing Surveys 56",
+2024,
+"Journal",
+"https://eprints.ums.edu.my/id/eprint/44907"
+],
+[
+"An Overview of Emergency Communication Networks",
+"Q. Wang et al., Remote Sensing 15(6):1595",
+2023,
+"Journal",
+"https://doi.org/10.3390/rs15061595"
+],
+[
+"Emergency communication network technologies for post-disaster: a comprehensive review",
+"Wireless Personal Communications (Springer)",
+2022,
+"Journal",
+"https://link.springer.com/doi/10.1007/s11277-021-09411-1"
+],
+[
+"Routing Strategies for LoRaWAN Multi-Hop Networks: A Survey and an SDN-Based Solution",
+"Y. Lalle et al., IEEE Access",
+2021,
+"Journal",
+"https://doaj.org/article/2ec84c809fe74a23a23f268b0b32b830"
+],
+[
+"Opportunistic and On-Demand Network Coding-Based Solutions for LPWAN Forwarding",
+"Sensors 20(20):5792",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7602015"
+],
+[
+"A Survey on LoRa Networking: Research Problems, Current Solutions and Open Issues",
+"J. P. Shanmuga Sundaram, W. Du, Z. Zhao, IEEE Comms Surveys & Tutorials",
+2020,
+"Journal",
+"https://arxiv.org/pdf/1908.10195.pdf"
+],
+[
+"LoRaWAN Mesh Networks: A Review and Classification of Multihop Communication",
+"J. R. Cotrim, J. H. Kleinschmidt, Sensors 20(15):4273",
+2020,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7435450/"
+],
+[
+"XORs in the past and future (retrospective)",
+"M. Médard, S. Katti, D. Katabi, W. Hu, H. Rahul, J. Crowcroft, ACM SIGCOMM CCR 49(5)",
+2019,
+"Journal",
+"https://ccronline.sigcomm.org/wp-content/uploads/2019/10/acmdl19-363.pdf"
+],
+[
+"Physical-layer network coding: Tutorial, survey, and beyond",
+"S. C. Liew, S. Zhang, L. Lu, Physical Communication",
+2013,
+"Journal",
+"https://arxiv.org/pdf/1105.4261"
+],
+[
+"Physical-layer network coding: Tutorial, survey, and beyond (course copy)",
+"S. C. Liew, S. Zhang, L. Lu",
+2012,
+"Journal",
+"https://courses.washington.edu/ee420/handouts/liew12.pdf"
+],
+[
+"Reliable Physical Layer Network Coding",
+"B. Nazer, M. Gastpar, Proc. IEEE (arXiv:1102.5724)",
+2011,
+"Journal",
+"https://ar5iv.arxiv.org/html/1102.5724"
+],
+[
+"Channel Coding and Decoding in a Relay System Operated with Physical-layer Network Coding",
+"S. Zhang, S. C. Liew, IEEE JSAC (arXiv:0807.4770)",
+2009,
+"Journal",
+"https://arxiv.org/pdf/0807.4770"
+],
+[
+"XORs in the Air: Practical Wireless Network Coding (journal version)",
+"S. Katti et al., IEEE/ACM Trans. Networking 16(3)",
+2008,
+"Journal",
+"https://stuff.mit.edu/people/medard/mpapers/xors.pdf"
+],
+[
+"A Random Linear Network Coding Approach to Multicast",
+"T. Ho, M. Médard, R. Koetter et al., IEEE Trans. Information Theory 52(10)",
+2006,
+"Journal",
+"https://www.comp.nus.edu.sg/~bleong/publications/itrandom-final.pdf"
+],
+[
+"BON: Bearing opportunistic network coding; VoIP delay in WMNs",
+"E. Pertovt et al.",
+null,
+"Journal",
+"https://scite.ai/authors/erik-pertovt-5JnYrA"
+],
+[
+"Voice over Meshtastic: waveform Codec2 vs speech-to-text semantic approach",
+"SLIIT conference paper",
+2026,
+"Conference",
+"https://rda.sliit.lk/bitstreams/54cca157-cce6-4a2a-92d4-806014bdfc38/download"
+],
+[
+"Testing of a resilient community-driven communications network of LoRa devices in Wellington",
+"CRISiSLab, SLIIT conference",
+2026,
+"Conference",
+"https://rda.sliit.lk/entities/publication/5434cb7c-276a-4876-975e-ef5fa8a58064"
+],
+[
+"Device-to-device mesh emergency alerting with Bluetooth and WiFi Direct",
+"L. Durga Devi et al., Atlantis Press",
+2025,
+"Conference",
+"https://www.atlantis-press.com/article/126022751.pdf"
+],
+[
+"Voice Over LoRa (Codec 2, LoRa/satellite gateway for emergency services)",
+"F. Kagai, P. Branch, J. But, R. Allen, SmartSat CRC",
+2024,
+"Conference",
+"https://smartsatcrc.com/smartsat-publications/voice-over-lora/"
+],
+[
+"Voice Over LoRa (abstract)",
+"AMiner",
+2024,
+"Conference",
+"https://aminer.org/pub/6686cda801d2a3fbfc11170b/voice-over-lora"
+],
+[
+"Impact of Network Coding on Delay and Throughput in Practical Wireless Chain Topologies",
+"M. Hundebøll, S. A. Rein, F. Fitzek, IEEE CCNC",
+2013,
+"Conference",
+"https://vbn.aau.dk/ws/files/71109525/paper.pdf"
+],
+[
+"CATWOMAN: Coding Applied To Wireless On Mobile Ad-hoc Networks (B.A.T.M.A.N. + XOR)",
+"Aalborg University",
+2012,
+"Conference",
+"https://vbn.aau.dk/ws/files/73426793/catwoman.pdf"
+],
+[
+"VoIP design and implementation with network coding schemes for wireless networks",
+"IEEE conference (Xplore 5580304)",
+2010,
+"Conference",
+"https://ieeexplore.ieee.org/document/5580304"
+],
+[
+"XORs in the Air: Practical Wireless Network Coding (COPE)",
+"S. Katti, H. Rahul, W. Hu, D. Katabi, M. Médard, J. Crowcroft, ACM SIGCOMM",
+2006,
+"Conference",
+"https://people.csail.mit.edu/rahul/papers/cope-sigcomm2006.pdf"
+],
+[
+"Physical-layer network coding (original PNC proposal)",
+"S. Zhang, S. C. Liew, P. Lam, ACM MobiCom (arXiv:0704.2475)",
+2006,
+"Conference",
+"https://www.arxiv.org/pdf/0704.2475"
+],
+[
+"Practical Network Coding for Wireless Environments",
+"S. Katti, D. Katabi, W. Hu, H. Rahul, M. Médard, Allerton",
+2005,
+"Conference",
+"https://people.csail.mit.edu/rahul/blurbs/nc-allerton2005.html"
+],
+[
+"Modeling and Link Budget Feasibility of Secure LoRa-Based P2P Voice for Short-Range Tactical Networks",
+"arXiv:2602.23924",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2602.23924"
+],
+[
+"Resilience Analysis in Off-Grid LoRa Mesh Networks: Evaluation of Meshtastic Profiles",
+"G. A. Hernandez Ortiz et al., arXiv:2605.17063",
+2026,
+"Preprint",
+"https://arxiv.org/abs/2605.17063"
+],
+[
+"A Meshtastic-based LoRa Mesh System for Smart Campus Applications",
+"arXiv:2605.20379",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2605.20379"
+],
+[
+"Unified emergency communication: LoRa MANET + crisis smartphone app (Zürich field trials)",
+"K. Khamaisi et al., arXiv:2509.22568",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2509.22568"
+],
+[
+"Solutions for Sustainable and Resilient Communication Infrastructure in Disaster Relief",
+"F. Kara, E. Björnson, H. Yanikomeroglu et al., arXiv:2410.13977",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2410.13977"
+],
+[
+"Post-disaster wireless communication networks survey (terrestrial, aerial, spaceborne)",
+"arXiv:2203.13621",
+2022,
+"Preprint",
+"https://arxiv.org/abs/2203.13621"
+],
+[
+"Coded Relaying in LoRa Sensor Networks (XOR relays, up to 55% less relay airtime)",
+"S. S. Borkotoky, P. D. Abbineni, V. Chaubey, S. Rathi, arXiv:2109.06018",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2109.06018"
+],
+[
+"An Overview on Multiway Relay Communications: Fundamental Issues, Recent Advances, and New Challenges",
+"arXiv:2010.04407",
+2020,
+"Preprint",
+"https://ar5iv.labs.arxiv.org/html/2010.04407"
+],
+[
+"Relay Selection with Network Coding in Two-Way Relay Channels",
+"arXiv:1009.5145",
+2010,
+"Preprint",
+"https://arxiv.org/pdf/1009.5145"
+],
+[
+"MIMO physical-layer network coding for two-way relay",
+"S. Zhang, S. C. Liew, arXiv:0910.2603",
+2009,
+"Preprint",
+"https://arxiv.org/pdf/0910.2603.pdf"
+],
+[
+"Evaluation of LoRa Mesh Networks for Disaster Response (thesis)",
+"B. Poke, University of Michigan",
+2023,
+"Thesis",
+"https://deepblue.lib.umich.edu/handle/2027.42/176695?show=full"
+],
+[
+"Network coding for VoIP in wireless networks (PhD thesis)",
+"I. Lopetegui Cincunegui, Newcastle University",
+2011,
+"Thesis",
+"https://theses.ncl.ac.uk/jspui/bitstream/10443/1184/1/Iban_Lopetegui_Cincunegui11.pdf"
+],
+[
+"VoIP over wireless mesh: packet aggregation and XOR network coding (thesis)",
+"CUHK (core.ac.uk)",
+null,
+"Thesis",
+"https://core.ac.uk/download/48548199.pdf"
+],
+[
+"Physical-Layer Network Coding (textbook section: from Zhang-Liew-Lam to Nazer-Gastpar)",
+"TU Berlin CommIT",
+null,
+"Book",
+"https://commit-web.commit.tu-berlin.de/en/book/cm/chapter/ch18/section/s04"
+],
+[
+"Information exchange in wireless networks with network coding (XOR at access point)",
+"Y. Wu, P. A. Chou, S.-Y. Kung, Microsoft Research TR-2004-78",
+2004,
+"Report",
+"https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2004-78.pdf"
+],
+[
+"goTenna Aspen Grove mesh protocol (zero-control-packet)",
+"goTenna",
+null,
+"Whitepaper",
+"https://gotenna.com/pages/aspen-grove"
+],
+[
+"US 11,489,583: Two-way wireless relay transmission for multiple relay nodes (digital network coding)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11489583"
+],
+[
+"US 10,425,988: Network coding for reliable communication in LoRa systems",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10425988"
+],
+[
+"US 10,313,925: Long-range voice and data transmission using LoRa modulation",
+"USPTO",
+2019,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10313925"
+],
+[
+"US 8,811,260: Communication and relay device (XOR of LLRs)",
+"USPTO",
+2014,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8811260"
+],
+[
+"US 8,270,333: Data relaying with symbol-wise XOR network coding",
+"USPTO",
+2012,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8270333"
+],
+[
+"Codec 2: open-source low bit-rate speech codec (700–3200 bit/s)",
+"D. Rowe, GitHub",
+2010,
+"Software",
+"https://github.com/M17-Project/codec2"
+],
+[
+"Codec 2 with FreeDV, Horus Binary telemetry, LDPC modems",
+"Beartooth fork, GitHub",
+null,
+"Software",
+"https://github.com/Beartooth/codec2"
+],
+[
+"Open source codec encodes voice into only 700 bits per second",
+"Slashdot / rowetel",
+2017,
+"Article",
+"https://tech.slashdot.org/story/17/01/13/2037254/open-source-codec-encodes-voice-into-only-700-bits-per-second"
+],
+[
+"Network coding (IEEE TechNav topic: Ahlswede et al. 2000, RLNC)",
+"IEEE",
+null,
+"Article",
+"https://technav.ieee.org/topic/network-coding/"
+],
+[
+"Codec 2 (overview, modes 450–3200 bit/s)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/Codec_2"
+],
+[
+"Meshtastic (LoRa mesh, managed flooding)",
+"Wikipedia",
+null,
+"Article",
+"https://en.wikipedia.org/wiki/Meshtastic"
+]
+],
+"gaps": [
+[
+"Codec-aware network coding",
+"COPE/CATWOMAN XOR generic packets; voice frames have fixed sizes and deadlines.",
+"XOR Codec2 frames at relays aligned to frame boundaries — your patent claim."
+],
+[
+"LoRa voice over multiple hops",
+"Voice over LoRa shown single-hop (2024); Meshtastic is text-only.",
+"Measure airtime saved and delay vs hop count on 3–5 hop chain."
+],
+[
+"Duty-cycle and latency",
+"LoRa duty-cycle limits make voice hard (SLIIT 2026).",
+"Use India 865–867 MHz rules; quantify achievable push-to-talk rate."
+],
+[
+"Field trials in Indian cyclone zones",
+"Most LoRa mesh disaster trials are in Europe/NZ/US.",
+"Coastal Andhra village trial."
+],
+[
+"Error resilience",
+"Codec2 tolerates a few % BER, but XOR spreads one loss to two frames.",
+"Unequal protection for XORed frames."
+]
+],
+"trends": [
+[
+"Meshtastic/MeshCore boom",
+"Many 2025–2026 evaluations.",
+"Baseline firmware to modify."
+],
+[
+"LoRa voice",
+"Codec2 kits and voice-over-LoRa papers.",
+"Use Codec2 700C/1600 modes."
+],
+[
+"Network coding in practice",
+"Delay reduction up to 5× in chain topologies (2013).",
+"Expect gains at relays with two-way traffic."
+],
+[
+"Disaster comms surveys",
+"Aerial/space + terrestrial mesh (2022–2024).",
+"Position within the larger ecosystem."
+],
+[
+"Semantic communication",
+"Speech-to-text over LoRa (2026).",
+"Compare voice vs text payloads."
+]
+]
+}

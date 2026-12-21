@@ -1,0 +1,439 @@
+{
+"reg": "2500040210",
+"project": "RocketLink: telemetry and range-safety beacon for student rockets",
+"updated": "2026-12-21",
+"refs": [
+[
+"Broadband Sounding Rocket Antenna for Dual-Band Telemetric and Payload Data Transmission",
+"J. Prades, A. Ghiotto, E. Kerhervé, K. Wu, IEEE AWPL 15",
+2016,
+"Letter",
+"https://events.engineering.oregonstate.edu/sites/expo.engr.oregonstate.edu/files/project_document_0_1.pdf"
+],
+[
+"First Test of a Multi-Constellation, Multi-Frequency GNSS Receiver on Board a Sounding Rocket",
+"DLR MORABA, Engineering Proceedings 126",
+2025,
+"Conference",
+"https://elib.dlr.de/214653/1/engproc-126-00039.pdf"
+],
+[
+"A Survey of Software-Defined Radio Technology for Aeronautical Mobile Telemetry",
+"J. Gillis, T. Berry, ITC Proceedings 59",
+2024,
+"Conference",
+"https://repository.arizona.edu/handle/10150/675409?show=full"
+],
+[
+"ITC 2023 proceedings (incl. comparison of two SDRs for aeronautical telemetry)",
+"International Foundation for Telemetering",
+2023,
+"Conference",
+"https://proceedings.com/content/075/075454webtoc.pdf"
+],
+[
+"Design of a Radio Telemetry System for Use by University Rocket Teams (900 MHz, up to 100 km)",
+"T. Francois, T. Montano, ITC Proceedings 57",
+2022,
+"Conference",
+"https://repository.arizona.edu/handle/10150/666950"
+],
+[
+"Doppler profiles and SDR modem testing for LEO links",
+"NASA NTRS (Gannon, Ka-band conf.)",
+2022,
+"Conference",
+"https://ntrs.nasa.gov/api/citations/20220013336/downloads/gannon2022_kaconf_doppler_wcopyright.pdf"
+],
+[
+"Multiple-Input Multiple-Output Systems for Spinning Vehicles",
+"S. Petersen, K. Kosbar, International Telemetering Conference 46",
+2010,
+"Conference",
+"https://scholarsmine.mst.edu/ele_comeng_facwork/6104"
+],
+[
+"Multiple-Input Multiple-Output Systems for Spinning Vehicles (full text)",
+"ITC 2010 proceedings",
+2010,
+"Conference",
+"https://repository.arizona.edu/handle/10150/605956"
+],
+[
+"Phoenix GPS tracking system for sounding rockets and launchers",
+"DLR GSOC",
+2005,
+"Conference",
+"https://www.dlr.de/rb/Portaldata/38/Resources/dokumente/GSOC_dokumente/RB-RFT/ISLT_05.pdf"
+],
+[
+"Telemetry System for Intercollegiate Rocket Engineering Competition Vehicle",
+"S. Kitchen, D. Klinger, K. Kosbar, ITC",
+null,
+"Conference",
+"https://repository.arizona.edu/handle/10150/626955?show=full"
+],
+[
+"IGAS: A Novel GPS Antenna Concept for Spin-Stabilized Sounding Rockets (rate-sensor switched antennas)",
+"M. Markgraf, F. Hassenpflug, J. Ettl, P. Turner, DLR",
+null,
+"Conference",
+"https://core.ac.uk/download/31005321.pdf"
+],
+[
+"Orion-HD high dynamics GPS receiver for sounding rockets",
+"DLR GSOC, AIAA GNC",
+null,
+"Conference",
+"https://www.dlr.de/de/rb/medien/publikationen/publikationen/gsoc-dokumente/aiaa_gnc_035722.pdf/@@download/file"
+],
+[
+"GNSS reception on spinning rockets: diversity architectures (wraparound antennas ITAR restricted)",
+"Conference slides",
+null,
+"Conference",
+"https://cdn-api.swapcard.com/public/files/bcecccca38c54fcc9e5a3f6731514a96.pdf"
+],
+[
+"Vega and Nova flight computers for EuRoC (telemetry and control)",
+"J. Binz, N. Stojoski, L. Jost, arXiv:2511.04725",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2511.04725v1"
+],
+[
+"Software-Defined Radio Payload Design for CubeSat and X-Band Communications",
+"B. L. Lovdahl, Naval Postgraduate School thesis",
+2018,
+"Thesis",
+"https://apps.dtic.mil/sti/pdfs/AD1069657.pdf"
+],
+[
+"Development of a Subsonic Sounding Rocket for Research Flights (live telemetry)",
+"T. W. Bohrer, San José State University",
+2017,
+"Thesis",
+"https://gcp-web.sjsu.edu/ae/docs/project-thesis/Ted.Bohrer%20-%20S17-%20Edited.pdf"
+],
+[
+"Design of circularly polarized omnidirectional microstrip sounding rocket antennas for telemetry and GPS",
+"T. Sullins, University of Alaska Fairbanks (thesis)",
+2001,
+"Thesis",
+"https://scholarworks.alaska.edu/uaf_grad_engineering/200"
+],
+[
+"Telemetry Standards IRIG 106-22 (table of contents, codes for telemetry systems)",
+"Range Commanders Council",
+2022,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/240256873/106-22_Cover_TOC_Changes_Preface.pdf?api=v2"
+],
+[
+"Telemetry Standards IRIG 106-22 Chapter 2 (section 2.5 codes)",
+"Range Commanders Council",
+2022,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/240256873/chapter2.pdf?api=v2"
+],
+[
+"ECSS-E-AS-50-21C Adoption Notice of CCSDS 131.0-B-3",
+"ECSS",
+2021,
+"Standard",
+"https://ecss.nl/wp-content/uploads/2021/03/ECSS-E-AS-50-21C(1March2021).pdf"
+],
+[
+"CCSDS 131.0-P-3.1 draft (document history)",
+"CCSDS",
+2021,
+"Standard",
+"https://public.ccsds.org/review/CCSDS%20131.0-P-3.1/131x0p31.pdf"
+],
+[
+"Telemetry Standards RCC 106-20 Chapter 2 (randomization, frequency considerations)",
+"Range Commanders Council (DTIC AD1103894)",
+2020,
+"Standard",
+"https://apps.dtic.mil/sti/pdfs/AD1103894.pdf"
+],
+[
+"CCSDS 131.0-B-3 TM Synchronization and Channel Coding (ECSS adoption)",
+"CCSDS / ECSS",
+2017,
+"Standard",
+"https://ecss.nl/wp-content/uploads/2020/04/CCSDS-131.0-B-3_forECSS(Draft-16Oct2019).pdf"
+],
+[
+"Telemetry Standards IRIG 106-15 Chapter 2: Transmitter and Receiver Systems (PCM/FM, SOQPSK-TG)",
+"Range Commanders Council",
+2015,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/113019632/chapter2.pdf?api=v2"
+],
+[
+"IRIG 106-15 Appendix R: LDPC Codes for Telemetry Systems",
+"Range Commanders Council",
+2015,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/113019632/appendixr.pdf?api=v2"
+],
+[
+"Telemetry Standards IRIG 106-13 Chapter 2",
+"Range Commanders Council",
+2013,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/113019602/chapter2.pdf?api=v2"
+],
+[
+"Telemetry Standards IRIG 106-11 Chapter 2",
+"Range Commanders Council",
+2011,
+"Standard",
+"https://www.trmc.osd.mil/wiki/download/attachments/113019573/chapter2.pdf?api=v2"
+],
+[
+"CCSDS 131.0-B-2 TM Synchronization and Channel Coding (convolutional, RS, turbo, LDPC)",
+"CCSDS Blue Book",
+2011,
+"Standard",
+"https://public.ccsds.org/Pubs/131x0b2ec1s.pdf"
+],
+[
+"Golden Spike / Aggie Horizon IREC project (telemetry, LoRa recovery rover)",
+"Utah State University",
+2026,
+"Report",
+"https://engineering.usu.edu/mae/students/senior-projects/fall2025-spring2026/projects/golden-spike-aggie-horizon.php"
+],
+[
+"Clemson CURE IREC technical report (SRAD avionics)",
+"Clemson University",
+2025,
+"Report",
+"https://cecas.clemson.edu/rocket/wp-content/uploads/2026/02/CURE-IREC-technical-report-25-1.pdf"
+],
+[
+"Clemson CRE Spaceport America Cup 2024 report",
+"Clemson University",
+2024,
+"Report",
+"https://cecas.clemson.edu/rocket/wp-content/uploads/2026/02/CURE-IREC-technical-report-24.pdf"
+],
+[
+"CCSDS 130.1-G-3 TM Synchronization and Channel Coding: Summary of Concept and Rationale",
+"CCSDS Green Book",
+2020,
+"Report",
+"https://public.ccsds.org/Pubs/130x1g3e1.pdf"
+],
+[
+"A Networked Software-Defined Radio Telemetry Receiver (ARL-TR-8987)",
+"M. J. Grabner et al., US Army Research Laboratory",
+2020,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD1103086.pdf"
+],
+[
+"Wraparound Antenna for S-Band Telemetry (ARMET-TR-18051)",
+"A. Barton, US Army",
+2020,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD1105046.pdf"
+],
+[
+"Blade antennas for an experimental rocket telemetry tracking station (EirSpace)",
+"Grauwin, IEEE MTT-S report",
+2020,
+"Report",
+"https://mtt.org/app/uploads/2020/12/Final_report_Grauwin.pdf"
+],
+[
+"NDRT Telemetry: final report (433 MHz, relay station, GPS)",
+"Notre Dame Rocketry Team",
+2020,
+"Report",
+"https://seniordesign.ee.nd.edu/2020/Design%20Teams/telemetry/FinalReportTelemetry.pdf"
+],
+[
+"NDRT Telemetry: final presentation (circularly polarized patch ground antenna)",
+"Notre Dame Rocketry Team",
+2020,
+"Report",
+"https://seniordesign.ee.nd.edu/2020/Design%20Teams/telemetry/TelemetryFinalPresentation.pdf"
+],
+[
+"Rocket Telemetry System (final design report)",
+"M. Lacek et al., University of Akron",
+2019,
+"Report",
+"https://core.ac.uk/download/232687286.pdf"
+],
+[
+"Sounding Rocket Telemetry Emitter, MID Antenna and Ground Receiver Antennas (2.45 GHz)",
+"A. Marque, A. Ghiotto, IEEE MTT-S student report",
+2014,
+"Report",
+"https://www.mtt.org/app/uploads/2019/01/marquefall14.pdf"
+],
+[
+"Phased array for fast-rolling launch vehicles (omnidirectional about roll axis)",
+"NASA NTRS 20130008796",
+2013,
+"Report",
+"https://ntrs.nasa.gov/citations/20130008796"
+],
+[
+"GPS receivers on sounding rockets: flight experiments (NSROC/Wallops)",
+"NASA NTRS",
+2002,
+"Report",
+"https://ntrs.nasa.gov/api/citations/20020060112/downloads/20020060112.pdf"
+],
+[
+"ARIM-1 sounding rocket design (radio beacon, telemetry link budget)",
+"Alaska Student Rocket Program, NASA NTRS",
+1996,
+"Report",
+"https://ntrs.nasa.gov/api/citations/19960017260/downloads/19960017260.pdf"
+],
+[
+"DSN 810-005 208B: Telemetry Data Decoding",
+"NASA JPL",
+null,
+"Report",
+"https://web.pa.msu.edu/people/edmunds/Saturn/dsn_208b_telemetry_data_decoding.pdf"
+],
+[
+"Telemetry Modernization with Open Architecture SDR Technology",
+"MIT Lincoln Laboratory",
+null,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD1014900.pdf"
+],
+[
+"TEXUS GPS receiver and switchable antenna system flight report",
+"DLR GSOC",
+null,
+"Report",
+"https://www.dlr.de/de/rb/importiert-aus-cxxl/gsoc_dokumente/rb-rft/TMX4-DLR-RP-0001.pdf/@@download/file"
+],
+[
+"Error-statistics of telemetry channels and interleaver performance",
+"DTIC AD0642352",
+null,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD0642352.pdf"
+],
+[
+"US 9,225,464: Method and system for controlling an interleaver (adaptive depth)",
+"USPTO",
+2015,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9225464"
+],
+[
+"US 8,391,387: Multiple transmit antenna interleaver design",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8391387"
+],
+[
+"US 7,716,558: Method and system for adaptive interleaving",
+"USPTO",
+2010,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7716558"
+],
+[
+"US 6,067,646: Method and system for adaptive interleaving",
+"USPTO",
+2000,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6067646"
+],
+[
+"US 4,720,829: Error control encoding system for burst-error fading channels",
+"USPTO",
+1988,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4720829"
+],
+[
+"CCSDS LDPC Encoder block",
+"MathWorks Wireless HDL Toolbox",
+2025,
+"Software",
+"https://www.mathworks.com/help/wireless-hdl/ref/ccsdsldpcencoder.html"
+],
+[
+"Telemetry modernization with open-architecture SDR (project page)",
+"MIT Lincoln Laboratory",
+null,
+"Article",
+"https://www.ll.mit.edu/r-d/projects/telemetry-modernization-open-architecture-software-defined-radio-technology"
+],
+[
+"Portable ground station and LoRa data transmission payload for rocketry",
+"RS DesignSpark",
+null,
+"Article",
+"https://www.rs-online.com/designspark/portable-ground-station-and-data-transmition-payload-for-rocketry"
+]
+],
+"gaps": [
+[
+"Spin-aware coding",
+"Rockets use wraparound antennas or switched blades; adaptive interleavers adapt to SNR/BER, not spin rate.",
+"Set interleaver depth and code rate from IMU spin rate — your patent claim."
+],
+[
+"Low-cost student hardware",
+"Range-grade telemetry (IRIG 106, S-band) is expensive and ITAR-limited.",
+"Sub-GHz ISM + SDR ground station with LDPC/convolutional coding."
+],
+[
+"Measured fade statistics",
+"Few published fade-duration measurements for small rockets.",
+"Spin rig: measure fade period/depth vs roll rate."
+],
+[
+"Recovery beacon",
+"Student teams rely on GPS relays; loss after landing is common.",
+"Low-power beacon + direction finding with the same ground SDR."
+],
+[
+"Doppler and acquisition",
+"Fast re-acquisition after boost is a known problem (DLR GNSS).",
+"Doppler pre-compensation from IMU/GNSS for the downlink."
+]
+],
+"trends": [
+[
+"LDPC in telemetry standards",
+"IRIG 106 and CCSDS adopt LDPC.",
+"Use standard codes as baselines."
+],
+[
+"SDR ground stations",
+"SDR telemetry receivers surveyed (2024) and fielded (ARL, Lincoln Lab).",
+"Build the ground station on Pluto/RTL-SDR."
+],
+[
+"Multi-GNSS on sounding rockets",
+"DLR flight test 2025.",
+"Better position for recovery."
+],
+[
+"Student flight computers",
+"EuRoC Vega/Nova, SRAD avionics reports.",
+"Benchmark against these."
+],
+[
+"MIMO/diversity for spinning vehicles",
+"ITC 2010 onward.",
+"Two-antenna diversity as a second option."
+]
+]
+}

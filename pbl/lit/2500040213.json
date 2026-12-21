@@ -1,0 +1,439 @@
+{
+"reg": "2500040213",
+"project": "SafeStop: wireless emergency-stop button",
+"updated": "2026-12-21",
+"refs": [
+[
+"5G URLLC for worker safety in integrated manufacturing systems",
+"Journal of Communication and Information Systems (SBrT)",
+2024,
+"Journal",
+"https://jcis.sbrt.org.br/jcis/article/download/943/639/4621"
+],
+[
+"Efficient Decoders for Short Block Length Codes in 6G URLLC",
+"C. Yue, V. Miloslavskaya, M. Shirvanimoghaddam, B. Vucetic, Y. Li",
+2023,
+"Journal",
+"https://arxiv.org/abs/2206.09572v2"
+],
+[
+"Performance of 5G Trials for Industrial Automation",
+"RWTH Aachen WZL, Electronics 11(3):412",
+2022,
+"Journal",
+"https://mdpi.com/2079-9292/11/3/412"
+],
+[
+"Improving IEEE 802.11be PHY reliability for factory automation (LDPC vs NR polar)",
+"Sensors (PMC8587646)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8587646"
+],
+[
+"A Survey on the Application of WirelessHART for Industrial Process Monitoring and Control",
+"P. Arun Mozhi Devan et al., Sensors 21(15):4951",
+2021,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8347440/"
+],
+[
+"Survey on Wireless Technology Trade-Offs for the Industrial Internet of Things",
+"Sensors 20(2):488",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7013676"
+],
+[
+"Efficient Error-Correcting Codes in the Short Blocklength Regime",
+"M. C. Coşkun, G. Durisi, T. Jerkovits, G. Liva, W. Ryan, B. Stein, F. Steiner, Physical Communication",
+2019,
+"Journal",
+"https://ar5iv.arxiv.org/html/1812.08562"
+],
+[
+"Short Block-length Codes for Ultra-Reliable Low Latency Communications",
+"M. Shirvanimoghaddam et al., IEEE Communications Magazine",
+2019,
+"Journal",
+"https://arxiv.org/pdf/1802.09166"
+],
+[
+"Wireless Network Design for Control Systems: A Survey",
+"P. Park, S. Coleri Ergen, C. Fischione, C. Lu, K. H. Johansson, IEEE Comms Surveys & Tutorials",
+2018,
+"Journal",
+"https://arxiv.org/pdf/1708.07353"
+],
+[
+"Seamless redundancy with simultaneous dual-band Wi-Fi for industrial reliability",
+"IEEE Trans. Industrial Informatics 13(2)",
+2017,
+"Journal",
+"https://publications.cnr.it/api/v1/documents/download/166761"
+],
+[
+"Toward Massive, Ultrareliable, and Low-Latency Wireless Communication With Short Packets",
+"G. Durisi, T. Koch, P. Popovski, Proceedings of the IEEE 104(9)",
+2016,
+"Journal",
+"https://arxiv.org/pdf/1504.06526"
+],
+[
+"Routing and Scheduling Algorithms for WirelessHART Networks: A Survey",
+"M. Nobre, I. Silva, L. A. Guedes, Sensors 15",
+2015,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4481989/"
+],
+[
+"Channel Coding Rate in the Finite Blocklength Regime",
+"Y. Polyanskiy, H. V. Poor, S. Verdú, IEEE Trans. Information Theory 56(5)",
+2010,
+"Journal",
+"https://www.math.chalmers.se/~hegarty/finite_block.pdf"
+],
+[
+"Low Latency Decoder for Short Blocklength Polar Codes",
+"H. Gamage, V. Ranasinghe, N. Rajatheva, M. Latva-aho, arXiv:1911.03201",
+2020,
+"Conference",
+"https://arxiv.org/pdf/1911.03201"
+],
+[
+"Low-latency diversity in cooperative 802.15.4 networks for industrial control",
+"B. Kilberg et al., IEEE ETFA",
+2018,
+"Conference",
+"https://people.eecs.berkeley.edu/~pister/publications/2018/KilbergETFA2018_Low_Latency.pdf"
+],
+[
+"Multi Channel Performance of Dual Band Low Power Wireless Network (900 MHz vs 2.4 GHz)",
+"S. Yin, O. Gnawali, P. Sommer, B. Kusy, IEEE MASS",
+2014,
+"Conference",
+"https://www2.cs.uh.edu/%7egnawali/papers/dualband-mass2014.pdf"
+],
+[
+"Dual radio architecture for reliable WSNs with widely spaced frequencies",
+"B. Kusy et al., IPSN",
+2011,
+"Conference",
+"https://cgi.cse.unsw.edu.au/~wenh/kusy_ipsn11.pdf"
+],
+[
+"Wireless Communication in Process Automation: A Survey of Opportunities, Requirements, Concerns and Challenges",
+"W. Ikram, N. F. Thornhill, Control 2010",
+2010,
+"Conference",
+"https://library.e.abb.com/public/23a2f04bb2fb461f85257bc60066ccdd/Wireless%20Communication%20in%20Process%20Automation%20A%20Survey%20of%20Opportunities.pdf"
+],
+[
+"A Comprehensive Survey of 5G URLLC and Challenges in the 6G Era",
+"arXiv:2508.20205",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2508.20205"
+],
+[
+"Finite-blocklength information theory: approximations and bounds (survey)",
+"arXiv:2504.07743",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2504.07743v2"
+],
+[
+"Low-Latency Software Polar Encoders and Decoders for Short Blocklengths (ISTC 2025 contest)",
+"M. Leonardon et al., arXiv:2507.04734",
+2025,
+"Preprint",
+"https://web3.arxiv.org/abs/2507.04734"
+],
+[
+"Frequency diversity with ordinary Wi-Fi adapters via PRP-style duplication",
+"arXiv:2512.03569",
+2025,
+"Preprint",
+"https://arxiv.org/html/2512.03569v1"
+],
+[
+"Measurements of the Safety Function Response Time on a Private 5G and IO-Link Wireless Testbed",
+"H. Beuster, K. Tebbe, T. Doebbert, G. Scholl, arXiv:2407.15177",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2407.15177"
+],
+[
+"On the Performance of Short Binary BCH Codes for Ultra-Low Latency Wireless Communications",
+"arXiv:2412.18725",
+2024,
+"Preprint",
+"https://arxiv.org/pdf/2412.18725"
+],
+[
+"A Golden Decade of Polar Codes: From Basic Principle to 5G Applications",
+"arXiv:2303.14614",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2303.14614"
+],
+[
+"Deployment of Polar Codes for Mission-Critical Machine-Type Communication Over Wireless Networks",
+"arXiv:2110.02938",
+2021,
+"Preprint",
+"https://arxiv.org/abs/2110.02938"
+],
+[
+"Analysis of Outage Latency and Throughput in Industrial Factory 5G TDD Deployments",
+"A. A. Esswie, K. I. Pedersen, arXiv:2012.05507",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2012.05507"
+],
+[
+"Wireless Avionics Intra-Communications: A Survey of Benefits, Challenges, and Solutions",
+"arXiv:2006.12060",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2006.12060"
+],
+[
+"Reliability and Error Burst Length Analysis of Wireless Multi-Connectivity",
+"arXiv:1909.03875",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1909.03875"
+],
+[
+"Multi-connectivity with diversity combining for URLLC in WLAN (thesis)",
+"TU Dresden",
+2024,
+"Thesis",
+"https://tud.qucosa.de/api/qucosa%3A94120/attachment/ATT-0/"
+],
+[
+"Finite blocklength references (PPV, Polyanskiy thesis, Durisi et al.)",
+"TU Berlin CommIT",
+null,
+"Book",
+"https://commit-web.commit.tu-berlin.de/en/book/ita/chapter/ch26/section/references"
+],
+[
+"PROFIsafe (IEC 61784-3-3, SIL 3/PL e, wireless black channel)",
+"PI PROFIBUS & PROFINET International",
+null,
+"Standard",
+"https://profibus.com/profisafe"
+],
+[
+"Finite-Blocklength Wireless Communications: From Nonasymptotic Bounds to Normal Approximations for MIMO Fading",
+"T. Koch, workshop slides",
+2026,
+"Report",
+"https://www.cel.kit.edu/download/koch.pdf"
+],
+[
+"Redundancy Concepts to Increase Transmission Reliability in Wireless Industrial LANs",
+"A. Willig, TKN-05-002",
+2005,
+"Report",
+"https://www.tkn.tu-berlin.de/bib/willig2005redundancy/willig2005redundancy.pdf"
+],
+[
+"Accelerate factory automation with 5G URLLC (PROFIsafe over 5G, Audi robot cell)",
+"Ericsson case study",
+2020,
+"Whitepaper",
+"https://www.ericsson.com/en/cases/2020/accelerate-factory-automation-with-5g-urllc"
+],
+[
+"Safety Integrated: Introduction and Terminology for Functional Safety of Machines (ISO 13849-1, IEC 62061)",
+"Siemens reference manual",
+2020,
+"Whitepaper",
+"https://assets.new.siemens.com/siemens/assets/api/uuid:538c0aa8773783ef69be1d3077072688a1f1520f/introduction-terminology-for-functional-safety-of-machines-syste.pdf"
+],
+[
+"Functional safety standards guide (IEC 61508, ISO 12100, ISO 13849, ISO 13850)",
+"ifm electronic",
+null,
+"Whitepaper",
+"https://www.ifm.com/ae/en/shared/technologies/safety/functional-safety"
+],
+[
+"Wireless safety and emergency stop solutions brochure",
+"Cattron (MHI)",
+null,
+"Whitepaper",
+"https://og.mhi.org/media/members/115221/133614787380689865.pdf"
+],
+[
+"Black channel principle (IEC 61508; CRC and watchdog monitoring)",
+"Phoenix Contact",
+null,
+"Whitepaper",
+"https://www.phoenixcontact.com/en-gb/black-channel-principle"
+],
+[
+"PROFIsafe in drive systems (SIL3, PL e, black channel)",
+"SEW-EURODRIVE manual",
+null,
+"Whitepaper",
+"https://download.sew-eurodrive.com/download/html/27788598/en-EN/2836595687528367412363.html"
+],
+[
+"SAFEMASTER W wireless emergency stop (Cat 4 / PL e, SIL 3)",
+"DOLD",
+null,
+"Datasheet",
+"https://www.dold.com/wireless-safety/en/wireless-emergency-stop/"
+],
+[
+"RE 5910 / BI 5910 wireless E-stop system (EN ISO 13849-1, IEC 61508, EN ISO 13850)",
+"DOLD",
+null,
+"Datasheet",
+"https://www.dold.com/en/products/relay-modules/safety-technology/wireless-safety-system/wireless-emergency-stop/re-5910"
+],
+[
+"RE 6900 radio control with E-stop (433/869 MHz, SIL 3)",
+"DOLD / DirectIndustry",
+null,
+"Datasheet",
+"https://www.directindustry.com/prod/dold/product-13616-2829684.html"
+],
+[
+"Safe-E-Stop SIL3 wireless emergency stop system",
+"Cattron",
+null,
+"Datasheet",
+"https://www.automate.org/products/cattron/safe-e-stop-sil3-wireless-emergency-stop-system"
+],
+[
+"US 12,199,918: RF adaptive diversity for maximizing capacity",
+"USPTO",
+2025,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12199918"
+],
+[
+"US 11,515,895: Block code encoding/decoding for short URLLC codes (BCH, TBCC, OSD)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11515895"
+],
+[
+"US 11,012,185: Encoding and decoding using polar code (3GPP NR control channel)",
+"USPTO",
+2021,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11012185"
+],
+[
+"US 10,782,665: Wireless emergency stop systems for a machine safety interface",
+"USPTO",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10782665"
+],
+[
+"US 9,572,198: Inter-technology diversity in wireless communications",
+"USPTO",
+2017,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9572198"
+],
+[
+"Cutting the Cord on Safety: why wireless E-stops are the missing link in robotic operations",
+"Cattron blog",
+2026,
+"Article",
+"https://www.cattron.com/about-us/blog/cutting-the-cord-on-safety-why-wireless-e-stops-are-the-missing-link-in-robotic-operations/"
+],
+[
+"Functional safety requirements for industrial machinery (IEC 61508, ISO 13849, SIL vs PL)",
+"RS DesignSpark",
+null,
+"Article",
+"https://www.rs-online.com/designspark/functional-safety-requirements-for-industrial-machinery"
+],
+[
+"Component designs to satisfy functional safety standards (SIL PFD table)",
+"DigiKey eMag Safety Vol 1",
+null,
+"Article",
+"https://emedia.digikey.com/view/525945587/26-27"
+],
+[
+"Wireless E-Stop Button (Laird Safe-E-Stop, EtherNet/IP status)",
+"Automation World",
+null,
+"Article",
+"https://www.automationworld.com/products/control/product/13317834/wireless-estop-button"
+],
+[
+"Profisafe (overview; IEC 61508, IEC 62061, ISO 13849 basis)",
+"Wikipedia",
+null,
+"Article",
+"https://wikipedia.com/wiki/Profisafe"
+]
+],
+"gaps": [
+[
+"Joint coding across bands",
+"Commercial wireless e-stops and dual-band studies use duplication (same packet twice).",
+"Split one short code across two bands and decode jointly — your patent claim."
+],
+[
+"Measured tail latency",
+"Vendors quote SIL/PL; little open data on stop-arrival latency distributions.",
+"Millions of trials; report P(late stop) vs deadline."
+],
+[
+"Heartbeat sizing",
+"Black-channel watchdogs exist, but heartbeat rate vs false-trip trade-off is rarely published.",
+"Optimise heartbeat period vs nuisance trips."
+],
+[
+"Short-code choice on MCUs",
+"Polar/BCH/TBCC compared mostly in simulation.",
+"Implement BCH(63,x) and polar(64) on MCU; compare latency/BLER."
+],
+[
+"Certification path",
+"Research prototypes cannot claim SIL/PL.",
+"Map design to IEC 61508 / ISO 13849 concepts; clearly label as prototype."
+]
+],
+"trends": [
+[
+"URLLC short codes",
+"Polar, BCH+OSD, TBCC surveys (2018–2025).",
+"Pick a code with near-ML decoding at n≤128."
+],
+[
+"Finite-blocklength theory",
+"PPV bounds (2010) and normal approximations.",
+"Benchmark your code against the bound."
+],
+[
+"Wireless functional safety products",
+"SIL 3 wireless e-stops (DOLD, Cattron).",
+"Benchmarks for requirements."
+],
+[
+"Multi-connectivity/diversity",
+"Dual-band Wi-Fi and LTE+Wi-Fi duplication.",
+"Justify two-band architecture."
+],
+[
+"Black-channel safety protocols",
+"PROFIsafe over wireless.",
+"Use CRC + sequence + watchdog layer."
+]
+]
+}
