@@ -1,0 +1,418 @@
+{
+"reg": "2500040109",
+"project": "BikeTalk: two-wheeler hazard broadcast",
+"updated": "2026-12-21",
+"refs": [
+[
+"Effect Analysis of the V2X Motorcycle Safety Warning System on Collision Prevention at Intersections – Field Trial (Taiwan)",
+"T.-P. Hsu, S.-Y. Chao, W.-L. Hsiao, J. Eastern Asia Soc. Transp. Studies 15:2595–2605",
+2024,
+"Journal",
+"https://www.jstage.jst.go.jp/article/easts/15/0/15_2595/_article/-char/en"
+],
+[
+"DSRC Versus LTE-V2X: Empirical Performance Analysis of Direct Vehicular Communication Technologies",
+"IEEE Trans. Intelligent Transportation Systems (IEEE Xplore 10056390)",
+2023,
+"Journal",
+"https://ieeexplore.ieee.org/document/10056390"
+],
+[
+"Gated Recurrent Unit for Fall Detection on Motorcycle Smart Helmet with Accelerometer",
+"A. G. Putrada, Indonesian Journal on Computing 7(3)",
+2022,
+"Journal",
+"https://garuda.kemdiktisaintek.go.id/documents/detail/3232870"
+],
+[
+"Dataset on powered two wheelers fall and critical events detection",
+"A. Boubezoul et al., Data in Brief",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6660605/"
+],
+[
+"Multiple-Symbol Differential Sphere Detection and Decision-Feedback Differential Detection for Differential QAM",
+"C. Xu, S. X. Ng, L. Hanzo, IEEE Trans. Vehicular Technology 65(10):8345",
+2016,
+"Journal",
+"https://www.southampton.ac.uk/~sxn/paper/201610_tvt.pdf"
+],
+[
+"DQPSK with diversity and LDPC at low SNR in fast fading OFDM",
+"ETRI Journal (KoreaScience)",
+2016,
+"Journal",
+"https://koreascience.kr/article/JAKO201650661372123.pdf"
+],
+[
+"Smart Helmet Airbag System with IMU-based fall detection",
+"EPJ Web of Conferences (RIACT 2026)",
+2026,
+"Conference",
+"https://www.epj-conferences.org/articles/epjconf/pdf/2026/23/epjconf_riact2026_03001.pdf"
+],
+[
+"Preliminary Comparison of Empirical Performance Between DSRC and C-V2X for Emergency Response Applications",
+"R. V. C. Raro et al., University of the Philippines, ISMAC",
+2025,
+"Conference",
+"https://ismac2025.eee.upd.edu.ph/wp-content/uploads/2025/08/p104-raro.pdf"
+],
+[
+"Coexistence of DSRC and C-V2X: channel allocation in highway and urban scenarios",
+"NSF PAR 10581529",
+2024,
+"Conference",
+"https://par.nsf.gov//servlets/purl/10581529"
+],
+[
+"Automatic crash detection system for two-wheeled vehicles: design and experimental validation",
+"S. Gelmini, S. Strada, M. Tanelli, S. Savaresi, C. De Tommasi, IFAC-PapersOnLine",
+2019,
+"Conference",
+"https://re.public.polimi.it/retrieve/e0c31c10-5add-4599-e053-1705fe0aef77/1-s2.0-S2405896319307025-main.pdf"
+],
+[
+"IPv6 communication platform for connected bikes and warning services (prototype tests)",
+"J. Santa et al., Univ. Cartagena, VEHICULAR 2017",
+2017,
+"Conference",
+"https://girtel.upct.es/~jsanta/doc/VEHICULAR2017.pdf"
+],
+[
+"Bit error rate performance of pi/4-DQPSK in a frequency-selective fast Rayleigh fading channel",
+"NASA NTRS",
+1992,
+"Conference",
+"https://ntrs.nasa.gov/citations/19920031638"
+],
+[
+"VRU awareness messages (VAM) and CAM with LTE-V2X prototypes: field tests",
+"University of Modena and Reggio Emilia",
+null,
+"Conference",
+"https://www.vehicomlab.unimore.it/site/home/publications/documento580078685.html"
+],
+[
+"Low-complexity fall detection algorithm for powered two-wheelers (accelerometer + gyroscope)",
+"SATIE, ENS Paris-Saclay / IFSTTAR",
+null,
+"Conference",
+"https://satie.ens-paris-saclay.fr/en/node/2350"
+],
+[
+"Decision Feedback Differential Detection for Reconfigurable Intelligent Surfaces (Doppler error floors)",
+"arXiv:2607.00121",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2607.00121"
+],
+[
+"DSRC & C-V2X Comparison for Connected and Automated Vehicles in Different Traffic Scenarios",
+"arXiv:2203.12553",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2203.12553"
+],
+[
+"Motorcycle crash detection through dynamical analysis (automatic eCall for two-wheelers)",
+"Politecnico di Milano, arXiv:1907.09453",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1907.09453"
+],
+[
+"Differential dual-hop relaying over time-varying Rayleigh fading: error floor and multiple-symbol detection",
+"arXiv:1407.1360",
+2014,
+"Preprint",
+"https://www.arxiv.org/pdf/1407.1360"
+],
+[
+"Differential Dual-Hop Relaying over Time-Varying Rayleigh-Fading Channels",
+"arXiv:1403.5330",
+2014,
+"Preprint",
+"https://arxiv.org/pdf/1403.5330"
+],
+[
+"Performance evaluation of differential modulation in fast fading (MSDSD, ITU VehA)",
+"M. Hofer, TU Wien diploma thesis",
+2013,
+"Thesis",
+"https://repositum.tuwien.at/bitstream/20.500.12708/13182/2/Hofer%20Markus%20-%202013%20-%20Performance%20evaluation%20of%20differential%20modulation%20in...pdf"
+],
+[
+"Bicycle accident detection with IMU and three-layer algorithm (MSc thesis)",
+"TU Delft",
+null,
+"Thesis",
+"https://repository.tudelft.nl/file/File_9aa5f68b-ed42-4b59-abc1-dd9b970ef66e?preview=1"
+],
+[
+"Motorcycle accident detection with helmet IMU (undergraduate monograph)",
+"R. L. Gouvea, Universidade de São Paulo",
+null,
+"Thesis",
+"https://repositorio.usp.br/directbitstream/c7b9e50c-f089-4b36-a907-d6b50b5b8d89/Rodrigo%20Lara%20Gouvea%20-%20monografia.pdf"
+],
+[
+"Error performance of DPSK signals in frequency-selective Rayleigh fading channels (MSc thesis)",
+"W. Liu, Simon Fraser University",
+null,
+"Thesis",
+"https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/5709/b1523342x.pdf"
+],
+[
+"Connected Motorcycle Safety: summary report (C-ITS trial with Cohda OBUs)",
+"iMOVE CRC / La Trobe University",
+2025,
+"Report",
+"https://imoveaustralia.com/wp-content/uploads/2025/11/Connected-motorcycle-safety-summary-report-whole-of-project.pdf"
+],
+[
+"Connected Motorcycle Safety: appendices (FCW, blind-side, lane-change use cases)",
+"iMOVE CRC",
+2025,
+"Report",
+"https://imoveaustralia.com/wp-content/uploads/2025/11/Connected-motorcycle-safety-report-appendices.pdf"
+],
+[
+"Technical report on C-V2X enabled use cases for powered two-wheelers with a focus on safety",
+"5GAA and Connected Motorcycle Consortium",
+2023,
+"Report",
+"https://5gaa.org/content/uploads/2023/11/5gaa-wi-cptw-236691-technical-report-c-v2x-enabled-ucs-for-ptw.pdf"
+],
+[
+"C-V2X-enabled Use Cases for Powered Two-Wheelers (summary page)",
+"5GAA",
+2023,
+"Report",
+"https://5gaa.org/c-v2x-enabled-use-cases-for-powered-two-wheelers-with-a-focus-on-safety-aspects/"
+],
+[
+"An On-Road Evaluation of Connected Motorcycle Crash Warning Interface",
+"US DOT ITS Knowledge Resources",
+2017,
+"Report",
+"https://www.itskrs.its.dot.gov/2017-b01128"
+],
+[
+"Connected Motorcycle Crash Warning Interfaces (final research report)",
+"Virginia Tech Transportation Institute for US DOT",
+2016,
+"Report",
+"https://rosap.ntl.bts.gov/view/dot/30671/dot_30671_DS1.pdf"
+],
+[
+"Noncoherent vs coherent detection error floors for large fdTb (F-QPSK, π/4-DQPSK)",
+"NASA NTRS",
+1994,
+"Report",
+"https://ntrs.nasa.gov/api/citations/19940018345/downloads/19940018345.pdf"
+],
+[
+"Path Prediction for PTWs (white paper)",
+"Connected Motorcycle Consortium and CAR 2 CAR Communication Consortium",
+2023,
+"Whitepaper",
+"https://www.car-2-car.org/fileadmin/documents/General_Documents/C2CCC_CMC_WP_2303_PTW_PathPrediction_V1.1.pdf"
+],
+[
+"C-V2X delivers outstanding performance for automotive safety (5GAA field comparison)",
+"Qualcomm OnQ",
+2020,
+"Whitepaper",
+"https://www.qualcomm.com/news/onq/2020/11/c-v2x-delivers-outstanding-performance-automotive-safety"
+],
+[
+"Let's set the record straight on C-V2X",
+"Qualcomm OnQ",
+2018,
+"Whitepaper",
+"https://www.qualcomm.com/news/onq/2018/04/lets-set-record-straight-c-v2x"
+],
+[
+"Bikes That Talk, Roads That Listen: Murata V2X for micromobility",
+"Murata",
+null,
+"Whitepaper",
+"https://www.murata.com/en-eu/s/blog/USE-CASE-How Murata-V2X-is-Transforming-Micromobility-Safety.html"
+],
+[
+"US 10,390,579: Helmet with automatic emergency processing",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10390579"
+],
+[
+"US 10,897,947: Smart helmet fall detection method and smart helmet",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10897947"
+],
+[
+"US 8,275,055: Receiver for differentially modulated multicarrier signals (iterative DQPSK detection in fast fading)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8275055"
+],
+[
+"Over 3.3 lakh deaths in two-wheeler accidents 2019–23; 45% of road deaths in 2023",
+"Daily Excelsior (PTI, MoRTH data)",
+2025,
+"Article",
+"https://www.dailyexcelsior.com/over-3-3-lakh-deaths-in-2-wheeler-accidents-from-2019-23-govt-working-to-make-roads-safer-gadkari/"
+],
+[
+"Why 9 bike riders die every hour (IndiaSpend analysis of MoRTH data)",
+"The News Minute",
+2025,
+"Article",
+"https://www.thenewsminute.com/news/why-9-bike-riders-die-every-hour"
+],
+[
+"More two-wheelers, gig workers under pressure: In India, 9 bike riders die every hour",
+"Newslaundry / IndiaSpend",
+2025,
+"Article",
+"https://www.newslaundry.com/2025/11/10/more-two-wheelers-gig-workers-under-pressure-in-india-9-bike-riders-die-every-hour"
+],
+[
+"Indian roads are deadliest for pedestrians and two-wheeler riders",
+"Scroll.in",
+2025,
+"Article",
+"https://scroll.in/article/1088373/indian-roads-are-deadliest-for-pedestrians-two-wheeler-riders"
+],
+[
+"India is seeing fewer but more deadly road accidents",
+"The News Minute",
+2024,
+"Article",
+"https://www.thenewsminute.com/news/india-is-seeing-fewer-but-more-deadly-road-accidents"
+],
+[
+"Using C-ITS to make motorcyclists safer (project outcomes)",
+"iMOVE Australia",
+2023,
+"Article",
+"https://imoveaustralia.com/project/project-outcomes/using-c-its-to-make-motorcyclists-safer/"
+],
+[
+"Road Accidents in India 2022: two-wheelers 44.5% of fatalities (summary)",
+"Drishti IAS (from MoRTH report)",
+2023,
+"Article",
+"https://www.drishtiias.com/daily-updates/daily-news-analysis/road-accidents-in-india-2022/print_manually"
+],
+[
+"Share of deaths in road accidents in India 2022 by motor vehicle type",
+"Statista",
+2023,
+"Article",
+"https://www.statista.com/statistics/751368/india-fatal-road-accidents-share-by-motor-vehicle-type/"
+],
+[
+"Road accidents in India 2022: 1.68 lakh deaths; two-wheelers 44.5% (MoRTH report coverage)",
+"Deccan Herald",
+2023,
+"Article",
+"https://www.deccanherald.com/india/in-2022-most-accidents-reported-from-6-pm-9-pm-2753697"
+],
+[
+"CMC Continues after Milestone Achievement (CMC Basic Specification, Dec 2020)",
+"Honda news release",
+2021,
+"Article",
+"https://global.honda/newsroom/news/2021/2210129eng.html"
+],
+[
+"BMW Motorrad expands cooperation in the Connected Motorcycle Consortium",
+"BMW Group PressClub",
+2021,
+"Article",
+"https://www.press.bmwgroup.com/global/article/detail/T0325120EN/bmw-motorrad-expands-cooperation-in-the-connected-motorcycle-consortium-cmc"
+],
+[
+"BMW Group cars and motorcycles that talk to each other (simTD field trial)",
+"BMW Group",
+2013,
+"Article",
+"https://press.bmwgroup.com/global/article/detail/T0142972EN/bmw-group-cars-and-motorcycles-that-talk-to-each-other-demonstrate-new-ways-to-safer-and-more"
+],
+[
+"Taking a Deep Dive into New V2X Architectures",
+"Mouser Electronics",
+null,
+"Article",
+"https://www.mouser.com/applications/new-v2x-architectures"
+],
+[
+"Car-to-bike connectivity could help save lives",
+"ViaMichelin magazine",
+null,
+"Article",
+"https://www.viamichelin.com/magazine/?p=10659"
+]
+],
+"gaps": [
+[
+"Cost for Indian two-wheelers",
+"CMC/5GAA/iMOVE trials use DSRC or C-V2X OBUs on large motorcycles; too costly for 100–150 cc bikes.",
+"A sub-₹1,000 helmet/handlebar unit with a simple radio."
+],
+[
+"Speed-scaled warning range",
+"Warnings are mostly fixed-range or time-to-collision with GPS; no speed-scaled broadcast power/hop rule found.",
+"Set range from the rider's measured speed (patent claim)."
+],
+[
+"Waveform for fast fading",
+"DQPSK error floors under high Doppler are well studied in theory but rarely tested for 2.4 GHz/sub-GHz two-wheeler links.",
+"Measure delivery rate vs speed and traffic density; consider multiple-symbol detection."
+],
+[
+"Mixed Indian traffic",
+"Field trials are in Taiwan, Australia, Europe, US; none in dense Indian mixed traffic.",
+"Field trials on campus roads and city traffic."
+],
+[
+"False alarms",
+"Fall-detection datasets exist, but false-warning rates in stop-go traffic are seldom reported.",
+"Report false warnings per hour of riding."
+]
+],
+"trends": [
+[
+"Motorcycle-specific V2X",
+"CMC Basic Specification (2020), 5GAA PTW report (2023), PTW path prediction (2023).",
+"Follow their use-case definitions."
+],
+[
+"C-V2X over DSRC",
+"Field tests favour C-V2X; FCC 5.9 GHz reallocation (2020).",
+"Note: your low-cost radio is a complementary path."
+],
+[
+"IMU crash/fall detection",
+"Threshold and GRU methods (2013–2026).",
+"Trigger logic for your warning."
+],
+[
+"VRU protection",
+"ETSI VAM, micromobility V2X (2020s).",
+"Position BikeTalk as VRU safety."
+],
+[
+"India road-safety data",
+"Two-wheelers ~45% of deaths (MoRTH 2023).",
+"Problem statement and impact."
+]
+]
+}
