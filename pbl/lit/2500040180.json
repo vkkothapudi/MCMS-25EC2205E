@@ -1,0 +1,411 @@
+{
+"reg": "2500040180",
+"project": "CSI Guardian: Wi-Fi fall and breathing monitor",
+"updated": "2026-12-21",
+"refs": [
+[
+"A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects",
+"F. Wang, T. Zhang, W. Xi et al., IEEE Comms Surveys & Tutorials",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2503.08008v4"
+],
+[
+"High-Fidelity and Location-Robust Respiratory Waveform Monitoring with Single-Antenna WiFi",
+"H. Wang, J. Liu, Y. He et al., IEEE IoT Journal (arXiv:2604.20397)",
+2026,
+"Journal",
+"https://arxiv.org/pdf/2604.20397v1"
+],
+[
+"DapFall: Dynamic Amplitude Probability Density Profile-Based Wi-Fi CSI Sensing for Fall Detection (cross-environment)",
+"IEEE journal (IEEE Xplore 10908555)",
+2025,
+"Journal",
+"https://ieeexplore.ieee.org/document/10908555"
+],
+[
+"Real-Time Fall Detection Using Smartphone Accelerometers and WiFi Channel State Information",
+"L. Wang, D. Su, A. Zhang et al., IEEE Sensors Journal (arXiv:2412.09980)",
+2024,
+"Journal",
+"https://arxiv.org/pdf/2412.09980"
+],
+[
+"XFall: Domain Adaptive Wi-Fi-Based Fall Detection With Cross-Modal Supervision",
+"G. Chi, G. Zhang, X. Ding et al., IEEE JSAC 42(9):2457",
+2024,
+"Journal",
+"https://tns.thss.tsinghua.edu.cn/~guoxuan/assets/pdf/Paper-XFall.pdf"
+],
+[
+"An Overview on IEEE 802.11bf: WLAN Sensing",
+"R. Du, H. Hua, H. Xie et al., IEEE Comms Surveys & Tutorials (arXiv:2310.17661)",
+2024,
+"Journal",
+"https://arxiv.org/pdf/2310.17661.pdf"
+],
+[
+"IEEE 802.11bf: Enabling the Widespread Adoption of Wi-Fi Sensing",
+"T. Ropitault, S. Blandino, A. Sahoo, N. T. Golmie, NIST",
+2024,
+"Journal",
+"https://www.nist.gov/node/1742991"
+],
+[
+"Few-shot / cross-domain CSI human activity recognition review",
+"Artificial Intelligence Review",
+2024,
+"Journal",
+"https://link.springer.com/article/10.1007/s10462-024-10812-4"
+],
+[
+"Sleep respiration-rate monitoring with ESP32 Wi-Fi CSI (MAD 2.60 bpm)",
+"Applied Sciences 14(15):6458",
+2024,
+"Journal",
+"https://mdpi.com/2076-3417/14/15/6458"
+],
+[
+"Fall detection from Doppler signatures on a CW probe (LSTM/CNN)",
+"Sensors (PMC9858740)",
+2023,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC9858740"
+],
+[
+"Deep Learning Based Fall Detection Using WiFi Channel State Information (700+ samples, 4 environments)",
+"Y. Chu, K. Cumanan, S. K. Sankarpandi, S. Smith, O. A. Dobre, IEEE Access 11:83763–83780",
+2023,
+"Journal",
+"https://eprints.whiterose.ac.uk/202278/8/Deep_Learning_Based_Fall_Detection_Using_WiFi_Channel_State_Information.pdf"
+],
+[
+"Wi-Fi Sensing Based on IEEE 802.11bf",
+"IEEE Communications Magazine (DOI 10.1109/MCOM.007.2200347)",
+2023,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10485775"
+],
+[
+"Commodity WiFi sensing systems survey (activity, objects, localization)",
+"NSF PAR 10473796",
+2023,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10473796"
+],
+[
+"COVID-Beat: contactless breath monitoring with ESP32 CSI",
+"Journal of Computational Design and Engineering 9(3):992",
+2022,
+"Journal",
+"https://academic.oup.com/jcde/article/9/3/992/6590610"
+],
+[
+"Respiration rate monitoring with commercial Wi-Fi using Doppler energy",
+"Sensors (PMC8157398)",
+2021,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8157398"
+],
+[
+"Prevalence of falls and visual impairment in elderly in homes for the aged, Hyderabad, India",
+"Indian Journal of Ophthalmology (PMC7414840)",
+2020,
+"Journal",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7414840"
+],
+[
+"Monitoring Vital Signs and Postures During Sleep Using WiFi Signals",
+"J. Liu, Y. Chen, Y. Wang et al., IEEE IoT Journal 5(3):2071",
+2018,
+"Journal",
+"https://www.winlab.rutgers.edu/~yychen/papers/Monitoring%20Vital%20Signs%20and%20Postures%20During%20Sleep%20Using%20WiFi%20Signals.pdf"
+],
+[
+"WiFall: Device-free fall detection by wireless networks",
+"Y. Wang, K. Wu, L. M. Ni, IEEE Trans. Mobile Computing 16(2):581–594",
+2017,
+"Journal",
+"https://arxiv.org/pdf/1901.00715"
+],
+[
+"RT-Fall: A real-time and contactless fall detection system with commodity WiFi devices",
+"H. Wang, D. Zhang, Y. Wang, J. Ma, Y. Wang, S. Li, IEEE Trans. Mobile Computing 16(2):511–526",
+2017,
+"Journal",
+"https://patents.google.com/patent/US10531817"
+],
+[
+"Real-Time Human Activity Detection Using Wi-Fi CSI and LSTM on Edge Devices (ESP32, Raspberry Pi; Hyderabad)",
+"R. Kumar R. et al., VNRVJIET / VIT-AP, Atlantis Press",
+2025,
+"Conference",
+"https://www.atlantis-press.com/article/126021002.pdf"
+],
+[
+"Low-cost fall detection with ESP32-S3 CSI and LSTM",
+"S. Liu et al., SPIE",
+2024,
+"Conference",
+"https://ebooks.spiedigitallibrary.org/profile/Shaojiang.Liu-4406190"
+],
+[
+"SiFall: Practical Online Fall Detection with RF Sensing (falls as out-of-distribution)",
+"arXiv:2301.03773 (ACM SenSys)",
+2023,
+"Conference",
+"https://ui.adsabs.harvard.edu/abs/2023arXiv230103773J/abstract"
+],
+[
+"TaFall: Balance-Informed Fall Detection via Passive Thermal Sensing (related work on WiFi falls)",
+"arXiv:2604.09693",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2604.09693"
+],
+[
+"Robust Cross-Domain WiFi Fall Detection via Physics-Driven Attention-Enhanced Transformers",
+"arXiv:2605.00869",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2605.00869"
+],
+[
+"A Proof-of-Concept Study of Wi-Fi CSI-Based Fall Detection Using ESP32 Devices",
+"arXiv:2611.15532",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2611.15532"
+],
+[
+"Privacy-Preserving Bathroom Monitoring for Elderly Emergencies Using PIR and LiDAR (ESP32-S3)",
+"arXiv:2505.18242",
+2025,
+"Preprint",
+"https://arxiv.org/html/2505.18242v2"
+],
+[
+"A Tutorial-cum-Survey on Self-Supervised Learning for Wi-Fi Sensing",
+"arXiv:2506.12052",
+2025,
+"Preprint",
+"https://arxiv.org/html/2506.12052v1"
+],
+[
+"Experience Paper: Scaling WiFi Sensing to Millions of Commodity Devices for Ubiquitous Home Monitoring",
+"arXiv:2506.04322",
+2025,
+"Preprint",
+"https://arxiv.org/html/2506.04322v1"
+],
+[
+"PulseFi: Low Cost Robust ML System for Cardiopulmonary and Apnea Monitoring Using CSI (ESP32)",
+"arXiv:2510.24744",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2510.24744"
+],
+[
+"SA-WiSense: Blind-Spot-Free Respiration Sensing for Single-Antenna Wi-Fi Devices (ESP32)",
+"arXiv:2507.17623",
+2025,
+"Preprint",
+"https://arxiv.org/html/2507.17623v2"
+],
+[
+"WiRM: Wireless Respiration Monitoring Using Conjugate Multiple CSI and Fast Iterative Filtering",
+"arXiv:2507.23419",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2507.23419"
+],
+[
+"ComplexBeat: Breathing Rate Estimation from Complex CSI",
+"arXiv:2502.12657",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2502.12657"
+],
+[
+"CSI sensing with 802.11ax (Wi-Fi 6) signals: capabilities and limitations",
+"arXiv:2302.00992",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2302.00992v1.pdf"
+],
+[
+"CSI Sniffer: CSI collection in OpenWrt access points (Nexmon)",
+"arXiv:2305.10554",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2305.10554"
+],
+[
+"An Overview on IEEE 802.11bf: WLAN Sensing (first version)",
+"R. Du, H. Xie, M. Hu et al., arXiv:2207.04859",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2207.04859"
+],
+[
+"IEEE 802.11bf: toward ubiquitous Wi-Fi sensing (TGbf efforts)",
+"arXiv:2103.14918",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2103.14918.pdf"
+],
+[
+"Self-calibrating motion detection using CSI (CSIKit)",
+"arXiv:2111.09091",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2111.09091.pdf"
+],
+[
+"On Goodness of WiFi based Monitoring of Vital Signs in the Wild (550+ hours)",
+"K. Ali, M. Alloulah, F. Kawsar, A. X. Liu, arXiv:2003.09386",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2003.09386v1"
+],
+[
+"WiFi-based Real-time Breathing and Heart Rate Monitoring during Sleep",
+"Y. Gu, X. Zhang, Z. Liu, F. Ren, arXiv:1908.05108",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1908.05108v1.pdf"
+],
+[
+"Wi-Fi CSI based Behavior Recognition: From Signals, Actions to Activities",
+"arXiv:1712.00146",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1712.00146"
+],
+[
+"Anti-Fall: A Non-intrusive and Real-time Fall Detector Leveraging CSI from Commodity WiFi Devices",
+"D. Zhang, H. Wang, Y. Wang, J. Ma, arXiv:1507.01057",
+2015,
+"Preprint",
+"https://arxiv.org/pdf/1507.01057.pdf"
+],
+[
+"CSI-based HAR with environmental factors and datasets (PhD thesis)",
+"Université de Technologie de Troyes",
+2025,
+"Thesis",
+"https://theses.fr/2025TROY0021/document"
+],
+[
+"Wi-Fi CSI for activity, breathing and material sensing with RIS and ESP32 (PhD)",
+"University of Genoa",
+2025,
+"Thesis",
+"https://unige.iris.cineca.it/retrieve/57607f33-0a52-4ab4-ad09-a6b0a320b78f/phdunige_5554386.pdf"
+],
+[
+"ESP32 on-board CSI motion and breathing detection with MQTT (student project report)",
+"HKU COMP3516",
+2025,
+"Report",
+"https://yuyueminaustin.github.io/interesting/COMP3516_Group_Project_Report.pdf"
+],
+[
+"AN14011: Channel State Information (CSI) on Linux OS (Ambient Motion Index)",
+"NXP",
+2026,
+"Datasheet",
+"https://www.nxp.com/docs/en/application-note/AN14011.pdf"
+],
+[
+"US 10,531,817 B2: Fall detection method and system (RT-Fall, CSI phase difference)",
+"Google Patents",
+2020,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10531817"
+],
+[
+"Linux 802.11n CSI Tool (Intel 5300)",
+"D. Halperin, W. Hu, A. Sheth, D. Wetherall",
+2011,
+"Software",
+"https://dhalperi.github.io/linux-80211n-csitool"
+],
+[
+"Privacy-safe radar-based human presence and fall detection (ESP32-S3-BOX-3 + 60 GHz radar)",
+"CircuitDigest",
+null,
+"Article",
+"https://circuitdigest.com/microcontroller-projects/privacy-safe-radar-based-human-presense-monitoring-and-fall-detection"
+],
+[
+"Inspect Any Room in Your Home with Wi-Fi (Origin Wireless Hex)",
+"Electronic Design",
+null,
+"Article",
+"https://www.electronicdesign.com/technologies/embedded-revolution/article/21153170/electronic-design-inspect-any-room-in-your-home-with-wifi"
+],
+[
+"WiFi Sensing",
+"Wikipedia",
+null,
+"Article",
+"https://www.Wikipedia.org/wiki/WiFi_Sensing"
+]
+],
+"gaps": [
+[
+"Occupancy-confirmed recalibration",
+"Domain-shift is the main open problem (surveys 2024–2026); self-calibration exists for motion but not tied to a verified empty-home signal.",
+"Update the empty-room baseline when the family app confirms nobody is home (patent claim)."
+],
+[
+"Real homes, long term",
+"Most fall studies are short lab trials; false alarms per week in real homes are rarely reported.",
+"Multi-week deployment in Indian homes; report alarms/week."
+],
+[
+"Single-antenna ESP32",
+"Many methods need multi-antenna NICs; ESP32 single antenna limits phase methods (2025–2026 work starting).",
+"Design for ESP32 single-antenna constraints."
+],
+[
+"Indian housing",
+"Concrete walls, ceiling fans and mixed occupancy are under-studied.",
+"Characterise fan interference and multi-person homes."
+],
+[
+"Privacy/ethics",
+"Camera-free is assumed private, but CSI can infer much.",
+"On-device processing only; consent design."
+]
+],
+"trends": [
+[
+"IEEE 802.11bf",
+"WLAN sensing amendment (2020–2025).",
+"Standards context; future routers."
+],
+[
+"Generalisation",
+"Domain adaptation, SSL, few-shot (2024–2026).",
+"Baselines for recalibration."
+],
+[
+"ESP32 CSI health sensing",
+"Breathing/apnea with ESP32 (2022–2026).",
+"Hardware platform."
+],
+[
+"Large-scale deployments",
+"Millions of devices for home monitoring (2025).",
+"Feasibility evidence."
+],
+[
+"Wi-Fi 6/7 CSI",
+"Wider channels, more subcarriers (2023).",
+"Future upgrade path."
+]
+]
+}

@@ -1,0 +1,411 @@
+{
+"reg": "2500040182",
+"project": "RadCom Helmet: radar-plus-radio blind-spot warning",
+"updated": "2026-12-21",
+"refs": [
+[
+"Multicarrier ISAC: Advances in Waveform Design, Signal Processing and Learning under Non-Idealities",
+"V. Koivunen, M. F. Keskin, H. Wymeersch, M. Valkama, N. González-Prelcic, IEEE Signal Processing Magazine",
+2024,
+"Journal",
+"https://par.nsf.gov//servlets/purl/10517293"
+],
+[
+"Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond",
+"F. Liu, Y. Cui, C. Masouros, J. Xu, T. X. Han, Y. C. Eldar, S. Buzzi, IEEE JSAC 40(6):1728",
+2022,
+"Journal",
+"https://arxiv.org/pdf/2108.07165"
+],
+[
+"A Survey on Joint Communication-Radar Systems (802.11p and 802.11ad radars)",
+"S. Mazahir, S. Ahmed, M.-S. Alouini, Frontiers in Communications and Networks 1:619483",
+2021,
+"Journal",
+"https://www.frontiersin.org/journals/communications-and-networks/articles/10.3389/frcmn.2020.619483/pdf"
+],
+[
+"Radio Resource Management in Joint Radar and Communication: A Comprehensive Survey",
+"N. C. Luong, X. Lu, D. T. Hoang, D. Niyato, D. I. Kim, IEEE Comms Surveys & Tutorials",
+2021,
+"Journal",
+"https://arxiv.org/pdf/2007.13146"
+],
+[
+"Adaptive and Fast Combined Waveform-Beamforming Design for mmWave Automotive Joint Communication-Radar",
+"P. Kumari, N. J. Myers, R. W. Heath Jr.",
+2021,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10296098"
+],
+[
+"Joint Radar and Communication: A Survey",
+"arXiv:2103.00496 (China Communications)",
+2020,
+"Journal",
+"https://arxiv.org/pdf/2103.00496"
+],
+[
+"Joint Radar-Communications Strategies for Autonomous Vehicles",
+"D. Ma, N. Shlezinger, T. Huang, Y. Liu, Y. C. Eldar, IEEE Signal Processing Magazine",
+2020,
+"Journal",
+"https://arxiv.org/pdf/1909.01729.pdf"
+],
+[
+"IEEE 802.11ad-based Radar: An Approach to Joint Vehicular Communication-Radar System",
+"P. Kumari, J. Choi, N. González-Prelcic, R. W. Heath Jr., IEEE Trans. Vehicular Technology 67(4):3012–3027",
+2018,
+"Journal",
+"https://pdf.arxiv.org/pdf/1702.05833"
+],
+[
+"Waveform Design and Signal Processing Aspects for Fusion of Wireless Communications and Radar Sensing",
+"C. Sturm and W. Wiesbeck, Proceedings of the IEEE 99(7):1236–1259 (cited in US 11,892,555)",
+2011,
+"Journal",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11892555"
+],
+[
+"Joint radar-communications with USRP B210 and ADALM-PLUTO in GNU Radio (OFDM relay + monostatic radar)",
+"GNU Radio Conference contribution",
+2024,
+"Conference",
+"https://events.gnuradio.org/event/21/contributions/432"
+],
+[
+"Vehicular MIMO-OFDM JRC testbed with USRP N32x",
+"Ohio State (NSF PAR 10438558)",
+2023,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10438558"
+],
+[
+"Cooperative waveform design for joint radar-communications: HWIL OTA experiment on low-cost SDRs",
+"Proceedings of the GNU Radio Conference",
+2023,
+"Conference",
+"https://pubs.gnuradio.org/index.php/grcon/article/download/136/113"
+],
+[
+"Proof of concept experiments of joint waveform design for integrated sensing and communications (MU-MIMO OFDM SDR)",
+"T. Xu, F. Liu, C. Masouros, I. Darwazeh, UCL",
+2022,
+"Conference",
+"https://discovery.ucl.ac.uk/10161369/1/Darwazeh_Proof%20of%20concept%20experiments%20of%20joint%20waveform%20design%20for%20integrated%20sensing%20and%20communications.pdf"
+],
+[
+"OFDM Pilot-Based Radar for Joint Vehicular Communication and Radar Systems",
+"C. D. Ozkaptan and E. Ekici, IEEE Vehicular Networking Conference",
+2018,
+"Conference",
+"https://par.nsf.gov/servlets/purl/10119316"
+],
+[
+"Side View Assist: first two-wheeler blind spot warning with four ultrasonic sensors",
+"SAE Technical Paper 2016-32-0052",
+2016,
+"Conference",
+"https://saemobilus.sae.org/content/2016-32-0052"
+],
+[
+"On the Frame Design for Joint OFDM Radar and Communications",
+"M. Braun, C. Sturm, F. K. Jondral, KIT, OFDM Workshop",
+2010,
+"Conference",
+"https://www.cel.kit.edu/download/OFDMWS_BraunSturmJondral_FrameDesign.pdf"
+],
+[
+"An SDR-based Experimental Setup for OFDM-based Radar (USRP, 10 Hz radar images)",
+"M. Fuhr, M. Braun, C. Sturm, L. Reichardt, F. K. Jondral, KIT",
+2010,
+"Conference",
+"https://www.cel.kit.edu/download/FuhrBraunJondral_OFDMRadarUSRP.pdf"
+],
+[
+"An OFDM System Concept for Joint Radar and Communications Operations (24 GHz)",
+"C. Sturm, T. Zwick, W. Wiesbeck, IEEE VTC Spring",
+2009,
+"Conference",
+"https://publikationen.bibliothek.kit.edu/1000016496/1233910"
+],
+[
+"Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+"arXiv:2612.03602",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2612.03602"
+],
+[
+"Integrated Sensing and Communication in 3GPP: Standardization, Performance Evaluation, and Experimental Validation Toward 6G",
+"arXiv:2610.22995",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2610.22995"
+],
+[
+"ISAC in 3GPP: Evolution Toward 6G",
+"arXiv:2608.15283",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2608.15283"
+],
+[
+"Integrated Sensing and Communications Over the Years: An Evolution Perspective (802.11bf frozen Oct 2024; ITU 6G scenario)",
+"D. Zhang, Y. Cui, X. Cao et al., arXiv:2504.06830",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2504.06830v2"
+],
+[
+"Architecture Considerations for ISAC in 6G",
+"arXiv:2508.13736",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2508.13736"
+],
+[
+"A Novel Waveform Design for OFDM-Based Joint Sensing and Communication System (diagonal structure)",
+"arXiv:2301.03347",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2301.03347"
+],
+[
+"Intelligent Multi-Modal Sensing-Communication Integration: Synesthesia of Machines",
+"arXiv:2306.14143",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2306.14143"
+],
+[
+"Software-Defined MIMO OFDM Joint Radar-Communication Platform with Fully Digital mmWave Architecture (open source, USRP)",
+"C. D. Ozkaptan, H. Zhu, E. Ekici, Ohio State, arXiv:2302.05812",
+2023,
+"Preprint",
+"https://arxiv.org/pdf/2302.05812"
+],
+[
+"Dual Domain Waveform Design for Joint Communication and Sensing Systems",
+"L. Rinaldi, D. Tagliaferri, F. Linsalata et al., arXiv:2111.12339",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2111.12339v1.pdf"
+],
+[
+"Beam Alignment and Tracking for Autonomous Vehicular Communication using IEEE 802.11ad-based Radar",
+"G. Reus Muns, K. V. Mishra, C. Bocanegra Guerra, Y. C. Eldar, K. R. Chowdhury, arXiv:1712.02453",
+2017,
+"Preprint",
+"https://arxiv.org/pdf/1712.02453.pdf"
+],
+[
+"Prototipado de radares OFDM con radios software (ADALM-PLUTO OFDM radar prototype, ISAC)",
+"Universidad Politécnica de Madrid thesis",
+2025,
+"Thesis",
+"https://oa.upm.es/88413/"
+],
+[
+"RadCom: standards-based OFDM radar-communication testbed with USRP N210 (MSc thesis)",
+"University of Cape Town",
+null,
+"Thesis",
+"https://open.uct.ac.za/bitstreams/8003a9f4-8589-4db8-9e9b-49d6974970d0/download"
+],
+[
+"Motorcycle radar blind-spot system with Bluetooth helmet alert (senior design report)",
+"CORE 232687329",
+null,
+"Thesis",
+"https://core.ac.uk/download/232687329.pdf"
+],
+[
+"Emerging Prototyping Activities in Joint Radar-Communications (book chapter)",
+"B. Shankar M. R., K. V. Mishra, M. Alaee-Kerahroodi, arXiv:2211.01309",
+2022,
+"Book",
+"https://pdf.arxiv.org/pdf/2211.01309"
+],
+[
+"3GPP TR 22.837 specification record",
+"3GPP",
+2024,
+"Standard",
+"https://www.3gpp.org/dynareport/22837.htm"
+],
+[
+"3GPP TR 22.837 V19.2.0: Feasibility Study on Integrated Sensing and Communication (32 use cases)",
+"3GPP SA1",
+2023,
+"Standard",
+"https://3gpp.org/ftp/tsg_sa/WG1_Serv/TSGS1_104_Chicago/post_SA_draft_specs/z_22837-j20.docx"
+],
+[
+"Test-track evaluation of motorcycle FCW and blind spot warning systems",
+"NHTSA / US DOT",
+2024,
+"Report",
+"https://rosap.ntl.bts.gov/view/dot/94165/dot_94165_DS1.pdf"
+],
+[
+"Overview of Joint Radar and Communication (RadCom, OFDM radar) – seminar paper",
+"TU Munich NET seminar",
+2023,
+"Report",
+"https://www.net.in.tum.de/fileadmin/TUM/NET/NET-2023-11-1/NET-2023-11-1_06.pdf"
+],
+[
+"Performance Trade-Off in an Adaptive IEEE 802.11ad Waveform Design for a Joint Automotive Radar and Communication System",
+"P. Kumari, D. H. N. Nguyen, R. W. Heath Jr., D-STOP / US DOT technical report",
+2017,
+"Report",
+"https://rosap.ntl.bts.gov/view/dot/32604/dot_32604_DS1.pdf"
+],
+[
+"Use Cases and Requirements for ISAC in Connected Industries and Automation (white paper)",
+"5G-ACIA",
+2025,
+"Whitepaper",
+"https://5g-acia.org/download/22038/?version=a3"
+],
+[
+"ISAC state of play: 3GPP Rel-19/20, ETSI ISG ISAC (joint webinar)",
+"5G-ACIA and 6G-IA",
+2025,
+"Whitepaper",
+"https://smart-networks.europa.eu/wp-content/uploads/2025/10/2025_10_10_joint-webinar-6g-ia_5g-acia-_wg1-_sac.pdf"
+],
+[
+"ADALM-PLUTO evaluation kit page (design files, hands-on communications course)",
+"Analog Devices",
+2025,
+"Datasheet",
+"https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html"
+],
+[
+"ADALM-PLUTO SDR Active Learning Module datasheet (325 MHz–3.8 GHz, 20 MHz bandwidth)",
+"Analog Devices",
+2017,
+"Datasheet",
+"https://www.farnell.com/datasheets/2291359.pdf"
+],
+[
+"Advanced Rider Assistance System for 2W (77 GHz radar, BSD up to 70 m rear)",
+"HELLA India",
+null,
+"Datasheet",
+"https://hella.com/hella-in/assets/media_global/Advanced-Rider-Assistance-System-for-2W.pdf"
+],
+[
+"US 11,474,197: Communication and sensing in half-duplex wireless networks (single-carrier option)",
+"USPTO",
+2022,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11474197"
+],
+[
+"ADALM-PLUTO with MATLAB Communications Toolbox support package",
+"MathWorks",
+null,
+"Software",
+"https://www.mathworks.com/products/connections/product_detail/adi-pluto-sdr.html"
+],
+[
+"Bosch Advanced Rider Assistance System (ARAS) second generation test",
+"RevZilla Common Tread",
+2024,
+"Article",
+"https://www.revzilla.com/common-tread/bosch-advanced-rider-assistance-system-aras-first-ride-review"
+],
+[
+"Advanced Rider Assistant Systems (ARAS): BSD, FCW, ACC, EBA explained",
+"Commercial Vehicle (India)",
+2022,
+"Article",
+"https://www.pressreader.com/india/commercial-vehicle/20220715/282037625885830"
+],
+[
+"Bosch motorcycle radar safety becomes reality (Ducati, KTM)",
+"Bikesales",
+2020,
+"Article",
+"https://www.bikesales.com.au/editorial/details/bosch-motorcycle-radar-safety-becomes-reality-124816"
+],
+[
+"Bosch bringing radar-based electronic driving aids to motorcycles (CES 2019)",
+"Digital Trends",
+2019,
+"Article",
+"https://digitaltrends.com/cars/bosch-bringing-radar-based-electronic-driving-aids-to-motorcycles"
+],
+[
+"Fewer accidents: Bosch is teaching motorcycles how to see and feel (radar ARAS; 1 in 7 accidents preventable)",
+"Bosch press release",
+2018,
+"Article",
+"https://bosch-presse.de/pressportal/de/en/fewer-accidents-bosch-is-teaching-motorcycles-how-to-see-and-feel-157952.html"
+],
+[
+"Sensor-based rider assistance systems are about to get serious (Vayyar 4D radar vs Bosch MRR)",
+"Motorcycle News",
+null,
+"Article",
+"https://motorcyclenews.com/news/new-tech/motorcycle-radar-technology"
+]
+],
+"gaps": [
+[
+"Two-wheeler ISAC",
+"JRC/ISAC work targets cars, base stations and 6G; commercial motorcycle BSD uses separate 24/77 GHz radars (Bosch, HELLA).",
+"One OFDM radio on the helmet/rack that does V2V and blind-spot radar (patent claim)."
+],
+[
+"Low-cost SDR prototype",
+"OFDM radar prototypes use USRPs at 24 GHz or 2.4 GHz; Pluto-based ISAC is only starting (2024–2025). Pluto is specified for 325 MHz–3.8 GHz, so 5.8 GHz needs an external up/down-converter or another SDR.",
+"Measure range/speed accuracy on a low-cost SDR (start at 2.4 or 3.5 GHz)."
+],
+[
+"Data-rate vs sensing trade-off on a moving bike",
+"Trade-offs analysed theoretically or on static testbeds.",
+"Measure rate lost to sensing while riding."
+],
+[
+"Indian traffic",
+"Motorcycle BSD tests are on test tracks or European roads.",
+"Dense mixed traffic tests."
+],
+[
+"Self-interference",
+"Monostatic OFDM radar on a single SDR suffers TX leakage.",
+"Use separate TX/RX antennas and background subtraction."
+]
+],
+"trends": [
+[
+"ISAC for 6G",
+"ITU IMT-2030 scenario; 3GPP Rel-19/20 TR 22.837, TR 22.870 (2023–2026).",
+"Standards context."
+],
+[
+"OFDM radar",
+"Sturm & Wiesbeck foundations (2009–2011); multicarrier ISAC (2024).",
+"Core theory."
+],
+[
+"Motorcycle ARAS",
+"Bosch ARAS (2020–2024), HELLA, Vayyar.",
+"Commercial baseline."
+],
+[
+"SDR JRC testbeds",
+"Open-source MIMO-OFDM JRC (2023); GNU Radio JRC (2023–2024).",
+"Implementation route."
+],
+[
+"802.11 radars",
+"802.11p/ad-based JCR (2017–2021).",
+"Alternative waveforms."
+]
+]
+}

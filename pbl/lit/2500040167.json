@@ -1,0 +1,418 @@
+{
+"reg": "2500040167",
+"project": "Coastal Sentinel: small-boat radar fused with AIS",
+"updated": "2026-12-21",
+"refs": [
+[
+"A Computational Framework for Dark-Vessel Screening: SAR–AIS Fusion, OSINT and Social Network Analysis",
+"Future Internet 18:559",
+2026,
+"Journal",
+"https://mdpi-res.com/d_attachment/futureinternet/futureinternet-18-00559/article_deploy/futureinternet-18-00559.pdf?version=1792153019"
+],
+[
+"A Sequential Kalman-Newton-KM Framework for AIS and Radar Data Fusion in Restricted Inland Waterways",
+"Sensors 26(7):2255",
+2026,
+"Journal",
+"https://www.mdpi.com/1424-8220/26/7/2255/htm"
+],
+[
+"Dark Ship Detection via Optical and SAR Collaboration: Improved Multi-Feature Association Between Remote Sensing Images and AIS",
+"F. Li, K. Yu, C. Yuan et al., Remote Sensing 17:2201",
+2025,
+"Journal",
+"https://mdpi.com/2072-4292/17/13/2201"
+],
+[
+"False-Alarm-Controllable Detection of Marine Small Targets via Improved Concave Hull Classifier",
+"S. Shi, J. Wang, J. Wang et al., Remote Sensing 17(11):1808",
+2025,
+"Journal",
+"https://www.mdpi.com/2072-4292/17/11/1808"
+],
+[
+"Detecting Intentional AIS Shutdown in Open Sea Maritime Surveillance Using Self-Supervised Deep Learning",
+"arXiv:2310.15586 (IEEE Trans. ITS)",
+2023,
+"Journal",
+"https://arxiv.org/pdf/2310.15586"
+],
+[
+"Fuzzy logic-based multi-sensor data fusion for moving target ships using AIS and radar",
+"International Journal of Fuzzy Systems",
+2021,
+"Journal",
+"https://link.springer.com/article/10.1007/s40815-020-00963-1"
+],
+[
+"Real-time maritime anomaly detection: detecting intentional AIS switch-off",
+"I. Kontopoulos, K. Chatzikokolakis, D. Zissis, K. Tserpes, G. Spiliopoulos",
+2020,
+"Journal",
+"https://www.kpler.com/zh/publications/real-time-maritime-anomaly-detection-detecting-intentional-ais-switch-off"
+],
+[
+"Fuzzy Functional Dependencies as a Method of Choice for Fusion of AIS and OTHR Data",
+"Sensors 19:5166",
+2019,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6929187/"
+],
+[
+"Modular intelligent maritime surveillance fusing VTS radar, AIS and EO/IR cameras",
+"D. Bloisi et al., IEEE Trans. Intelligent Transportation Systems",
+2016,
+"Journal",
+"https://iris.unibas.it/retrieve/ba2c25e3-e735-4a91-ba23-8e0f9ae03de1/bloisi-TransITS-2016-draft.pdf"
+],
+[
+"Radar and AIS Track Fusion in an Electronic Chart Display and Information System",
+"W. Kazimierski, Journal of Navigation (Cambridge)",
+2015,
+"Journal",
+"https://www.cambridge.org/core/product/7D0633D10815FA5E83FE6CD54F9DB7BD"
+],
+[
+"Coherent marine radar detection of small boats in sea clutter",
+"journal article (ProQuest 857142702)",
+2011,
+"Journal",
+"https://www.proquest.com/docview/857142702"
+],
+[
+"Review of maritime radar for detecting small vessels",
+"Universiti Teknologi MARA",
+null,
+"Journal",
+"https://ir.uitm.edu.my/48767/1/48767.pdf"
+],
+[
+"xView3-SAR: Detecting Dark Fishing Activity Using Synthetic Aperture Radar Imagery",
+"F. S. Paolo, T. T. Lin, R. Gupta, B. Goodman et al., NeurIPS Datasets & Benchmarks",
+2022,
+"Conference",
+"https://proceedings.neurips.cc/paper_files/paper/2022/hash/f4d4a021f9051a6c18183b059117e8b5-Abstract.html"
+],
+[
+"Machine Learning-Assisted Anomaly Detection in Maritime Navigation Using AIS Data",
+"S. K. Singh and F. Heymann, DLR, IEEE/ION PLANS",
+2020,
+"Conference",
+"https://arxiv.org/pdf/2002.05013"
+],
+[
+"On the Effectiveness of AI-Assisted Anomaly Detection Methods in Maritime Navigation (AIS on-off switching)",
+"S. K. Singh and F. Heymann, FUSION 2020",
+2020,
+"Conference",
+"https://elib.dlr.de/135456"
+],
+[
+"Detecting intentional AIS on-off switching using received signal strength at base stations",
+"F. Mazzarella, M. Vespe, A. Alessandrini et al., EC JRC",
+2017,
+"Conference",
+"https://publications.jrc.ec.europa.eu/repository/handle/JRC102381"
+],
+[
+"Design and evaluation of an AIS–radar sensor fusion system for maritime surveillance",
+"conference paper (CORE)",
+null,
+"Conference",
+"https://core.ac.uk/download/29401711.pdf"
+],
+[
+"Joint AIS–radar tracking with intermittent AIS updates",
+"B. Habtemariam et al., SPIE",
+null,
+"Conference",
+"https://ebooks.spiedigitallibrary.org/profile/Biruk.Habtemariam-141667"
+],
+[
+"Improving small target detection in sea clutter with low-cost navigation radar video processing",
+"TNO / conference paper (CORE)",
+null,
+"Conference",
+"https://core.ac.uk/works/43692117"
+],
+[
+"DarkVesselNet: Multi-Modal Remote Sensing and Trajectory Reasoning for Dark Vessel Detection",
+"A. Sharma, University of Minnesota, arXiv:2606.00445",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2606.00445"
+],
+[
+"Wide-Area GNSS Spoofing and Jamming Detection Using AIS-Derived Spatiotemporal Integrity Monitoring",
+"S. Park, D. Cho, P.-W. Son, arXiv:2603.11055",
+2026,
+"Preprint",
+"https://arxiv.org/pdf/2603.11055"
+],
+[
+"Enhancing Maritime Domain Awareness on Inland Waterways: YOLO-Based Fusion of Satellite and AIS",
+"G. Agorku, S. Hernandez, H. Hames, C. Wagner, arXiv:2510.11449",
+2025,
+"Preprint",
+"https://arxiv.org/abs/2510.11449v1"
+],
+[
+"Navigating the Shadows: SAR vs Optical Imagery for Detecting (Dark) Vessels (MSc thesis)",
+"Lund University",
+2025,
+"Thesis",
+"https://lup.lub.lu.se/student-papers/search/publication/9186636"
+],
+[
+"Low-cost low-power FMCW radar for water-state monitoring (sea waves, CA-CFAR) – PhD",
+"A. Chawraba, University of Genoa",
+2025,
+"Thesis",
+"https://unige.iris.cineca.it/retrieve/fb765938-8a20-4877-87fa-a7a1f7839bd8/phdunige_5382961.pdf"
+],
+[
+"Multi Object Tracking for Unmanned Surface Vessels using LiDAR-AIS Fusion (JPDA) – MSc thesis",
+"Y. Le Gars, TU Delft",
+2024,
+"Thesis",
+"https://repository.tudelft.nl/file/File_7eeed14d-889c-4a9d-95f5-0167a7e05120"
+],
+[
+"Maritime Anomaly Detection: The use of AIS data to identify Dark Activity (MSc thesis)",
+"L. F. F. Fernandes, NOVA IMS Lisbon",
+2024,
+"Thesis",
+"https://run.unl.pt/bitstream/10362/174389/1/TCDMAA3679.pdf"
+],
+[
+"Inductive logic programming for anomaly detection in real-life AIS data",
+"Springer book chapter",
+2025,
+"Book",
+"https://link.springer.com/chapter/10.1007/978-3-031-87290-7_7"
+],
+[
+"Rec. ITU-R M.1371-3 (Class B CSTDMA annex)",
+"ITU-R",
+2007,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-3-200706-S!!TOC-HTM-E.htm"
+],
+[
+"Rec. ITU-R M.1371: Technical characteristics of AIS using TDMA in the VHF maritime mobile band",
+"ITU-R",
+1998,
+"Standard",
+"https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1371-0-199811-S!!PDF-E.pdf"
+],
+[
+"How radar is displacing traditional technologies: 24 GHz to 77 GHz (SPRY346)",
+"Texas Instruments",
+2022,
+"Whitepaper",
+"https://ti.com/lit/SPRY346"
+],
+[
+"DEMO DISTANCE2GOL: XENSIV 24 GHz radar platform (BGT24LTR11) application note",
+"Infineon",
+2023,
+"Datasheet",
+"https://www.infineon.com/assets/row/public/documents/24/42/infineon-an615-bgt24ltr11-demo-distance2gol-applicationnotes-en.pdf"
+],
+[
+"AWR1843 single-chip 77–79 GHz FMCW radar sensor datasheet",
+"Texas Instruments",
+null,
+"Datasheet",
+"https://ti.com/document-viewer/lit/html/SWRS222"
+],
+[
+"US 11,988,767: Low cost, high performance radar networks",
+"USPTO",
+2024,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11988767"
+],
+[
+"US 10,101,437: Low cost, high performance radar networks",
+"USPTO",
+2018,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10101437"
+],
+[
+"US 8,384,585: Low cost, high performance radar networks",
+"USPTO",
+2013,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8384585"
+],
+[
+"US 7,940,206: Low-cost, high-performance radar networks (COTS marine radar + PC processing)",
+"USPTO",
+2011,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7940206"
+],
+[
+"US 7,796,082: Log-FTC radar receivers with enhanced sea clutter model",
+"USPTO",
+2010,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7796082"
+],
+[
+"ESAR – Extraordinarily Simple AIS Receiver (C, rtl_tcp)",
+"R. Gosiorovsky (GitHub gist)",
+2022,
+"Software",
+"https://Gist.github.com/Dygear/23aa7b9027e6c14036150b57c034cdad"
+],
+[
+"xView3-SAR dataset (Global Fishing Watch, Sentinel-1, AIS-matched labels)",
+"Papers with Code",
+2022,
+"Software",
+"https://astro.paperswithcode.com/dataset/xview3-sar"
+],
+[
+"Ship Tracking Using AIS Signals (RTL-SDR, ADALM-PLUTO, USRP example)",
+"MathWorks Communications Toolbox",
+null,
+"Software",
+"https://www.mathworks.com/help/comm/rtlsdrradio/ug/ship-tracking-using-ais-signals.html"
+],
+[
+"rtl-ais: AIS decoder for RTL-SDR (AIVDM output)",
+"GitHub",
+null,
+"Software",
+"https://github.com/mik3y/rtl-ais"
+],
+[
+"NSIL gives satcom thrust to fishing vessels: 400 MSS terminals installed",
+"Deccan Herald",
+2024,
+"Article",
+"https://www.deccanherald.com/india/nsil-gives-satcom-thrust-to-fishing-vessels-400-terminals-installed-3176873"
+],
+[
+"Two lakh fishing boats to get tracking device (PMMSY, ISRO transponders)",
+"The Tribune India",
+2023,
+"Article",
+"https://www.tribuneindia.com/news/nation/two-lakh-fishing-boats-to-get-tracking-device-511884"
+],
+[
+"Centre to provide 3.5 lakh free ISRO transponders to fishermen",
+"ThePrint (ANI)",
+2023,
+"Article",
+"https://theprint.in/india/centre-to-provide-3-5-lakh-free-transponders-made-by-isro-to-fishermen-for-security-business-promotion/1597842"
+],
+[
+"Indian fishing boats to be equipped with transponders to improve maritime security",
+"The Sun (Xinhua/India Today)",
+2023,
+"Article",
+"https://thesun.my/world-news/indian-fishing-boats-to-be-equipped-with-transponders-to-improve-maritime-security-kd11033810/"
+],
+[
+"10 years after 26/11, 2.2 lakh boats sans tracking devices",
+"The Tribune India",
+2018,
+"Article",
+"https://www.tribuneindia.com/news/nation/10-years-after-26-11-2-2-lakh-boats-sans-tracking-devices/680893.html"
+],
+[
+"Coastal security exercise: 46 coastal radar stations, 74 AIS chain stations, IMAC",
+"Hindustan Times",
+2018,
+"Article",
+"https://www.pressreader.com/india/hindustan-times-st-jaipur/20181111/281638191227615"
+],
+[
+"ISRO's satellites ramp up security monitoring of suspicious vessels and boats",
+"SatNews",
+2017,
+"Article",
+"https://satnews.com/2017/11/27/isros-satellites-ramp-up-security-monitoring-suspicious-vessels-and-boats/"
+],
+[
+"Selecting marine radar: pulse vs FMCW broadband (Navico Broadband 4G)",
+"West Marine",
+null,
+"Article",
+"https://www.westmarine.com/WestAdvisor/Selecting-Marine-Radar"
+],
+[
+"Integrated Coastal Surveillance System (India): Coastal Surveillance Network radars",
+"Wikipedia",
+null,
+"Article",
+"https://Www.Wikipedia.org/wiki/Integrated_Coastal_Surveillance_System"
+],
+[
+"India's Coastal Surveillance Network: operational, improving maritime domain awareness",
+"Defense Media Network",
+null,
+"Article",
+"https://defensemedianetwork.com/stories/indias-mda-set-to-improve-with-operational-coastal-surveillance-network/2"
+]
+],
+"gaps": [
+[
+"Single low-cost site",
+"Dark-vessel work uses satellite SAR/optical + AIS (2023–2026) or costly VTS radars.",
+"One FMCW radar + RTL-SDR AIS at a single coastal site with a confidence-scored alert (patent claim)."
+],
+[
+"Small fishing boats",
+"India has ~2–3.5 lakh sub-20 m boats without AIS; transponders are being rolled out but most still lack them.",
+"Use NavIC/ISRO transponder data as a third source where available."
+],
+[
+"False alarms per day",
+"Papers report association accuracy, rarely false 'dark' alarms per day at one site.",
+"Report false alarms/day vs sea state."
+],
+[
+"Sea clutter with low-cost FMCW",
+"Small-target-in-clutter detection uses coherent marine radars; few results for 24/77 GHz modules at sea.",
+"Characterise detection range for small boats."
+],
+[
+"Real-time edge fusion",
+"Many fusion methods run offline on archives.",
+"Run on a Raspberry Pi in real time."
+]
+],
+"trends": [
+[
+"SAR–AIS dark-vessel screening",
+"Satellite fusion frameworks with OSINT and foundation models (2025–2026).",
+"Contrast with ground-based approach."
+],
+[
+"AIS shutdown detection",
+"Self-supervised transformers, ANN classifiers (2020–2024).",
+"AIS-gap features for your alert."
+],
+[
+"Radar–AIS association",
+"Kalman/Hungarian/fuzzy/JPDA methods (2015–2026).",
+"Core fusion algorithm."
+],
+[
+"Indian coastal security",
+"CSN Phase 2, ISRO transponders for fishermen (2018–2024).",
+"Deployment context."
+],
+[
+"SDR AIS receivers",
+"rtl-ais, MATLAB examples.",
+"Low-cost AIS front end."
+]
+]
+}
