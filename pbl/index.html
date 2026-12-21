@@ -469,7 +469,7 @@ body.solo nav,body.solo .picker{display:none}
     ['labs','Research Labs Directory',['Communication research labs and centres','Plan with it: internships, visits and collaborations']],
     ['cv','Resume and CV',['Resume or CV: which one, and when','Fill in once: all six documents update','What a strong KL CV and cover letter look like','Cover letter, recommendation, SOP and motivation letter','Your project, written for your resume','Build your CV course by course','Find and fill your gaps','How to fill each section','Mistakes that get resumes rejected']]];
   let curTab='overview';
-  const LOCK=new Set(['design_in','srep','access','trans','ieee','conf','sch','core','labs','cv']);
+  const LOCK=new Set(['design_in','srep','access','trans','ieee','conf','sch','core','labs']);
   function tabify(){
     const art=main.querySelector('.sheet'); const secs=[...art.querySelectorAll(':scope > section')];
     art.querySelectorAll('.photo').forEach(p=>{const nm=(art.querySelector('.who .name')||{}).textContent||'';const ini=nm.replace(/[^A-Za-z\s]/g,' ').split(/\s+/).filter(w=>w.length>1).map(w=>w[0]).slice(0,2).join('').toUpperCase()||'★';p.innerHTML='<span class="ini"></span>';p.firstChild.textContent=ini;p.classList.add('painted');p.setAttribute('aria-hidden','true');});
