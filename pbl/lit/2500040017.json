@@ -1,0 +1,484 @@
+{
+"reg": "2500040017",
+"project": "Dual-Talk Guard: blocked-call detector for airfields",
+"updated": "2026-12-21",
+"refs": [
+[
+"Audio degradation of climax mode transmission in air traffic control (PESQ evaluation of offset-carrier operation)",
+"H. Vignoli Muniz, E. Parente Ribeiro, The Aeronautical Journal (Royal Aeronautical Society)",
+2024,
+"Journal",
+"https://cambridge.org/core/journals/aeronautical-journal/article/audio-degradation-of-climax-mode-transmission-in-air-traffic-control/AF6097EE659B44DC9393465189317F62"
+],
+[
+"Enhancing Air Traffic Control Communication Systems with Integrated Automatic Speech Recognition: Models, Applications and Performance Evaluation",
+"Z. Wang, P. Jiang, Z. Wang, B. Han et al., Sensors 24(14):4715",
+2024,
+"Journal",
+"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11280904/"
+],
+[
+"ATCO2 corpus (final version)",
+"J. Zuluaga-Gomez et al., Brno University of Technology",
+2024,
+"Journal",
+"https://fit.vut.cz/research/group/speech/public/publi/2024/zuluaga-Gomez_2024_ATCO2_paper_final.pdf"
+],
+[
+"Lessons Learned in Transcribing 5000 h of Air Traffic Control Communications for Robust Automatic Speech Understanding",
+"J. Zuluaga-Gomez, I. Nigmatulina, A. Prasad, P. Motlicek et al., Aerospace (MDPI)",
+2023,
+"Journal",
+"https://doaj.org/article/dfedfda29edc46eb8be58e6f0afd68c4"
+],
+[
+"Block-Based High Performance CNN Architectures for Frame-Level Overlapping Speech Detection",
+"M. Yousefi and J. H. L. Hansen, IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 29",
+2021,
+"Journal",
+"https://par.nsf.gov/servlets/purl/10287302"
+],
+[
+"Approach: Jurnal Teknologi Penerbangan – airband frequency measurement with RTL-SDR, GQRX and GNU Radio at Juanda Airport (Indonesian)",
+"B. B. Harianto, A. S. Prabowo, Politeknik Penerbangan Surabaya",
+2019,
+"Journal",
+"https://garuda.kemdiktisaintek.go.id/documents/detail/2091127"
+],
+[
+"Featuring Software Defined Radio in Airports for ADS-B surveillance (RTL-SDR at YIA and Wirasaba)",
+"Jurnal Rekayasa Elektrika (Universitas Syiah Kuala)",
+null,
+"Journal",
+"https://jurnal.usk.ac.id/JRE/article/download/40764/21_2_4_72_82"
+],
+[
+"Co-channel speech detection via spectral analysis of frequency modulated sub-bands",
+"N. Shokouhi, S. O. Sadjadi, J. H. L. Hansen, Interspeech",
+2014,
+"Conference",
+"https://www.isca-archive.org/interspeech_2014/shokouhi14_interspeech.html"
+],
+[
+"Noise Robust Speech Watermarking with Bit Synchronisation for the Aeronautical Radio",
+"K. Hofbauer and H. Hering, Information Hiding (LNCS, Springer)",
+2007,
+"Conference",
+"https://graz.elsevierpure.com/files/2930722/Hofbauer_IH07_Preprint.pdf"
+],
+[
+"A Comparison of Estimation Methods for the VHF Voice Radio Channel",
+"M. Gruber and K. Hofbauer, CEAS European Air and Space Conference",
+2007,
+"Conference",
+"https://www.fzt.haw-hamburg.de/pers/Scholz/ewade/2007/CEAS2007/papers2007/ceas-2007-070.pdf"
+],
+[
+"A Measurement System and the TUG-EEC-Channels Database for the Aeronautical Voice Radio",
+"K. Hofbauer, IEEE Vehicular Technology Conference (Fall)",
+2006,
+"Conference",
+"https://graz.elsevierpure.com/files/2927319/Hofbauer_VTCfall_2006.pdf"
+],
+[
+"Deep learning separation of colliding AM radio transmissions in aviation (SPIE proceedings)",
+"J. Liu et al., SPIE Digital Library author record",
+null,
+"Conference",
+"https://journals.spiedigitallibrary.org/profile/Jennifer.Liu-4440252"
+],
+[
+"Passive fingerprinting of ADS-B transmitters and avionics data buses",
+"University of Oxford Research Archive",
+null,
+"Conference",
+"https://ora.ox.ac.uk/objects/uuid:0c7ff85f-6335-4cae-8848-852d1b63cd49/files/st435gf670"
+],
+[
+"Adapting Automatic Speech Recognition for Accented Air Traffic Control Communications",
+"M. Y. Z. Wee, J. J. H. Wong, L. Lim et al., arXiv:2502.20311",
+2025,
+"Preprint",
+"https://arxiv.org/html/2502.20311v1"
+],
+[
+"U-Net autoencoder for interference mitigation in communication signals",
+"arXiv:2512.13844",
+2025,
+"Preprint",
+"https://arxiv.org/pdf/2512.13844"
+],
+[
+"Data-driven RF interference rejection and co-channel source separation with deep learning",
+"arXiv:2409.08839",
+2024,
+"Preprint",
+"https://arxiv.org/html/2409.08839v1"
+],
+[
+"ATCO2 corpus: A Large-Scale Dataset for Research on Automatic Speech Recognition and Natural Language Understanding of Air Traffic Control Communications",
+"J. Zuluaga-Gomez, K. Veselý, I. Szöke, A. Blatt, P. Motlicek et al., arXiv:2211.04054",
+2022,
+"Preprint",
+"https://arxiv.org/pdf/2211.04054.pdf"
+],
+[
+"Detecting English Speech in the Air Traffic Control Voice Communication",
+"ATCO2 project, arXiv:2104.02332",
+2021,
+"Preprint",
+"https://arxiv.org/pdf/2104.02332"
+],
+[
+"Frame-based overlapping speech detection using Convolutional Neural Networks",
+"M. Yousefi and J. H. L. Hansen, arXiv:2001.09937 (ICASSP)",
+2020,
+"Preprint",
+"https://arxiv.org/pdf/2001.09937"
+],
+[
+"Overlapped speech recognition from a jointly learned multi-channel neural speech extraction and representation",
+"B. Wu, M. Yu, L. Chen, C. Weng, D. Su, D. Yu, arXiv:1910.13825",
+2019,
+"Preprint",
+"https://arxiv.org/pdf/1910.13825"
+],
+[
+"Radio Frequency Fingerprinting for Aircraft Identification (ADS-B and VDL2, complex-valued CNN; MSc thesis)",
+"A. R. Louwen, supervisors J. Sun and J. Hoekstra, TU Delft",
+2022,
+"Thesis",
+"https://repository.tudelft.nl/record/uuid:5acd138b-b8d8-400b-b6e4-252418eeec5c"
+],
+[
+"Speech Watermarking and Air Traffic Control (PhD thesis)",
+"K. Hofbauer, Graz University of Technology (mentor G. Kubin)",
+2009,
+"Thesis",
+"https://theses.eurasip.org/theses/238/speech-watermarking-and-air-traffic-control"
+],
+[
+"ANO 10 Volume III Part II – Voice Communication Systems (based on ICAO Annex 10 up to Amendment 91)",
+"Civil Aviation Authority of Bangladesh",
+2024,
+"Standard",
+"https://caab.portal.gov.bd/sites/default/files/files/caab.portal.gov.bd/notices/271984c1_45c5_41f3_b3db_dfafe82b9393/2024-04-16-08-00-b49f1d1950faa82f7e25bfc9ed55d42b.pdf"
+],
+[
+"Commission Implementing Regulation (EU) No 1079/2012: air-ground voice communications based on 8.33 kHz channel spacing",
+"EU (legislation.gov.uk consolidated text)",
+2017,
+"Standard",
+"https://www.legislation.gov.uk/eur/2012/1079/pdfs/eur_20121079_2017-12-11_en.pdf"
+],
+[
+"ICAO Doc 9718 Handbook on Radio Frequency Spectrum Requirements for Civil Aviation, Vol. II (draft): VHF air-ground planning criteria",
+"ICAO",
+2013,
+"Standard",
+"https://www2023.icao.int/SAM/Documents/ITU-WRC-15/Doc%209718%20Handbook%20Vol%20IIA%20Jan2013_Draft.docx"
+],
+[
+"ICAO Annex 10 Volume III Part II conformance: Voice Communication Systems (frequency stability for offset-carrier systems, 8.33 kHz)",
+"Civil Aviation Authority of Sri Lanka, Implementing Standard SN-040",
+null,
+"Standard",
+"https://www.caa.lk/images/Civil_Aviation/sn040.pdf"
+],
+[
+"Revisiting VHF DSB-AM frequency planning criteria (co-channel protection of VHF voice)",
+"B. Despérier (Eurocontrol), ICAO Frequency Spectrum Management Panel WG20, Bangkok",
+2025,
+"Report",
+"https://www.icao.int/zh-hans/filebrowser/download/27528?fid=27528"
+],
+[
+"Asia-Pacific Regional Frequency Management Manual, Ed. 1.1",
+"ICAO Asia-Pacific Office",
+2024,
+"Report",
+"https://www.icao.int/sites/default/files/APAC/Documents/edocs/Asia-Pacific-Regional-Frequency-Management-Manual-Ed-1.1-R240307.pdf"
+],
+[
+"Blocked Transmissions / Undetected Simultaneous Transmissions (USiT)",
+"SKYbrary Aviation Safety (EUROCONTROL/ICAO)",
+2024,
+"Report",
+"https://skybrary.aero/articles/blocked-transmissions-undetected-simultaneous-transmissions-usit"
+],
+[
+"Frequency assignment planning criteria for VHF air-ground communication systems (workshop)",
+"ICAO MID, WRC-23 / FSMP workshop",
+2023,
+"Report",
+"https://www.icao.int/MID/Documents/2023/WRC-23%20and%20FSMP-SG17/FSMP-WG17-WRC23WrkShp52_RF_Handbook.pdf"
+],
+[
+"Review of Automatic Speech Recognition Methodologies (DOT/FAA/TC-23/47)",
+"FAA William J. Hughes Technical Center",
+2023,
+"Report",
+"https://rosap.ntl.bts.gov/view/dot/68518/dot_68518_DS1.pdf"
+],
+[
+"Undetected Simultaneous Transmissions: safety recommendations",
+"SKYbrary Aviation Safety",
+2022,
+"Report",
+"https://skybrary.aero/index.php/Undetected_Simultaneous_Transmissions"
+],
+[
+"Channel Estimation for the Voice Radio – Fundamentals for a Measurements-Based Aeronautical Voice Radio Channel Model (EEC Note 06/08)",
+"EUROCONTROL Experimental Centre",
+2008,
+"Report",
+"https://www.eurocontrol.int/archive_download/all/node/9729"
+],
+[
+"Advisory Circular: Communication interference caused by unintentional radio transmissions (stuck microphones)",
+"FAA",
+1974,
+"Report",
+"https://rosap.ntl.bts.gov/view/dot/71086/dot_71086_DS1.pdf"
+],
+[
+"Electrospace Planning and Engineering for the Air Traffic Environment (FAA-RD-70-71)",
+"G. D. Gierhart, R. W. Hubbard, D. V. Glen, ITS, U.S. Dept. of Commerce",
+1970,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/AD0718447.pdf"
+],
+[
+"Aeronautical Voice Radio Channel Modelling and Simulation – A Tutorial Review",
+"K. Hofbauer and G. Kubin, Graz University of Technology",
+null,
+"Report",
+"https://www2.spsc.tugraz.at/www-archive/AdvancedSignalProcessing/SS06-Wireless/Hofbauer_doc.pdf"
+],
+[
+"Blocked, stepped-on and clipped transmissions in pilot-controller communications (1.16% of sampled transmissions)",
+"FAA / DTIC technical report ADA460833",
+null,
+"Report",
+"https://apps.dtic.mil/sti/pdfs/ADA460833.pdf"
+],
+[
+"Frequency Blocking",
+"SKYbrary Aviation Safety",
+null,
+"Report",
+"https://skybrary.aero/articles/frequency-blocking"
+],
+[
+"R&S Series4200: Increasing safety in air traffic control – Detection of Simultaneous Transmissions (DSiT) application card",
+"Rohde & Schwarz",
+null,
+"Whitepaper",
+"https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/pdfs/Series4200_Increasing-safety_ac_en_3607-0817-92_v0100.pdf"
+],
+[
+"ATC radios with the ability to detect simultaneous transmissions",
+"Rohde & Schwarz product news",
+null,
+"Datasheet",
+"https://rohde-schwarz.com/at/_232848.html"
+],
+[
+"US 12,438,599 B2: RF fingerprint profile generation via airborne radios",
+"USPTO Official Gazette",
+2025,
+"Patent",
+"https://patentsgazette.uspto.gov/week40/OG/html/1539-1/US12438599-20251007.html"
+],
+[
+"US 7,236,749 B2: Stuck microphone deselection system and method",
+"Google Patents",
+2007,
+"Patent",
+"https://patents.google.com/patent/US7236749"
+],
+[
+"US 4,335,468: Simultaneous transmission signal detection system",
+"Google Patents (Foster et al.)",
+1982,
+"Patent",
+"https://patents.google.com/patent/US4335468"
+],
+[
+"US 10,263,721: Simultaneous call transmission detection (DSB-AM)",
+"USPTO (priority GB 2014)",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10263721"
+],
+[
+"US 12,640,827: System and method for detecting and alerting about radio communication anomalies (overlapping transmissions)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12640827"
+],
+[
+"US 9,825,794: Weak signal detection in double transmission (CLIMAX carrier offsets incl. 8.33 kHz)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9825794"
+],
+[
+"US 10,972,421 B2 (Frequentis AG)",
+"Google Patents",
+null,
+"Patent",
+"https://patents.google.com/patent/US10972421B2/en"
+],
+[
+"US 4,932,071: Aircraft voice communication anti-blocking device",
+"Google Patents",
+null,
+"Patent",
+"https://patents.google.com/patent/US4932071"
+],
+[
+"US 4,551,854: Anti-blocking device including stuck microphone reliever",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4551854"
+],
+[
+"US 4,549,309: Radio transmitting and receiving apparatus (interfering transmissions, stuck microphone)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4549309"
+],
+[
+"US 10,887,451: Backup push-to-talk function in stuck microphone condition",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10887451"
+],
+[
+"US 12,007,492: Processing a voice radio signal (speech recognition + ADS-B/AIS + direction finding)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12007492"
+],
+[
+"US 5,005,210: Method and apparatus for characterizing a radio transmitter (turn-on transient fingerprint)",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5005210"
+],
+[
+"US 9,673,920 / 10,805,018: Intrusion detection and radio fingerprint tracking",
+"USPTO",
+null,
+"Patent",
+"https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9673920"
+],
+[
+"RTLSDR-Airband: multichannel AM/NFM airband scanner with automatic volume equalisation",
+"GitHub (rtl-airband)",
+null,
+"Software",
+"https://github.com/rtl-airband/RTLSDR-Airband/wiki"
+],
+[
+"How to set up an SDR for monitoring VHF airband (8–10 kHz AM, SDR#, SDR++, GQRX)",
+"RF Essentials knowledge base",
+2026,
+"Article",
+"https://rfessentials.com/rf-knowledge-base/how-do-i-set-up-an-sdr-for-monitoring-aircraft-communications-on-the-vhf-airband/"
+],
+[
+"R80 Synthesised Aviation Band Receiver Kit (review)",
+"A. Woodfield, Silicon Chip magazine",
+2021,
+"Article",
+"https://www.siliconchip.com.au/Issue/SC/2021/November/R80+Synthesised+Aviation+Band+Receiver+Kit"
+],
+[
+"UK AIC 106/1989: Compatibility of airborne VHF RTF receivers with off-set carrier systems (quoted)",
+"PPRuNe forum (UK CAA circular text)",
+1989,
+"Article",
+"https://www.pprune.org/1064849-post2.html"
+],
+[
+"Let's talk: communication breakdown analysis of 535 reported incidents (Eurocontrol)",
+"Flight International",
+null,
+"Article",
+"https://www.flightglobal.com/lets-talk/63170.article"
+]
+],
+"gaps": [
+[
+"Low-cost DSiT for small airfields",
+"DSiT exists inside high-end ATC radios (R&S Series4200) and in patents; flying schools and small Indian airfields have no add-on.",
+"An RTL-SDR box beside any existing tower radio that flags simultaneous calls."
+],
+[
+"Which transmitter is which",
+"Carrier-offset detection tells that two carriers exist, not who they are.",
+"Use each aircraft radio's steady carrier offset as a fingerprint and keep a per-callsign table (claim)."
+],
+[
+"Beat note vs carrier-pair evidence",
+"Patents use carrier counting; speech papers use overlap detection on audio; no paper combines both on VHF AM.",
+"Fuse envelope beat-note detection with spectral carrier pairs and compare detection probability."
+],
+[
+"Labelled data",
+"ATCO2 provides thousands of hours of ATC speech but no labels for simultaneous transmissions.",
+"Create a small labelled set with two handheld transceivers into dummy loads/cable and release it."
+],
+[
+"8.33 kHz channel effects",
+"Most detection literature assumes 25 kHz channels; 8.33 kHz leaves less room for carrier offsets.",
+"Measure how detection degrades with 8.33 kHz spacing and climax offsets."
+],
+[
+"Indian incident statistics",
+"Eurocontrol and FAA have studied blocked transmissions; no public Indian study was found.",
+"Log events at a training airfield for a month (with permission) – a short paper."
+]
+],
+"trends": [
+[
+"Detection of simultaneous transmissions in ATC radios",
+"Vendors add DSiT as a software option; EUROCONTROL recognises USiT as a safety issue.",
+"Benchmark your algorithm against the published DSiT behaviour."
+],
+[
+"AI and ASR in ATC",
+"Large corpora (ATCO2, 5000 h) and reviews (Sensors 2024, FAA 2023).",
+"Use ATCO2 audio to test false alarms on real speech."
+],
+[
+"Deep-learning separation of colliding AM signals",
+"SPIE work separates two AM transmissions; overlap-detection CNNs from speech research.",
+"Future work: separate both messages, not just detect them."
+],
+[
+"RF fingerprinting of aircraft",
+"TU Delft thesis fingerprints ADS-B/VDL2; patents on airborne RF profiles (2025).",
+"Extend fingerprinting to analog AM voice carriers."
+],
+[
+"8.33 kHz conversion and planning updates",
+"EU 1079/2012, ICAO Doc 9718 and 2025 FSMP work revisit VHF AM protection criteria.",
+"Design the filter bank for both 25 and 8.33 kHz channels."
+],
+[
+"Low-cost SDR airband monitoring",
+"RTLSDR-Airband, Raspberry Pi multi-dongle stations, academic airband measurements.",
+"Your prototype platform."
+]
+]
+}
