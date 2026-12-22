@@ -1,4 +1,18 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.t-sim{--tc:#0e7490}
+.simdl{border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 16px;background:var(--paper)}
+.simdl h4{margin:0 0 6px}
+.simdl .kitbtn.g0{background:#0e7490}.simdl .kitbtn.g1{background:#1d4ed8}.simdl .kitbtn.g2{background:#475569}.simdl .kitbtn.g3{background:#b45309}.simdl .kitbtn.g4{background:#7c3aed}
+.simsec p,.simsec li{max-width:86ch}
+.simsec pre{background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:13px}
+.simsec code{font-family:var(--f-mono);font-size:.92em}
+.simsec pre code{font-size:13px}
+.simsec figure{margin:14px 0}
+.simsec figcaption{font-size:13px;color:var(--muted)}
+.simsec blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid #b45309;background:#fff7ed;border-radius:6px}
+.eq{margin:10px 0;overflow-x:auto;font-size:1.05em}.eq.il{display:inline;margin:0}
+.simguide{padding:12px 16px}.simguide h2{font-size:16px;margin:14px 0 6px}
+.simfiles td button{font:600 12px/1 inherit;padding:5px 9px;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer}
+</style></head><body>
 <title>MCMS PBL Project Pages</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -458,6 +472,7 @@ body.solo nav,body.solo .picker{display:none}
     ['plan','Build plan',['Implementation steps','Milestones from idea to product','Week-by-week plan']],
     ['survey','Survey and literature',['Survey of published work','Literature library, 2016 to now']],
     ['litgap','Literature, gaps and trends',[]],
+    ['sim','Simulation (no hardware)',[]],
     ['design_in','India Design Patent',['Your design filing pack','Write your design application here','How design registration works in India','Forms and fees','What a design registration protects','Design filing checklist']],
     ['paper','IEEE paper',['Write your paper here','IEEE paper structure for this project','Bibliography (IEEE style)','Research outputs']],
     ['srep','Scientific Reports',['Write your Scientific Reports paper here','Scientific Reports: how the article is organised']],
@@ -500,6 +515,41 @@ body.solo nav,body.solo .picker{display:none}
     const f=pane.querySelector('.lfilt');
     f.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const k=b.dataset.k; f.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); pane.querySelectorAll('tbody tr[data-k]').forEach(tr=>tr.hidden=!!k&&tr.dataset.k!==k);});
   }
+
+  let KATEX=null;
+  function katexLoad(){ if(KATEX) return KATEX; KATEX=new Promise((res,rej)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css';document.head.appendChild(l);const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js';sc.onload=()=>res(window.katex);sc.onerror=rej;document.head.appendChild(sc);}); return KATEX; }
+  function eqRender(root){ const els=[...root.querySelectorAll('.eq')]; if(!els.length) return; els.forEach(e=>{e.textContent=e.dataset.tex;});
+    katexLoad().then(k=>els.forEach(e=>{try{k.render(e.dataset.tex,e,{displayMode:!e.classList.contains('il'),throwOnError:false});}catch(x){}})).catch(()=>{}); }
+  const SIMKIT=new Map();
+  async function simKit(reg){ if(!SIMKIT.has(reg)){ const r=await fetch('sim/'+encodeURIComponent(reg)+'/_portal/kit.json'); if(!r.ok) throw new Error('kit'); SIMKIT.set(reg,await r.json()); } return SIMKIT.get(reg); }
+  async function simFill(pane,o){
+    if(!pane||!o) return;
+    pane.innerHTML='<section><h3>Simulation (no hardware)</h3><p class="rnote">Loading your simulation kit…</p></section>';
+    let d=null; try{ const r=await fetch('sim/'+encodeURIComponent(o.reg)+'/_portal/page.json',{cache:'no-cache'}); if(r.ok) d=await r.json(); }catch(e){}
+    if(cur!==o) return;
+    if(!d){ pane.innerHTML='<section><h3>Simulation (no hardware)</h3><p class="rnote">A software simulation kit for this project (GNU Radio Companion, MATLAB and Simulink, Keysight ADS and Cadence AWR Microwave Office) is being prepared. Check this tab again soon. Until then, start your simulation from the Build plan tab, week 4.</p></section>'; return; }
+    const kb=n=>n<1024?n+' B':(n/1024).toFixed(1)+' kB';
+    pane.innerHTML=`<section class="simsec"><h3>Simulate your project without hardware</h3>
+      <div class="simdl"><h4>Download the simulation kit</h4><p class="rnote">Ready-made files for <b>${esc(d.project)}</b> (updated ${esc(d.updated)}). The GNU Radio flowgraphs and the MATLAB script have been run and give the results shown on this page. Unzip the kit and start with README.md.</p>
+      <div class="kitbtns">${d.groups.map((g,i)=>`<button type="button" class="kitbtn g${i}" data-simg="${i}">${esc(g[0])}<small>${i?esc(g[1]):'all tools, one zip'}</small></button>`).join('')}</div><div class="kitmsg" role="status"></div></div>
+      ${d.intro}</section>
+      ${d.sections.map(([t,h])=>`<section class="simsec"><h3>${esc(t)}</h3>${h}</section>`).join('')}
+      <section class="simsec"><h3>All kit files</h3><p class="rnote">Download a single file if you only need one.</p>
+      <div class="tbl"><table class="sv simfiles"><thead><tr><th scope="col">File</th><th scope="col" class="cy">Size</th><th scope="col" class="ct">Get it</th></tr></thead><tbody>${d.list.map(([f,n])=>`<tr><td><code>${esc(f)}</code></td><td>${kb(n)}</td><td><button type="button" data-simf="${esc(f)}">Download</button></td></tr>`).join('')}</tbody></table></div><div class="kitmsg simfmsg" role="status"></div></section>`;
+    eqRender(pane);
+    pane.addEventListener('click',async e=>{
+      const b=e.target.closest('[data-simg],[data-simf]'); if(!b) return;
+      const msg=b.hasAttribute('data-simf')?pane.querySelector('.simfmsg'):pane.querySelector('.simdl .kitmsg');
+      b.disabled=true; msg.textContent='Preparing…';
+      try{ const K=await simKit(o.reg); const top='Project'+o.reg.slice(-3)+'_'+(o.name||'sim').replace(/[^A-Za-z0-9]+/g,'')+'_SimKit';
+        if(b.hasAttribute('data-simf')){ const f=b.dataset.simf; await saveFile(f.split('/').pop(),new Blob([K.files[f]],{type:'text/plain'}),msg); }
+        else { const g=d.groups[+b.dataset.simg]; await libs(['jszip']); const z=new JSZip();
+          Object.entries(K.files).forEach(([f,t])=>{ if(!g[1]||f.startsWith(g[1])||f==='README.md') z.file(top+'/'+f,t); });
+          await saveFile(top+(g[1]?'_'+g[1].replace(/\W/g,''):'')+'.zip',await z.generateAsync({type:'blob'}),msg); }
+      }catch(x){ msg.textContent='The kit could not be prepared. Check your connection and try again.'; }
+      b.disabled=false;
+    });
+  }
   const LOCK=new Set(['design_in','srep','access','trans','ieee','conf','sch','core','labs']);
   function tabify(){
     const art=main.querySelector('.sheet'); const secs=[...art.querySelectorAll(':scope > section')];
@@ -515,6 +565,7 @@ body.solo nav,body.solo .picker{display:none}
     bar.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){show(b.dataset.tab);bar.scrollIntoView({block:'nearest'});}});
     show(curTab);
     litFill(panes.litgap,cur);
+    simFill(panes.sim,cur);
     const cp=art.querySelector('#copytex'); if(cp) cp.addEventListener('click',async()=>{const t=art.querySelector('#tex').textContent;try{await navigator.clipboard.writeText(t);cp.textContent='Copied';}catch(e){const r=document.createRange();r.selectNodeContents(art.querySelector('#tex'));const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected: press Ctrl+C';}setTimeout(()=>cp.textContent='Copy LaTeX (IEEEtran)',2500);});
   }
   const ACR={FM:'Frequency modulation',AM:'Amplitude modulation',RDS:'Radio Data System',SDR:'Software-defined radio',MCU:'Microcontroller unit',RF:'Radio frequency',BER:'Bit error rate',SNR:'Signal-to-noise ratio',FSK:'Frequency-shift keying',BPSK:'Binary phase-shift keying',QPSK:'Quadrature phase-shift keying',OFDM:'Orthogonal frequency-division multiplexing',OOK:'On-off keying',DSSS:'Direct-sequence spread spectrum',FEC:'Forward error correction',CRC:'Cyclic redundancy check',GNSS:'Global navigation satellite system',GPS:'Global Positioning System',NavIC:'Navigation with Indian Constellation',IMU:'Inertial measurement unit',BLE:'Bluetooth Low Energy',CSI:'Channel state information',FMCW:'Frequency-modulated continuous wave',UWB:'Ultra-wideband',AIS:'Automatic Identification System',ADS:'Automatic dependent surveillance',TDR:'Time-domain reflectometry',ISI:'Inter-symbol interference',PLC:'Power-line communication',ATC:'Air-traffic control',VHF:'Very high frequency',VLF:'Very low frequency',LoRa:'Long Range (chirp spread spectrum)',PCB:'Printed circuit board',FPGA:'Field-programmable gate array',ADC:'Analogue-to-digital converter',LNA:'Low-noise amplifier',ECG:'Electrocardiogram',UAV:'Unmanned aerial vehicle',TLE:'Two-line element set',CAP:'Common Alerting Protocol',DF:'Direction finding',S4:'Amplitude scintillation index','C/N0':'Carrier-to-noise density ratio',ACM:'Adaptive coding and modulation',IoT:'Internet of Things',ISM:'Industrial, scientific and medical band',WPC:'Wireless Planning and Coordination wing (India)'};
