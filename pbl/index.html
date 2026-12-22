@@ -542,9 +542,10 @@ body.solo nav,body.solo .picker{display:none}
       const msg=b.hasAttribute('data-simf')?pane.querySelector('.simfmsg'):pane.querySelector('.simdl .kitmsg');
       b.disabled=true; msg.textContent='Preparing…';
       try{ const K=await simKit(o.reg); const top='Project'+o.reg.slice(-3)+'_'+(o.name||'sim').replace(/[^A-Za-z0-9]+/g,'')+'_SimKit';
-        if(b.hasAttribute('data-simf')){ const f=b.dataset.simf; await saveFile(f.split('/').pop(),new Blob([K.files[f]],{type:'text/plain'}),msg); }
+        const raw=v=>typeof v==='string'?v:Uint8Array.from(atob(v.b64),c=>c.charCodeAt(0));
+        if(b.hasAttribute('data-simf')){ const f=b.dataset.simf, v=K.files[f]; await saveFile(f.split('/').pop(),new Blob([raw(v)],{type:typeof v==='string'?'text/plain':'image/png'}),msg); }
         else { const g=d.groups[+b.dataset.simg]; await libs(['jszip']); const z=new JSZip();
-          Object.entries(K.files).forEach(([f,t])=>{ if(!g[1]||f.startsWith(g[1])||f==='README.md') z.file(top+'/'+f,t); });
+          Object.entries(K.files).forEach(([f,t])=>{ if(!g[1]||f.startsWith(g[1])||f==='README.md') z.file(top+'/'+f,raw(t)); });
           await saveFile(top+(g[1]?'_'+g[1].replace(/\W/g,''):'')+'.zip',await z.generateAsync({type:'blob'}),msg); }
       }catch(x){ msg.textContent='The kit could not be prepared. Check your connection and try again.'; }
       b.disabled=false;

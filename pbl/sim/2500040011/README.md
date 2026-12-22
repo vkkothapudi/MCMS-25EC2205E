@@ -13,7 +13,18 @@ You can finish this project without buying any parts. The whole system is modell
 | Antenna match, FM-band filter, LNA, noise budget | Keysight ADS **or** Cadence AWR Microwave Office | `rf/` |
 | Expected plots and numbers to compare against | — | `results/` |
 
-Work in this order: **1 → 2 → 3 → 4**. Steps 1 and 2 give your main results, step 3 gives the RF hardware design, and step 4 is your presentation.
+Work in this order: **1 → 2 → 3 → 4**.
+
+**Build it yourself.** Each tool has a step-by-step guide that takes you from an empty canvas to a finished simulation: placing every block, setting every parameter, making every wire, and running.
+
+| Tool | Guide | Diagram of the connections |
+|---|---|---|
+| GNU Radio Companion (22 blocks, 22 wires) | `gnuradio/BUILD_GUIDE_GRC.md` | `gnuradio/fig_grc_blocks.png` |
+| Simulink (43 blocks, 47 wires) | `matlab/BUILD_GUIDE_SIMULINK.md` | `matlab/fig_simulink_blocks.png` |
+| Keysight ADS | `rf/guide_ads.md` | `rf/fig_rf_bpf_schematic.png`, `rf/fig_rf_chain.png` |
+| Cadence AWR Microwave Office | `rf/guide_awr.md` | same as ADS |
+
+The ready-made `.grc` files and the Simulink builder script give the same result, so use them to check your own build. Steps 1 and 2 give your main results, step 3 gives the RF hardware design, and step 4 is your presentation.
 
 ---
 
@@ -250,10 +261,12 @@ $$
 ## Files
 
 ```
-gnuradio/   rdswake_demo.grc  rdswake_batch.grc  rdswake_sweep.py  make_grc.py  rdswake_dsp.py
+gnuradio/   BUILD_GUIDE_GRC.md  fig_grc_blocks.png  python_blocks/{B1_rds_alert_encoder, B16_rdswake_receiver}.py
+            rdswake_demo.grc  rdswake_batch.grc  rdswake_sweep.py  make_grc.py  rdswake_dsp.py
 python/     rdswake_dsp.py  rdswake_chain.py      (python3 rdswake_chain.py --cnr 15 --period 5 --window 0.3)
-matlab/     rdswake_matlab_sim.m  rdswake_run.m  build_rdswake_simulink.m  rdswake_params.m
+matlab/     BUILD_GUIDE_SIMULINK.md  fig_simulink_blocks.png
+            rdswake_matlab_sim.m  rdswake_run.m  build_rdswake_simulink.m  rdswake_params.m
             rdswake_simulink_results.m  simulink_blocks/{rds_encoder_blk, fm_discriminator_blk, rdswake_rx_blk}.m
-rf/         guide_ads.md  guide_awr.md  rf_frontend.py  fm_bpf.cir  fm_bpf_ads.net  fm_bpf_e24_q50.s2p
+rf/         guide_ads.md  guide_awr.md  fig_rf_bpf_schematic.png  fig_rf_chain.png  rf_frontend.py  fm_bpf.cir  fm_bpf_ads.net  fm_bpf_e24_q50.s2p
 results/    figures and sweep_summary.csv from this kit
 ```

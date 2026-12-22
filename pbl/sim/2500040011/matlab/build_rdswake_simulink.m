@@ -149,6 +149,7 @@ wire('RDS-Wake receiver/2', 'Wake timeline/2');
 wire('RDS-Wake receiver/3', 'Wake timeline/3');
 try
     add('simulink/Sinks/XY Graph', 'RDS constellation', P(2120, 300, 60, 60));
+    try, set_param([mdl '/RDS constellation'], 'xmin', '-0.05', 'xmax', '0.05', 'ymin', '-0.05', 'ymax', '0.05'); catch, end
     wire('RDS-Wake receiver/4', 'RDS constellation/1');
     wire('RDS-Wake receiver/5', 'RDS constellation/2');
 catch err
