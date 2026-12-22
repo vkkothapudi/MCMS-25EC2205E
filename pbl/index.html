@@ -10,7 +10,8 @@
 .simsec figcaption{font-size:13px;color:var(--muted)}
 .simsec blockquote{margin:10px 0;padding:8px 12px;border-left:4px solid #b45309;background:#fff7ed;border-radius:6px}
 .eq{margin:10px 0;overflow-x:auto;font-size:1.05em}.eq.il{display:inline;margin:0}
-.simguide{padding:12px 16px}.simguide h2{font-size:16px;margin:14px 0 6px}
+.fillx.simguide{display:block;padding:12px 18px;font-size:14.5px;line-height:1.55}
+.fillx.simguide p{margin:0 0 10px}.fillx.simguide ul,.fillx.simguide ol{margin:0 0 10px;padding-left:22px}.fillx.simguide h3{font-size:15px;margin:14px 0 6px}.fillx.simguide figure img{max-width:100%;height:auto}.simguide h2{font-size:16px;margin:14px 0 6px}
 .simfiles td button{font:600 12px/1 inherit;padding:5px 9px;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer}
 .simsec figure img{cursor:zoom-in}
 .zbox{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.92);display:flex;flex-direction:column}
@@ -451,7 +452,7 @@ body.solo nav,body.solo .picker{display:none}
   let DL=null; try{ window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{DL=d}).catch(()=>{}); }catch(e){}
   const KITS=new WeakMap();
   document.addEventListener('click',async e=>{
-    const b=e.target.closest('.kitbtn'); if(!b||!cur||!cur.kit) return;
+    const b=e.target.closest('.kitbtn'); if(!b||!b.closest('.kitbox')||!cur||!cur.kit) return;
     const box=b.closest('.kitbox'), msg=box.querySelector('.kitmsg'), [name]=cur.kit.files[+b.dataset.kit];
     const btns=box.querySelectorAll('.kitbtn'); btns.forEach(x=>x.disabled=true); msg.textContent='Preparing '+name+'…';
     try{
