@@ -161,3 +161,26 @@ with schemdraw.Drawing(file=OUT + '/fig_rf_chain.png', show=False, dpi=130) as d
     d += dsp.Box(w=3.4, h=1.4).anchor('W').label('FM tuner IC\n(RDS decoder)')
 
 print('diagrams done')
+
+# ---------------- end-to-end RF receiver with nodes ----------------
+with schemdraw.Drawing(file=OUT + '/fig_e2e_chain.png', show=False, dpi=130) as d:
+    d.config(unit=2.2, fontsize=10)
+    d += elm.Label().label('End-to-end RF receiver for ADS / AWR: nodes N0-N6 (expected levels for −90 dBm at the antenna)', fontsize=11).at((14, 3.4))
+    d += (a := elm.Antenna().at((0, 1)).label('N0\n−90.0 dBm\n98 MHz', loc='left'))
+    d += (b1 := dsp.Box(w=2.2, h=1.2).anchor('W').at(a.start).label('L-match\n36 nH/20 pF'))
+    d += dsp.Line().right().at(b1.E).length(1.9).label('N1\n−90.1', loc='top')
+    d += (b2 := dsp.Box(w=2.2, h=1.2).anchor('W').label('BPF\n87.5–108'))
+    d += dsp.Line().right().at(b2.E).length(1.9).label('N2\n−91.2', loc='top')
+    d += (am := dsp.Amp().anchor('input').label('LNA\n15 dB', loc='bottom', ofst=.2))
+    d += dsp.Line().right().at(am.out).length(1.9).label('N3\n−76.2', loc='top')
+    d += (mx := dsp.Mixer().anchor('W').label('Mixer', loc='top', ofst=.2))
+    d += dsp.Line().down().at(mx.S).length(1.0)
+    d += (osc := dsp.Oscillator().anchor('N'))
+    d += elm.Label().at((osc.center[0] + 2.4, osc.center[1])).label('LO 108.7 MHz, +7 dBm')
+    d += dsp.Line().right().at(mx.E).length(1.9).label('N4  −82.7\n(10.7 MHz)', loc='top')
+    d += (b3 := dsp.Box(w=2.4, h=1.2).anchor('W').label('IF filter\n10.7 MHz\n180 kHz'))
+    d += dsp.Line().right().at(b3.E).length(1.9).label('N5\n−86.7', loc='top')
+    d += (am2 := dsp.Amp().anchor('input').label('IF amp\n40 dB', loc='bottom', ofst=.2))
+    d += dsp.Line().right().at(am2.out).length(1.9).label('N6\n−46.7 dBm', loc='top')
+    d += dsp.Box(w=2.6, h=1.2).anchor('W').label('FM demod\n→ P7 … P12')
+print('e2e diagram done')

@@ -50,20 +50,37 @@ for s in secs:
     sections.append([re.sub(r'^\d+\.\s*', '', title), h])
 
 BUILD = [('gnuradio/BUILD_GUIDE_GRC.md', 'GNU Radio Companion: 22 blocks, 22 wires, from empty canvas to run', ['fig_grc_blocks.png']),
-         ('matlab/BUILD_GUIDE_SIMULINK.md', 'Simulink: 43 blocks, 47 wires, from blank model to run', ['fig_simulink_blocks.png']),
-         ('rf/guide_ads.md', 'Keysight ADS: place parts, wire nodes, simulate S-parameters', ['fig_rf_bpf_schematic.png', 'fig_rf_chain.png']),
-         ('rf/guide_awr.md', 'Cadence AWR Microwave Office: place elements, wire nodes, simulate', ['fig_rf_bpf_schematic.png', 'fig_rf_chain.png'])]
+         ('matlab/BUILD_GUIDE_SIMULINK.md', 'Simulink: 43 blocks, 47 wires, probe points and end-to-end link', ['fig_simulink_blocks.png']),
+         ('rf/guide_ads.md', 'Keysight ADS: filter, match, cascade and the end-to-end receiver (antenna to IF, Harmonic Balance)', ['fig_rf_bpf_schematic.png', 'fig_rf_chain.png', 'fig_e2e_chain.png']),
+         ('rf/guide_awr.md', 'Cadence AWR Microwave Office / VSS: filter, match, cascade and the end-to-end receiver', ['fig_rf_bpf_schematic.png', 'fig_rf_chain.png', 'fig_e2e_chain.png'])]
 bh = '<p>Each guide takes you from an empty canvas to a finished simulation: placing every block, setting every parameter, making every wire (with a tick-off table), running, and what you should see. Open a guide, keep its connection diagram beside it, and build. The ready-made files in the kit give the same result, so use them to check your build.</p>'
 for i, (g, label, figs) in enumerate(BUILD):
     gt = open(os.path.join(src, g)).read().split('\n', 1)[1]
-    fh = ''.join('<figure><a href="sim/%s/_portal/fig/%s" target="_blank" rel="noopener"><img src="sim/%s/_portal/fig/%s" alt="Connection diagram" loading="lazy"></a><figcaption>Connection diagram (click to open full size).</figcaption></figure>' % (reg, f, reg, f) for f in figs)
+    fh = ''.join('<figure><a href="sim/%s/_portal/fig/%s" target="_blank" rel="noopener"><img src="sim/%s/_portal/fig/%s" alt="Connection diagram" loading="lazy"></a><figcaption>Connection diagram (click to enlarge).</figcaption></figure>' % (reg, f, reg, f) for f in figs)
     bh += '<details class="fill"%s><summary>%s</summary><div class="fillx simguide">%s%s</div></details>' % (' open' if i == 0 else '', label, fh, mdx(gt))
 sections.insert(1, ['Build the block diagrams yourself, step by step', bh])
+pr = open(os.path.join(src, 'probes', 'PROBES.md')).read().split('\n', 1)[1]
+PF = {'P1.': ['P01_encoder_output.png'], 'P2.': ['P02_rds_shaping_filter.png'], 'P3.': ['P03_rds_on_57kHz.png'],
+      'P4.': ['P04_mpx.png'], 'P5.': ['P05_fm_modulator.png'], 'P6.': ['P06_channel.png'], 'P7.': ['P07_fm_discriminator.png'],
+      'P8.': ['P08_rds_downconversion.png'], 'P9.': ['P09_carrier_phase.png'], 'P10': ['P10_matched_filter_timing.png'],
+      'P11': ['P11_block_sync.png'], 'P12': ['P12_wake_timeline.png'],
+      'RF ': ['fig_e2e_chain.png', 'fig_e2e_levels.png', 'fig_e2e_image.png', 'fig_e2e_link.png']}
+chunks = re.split(r'^## ', pr, flags=re.M)
+ph = mdx(chunks[0])
+for c in chunks[1:]:
+    title, body = c.split('\n', 1)
+    figs = PF.get(title[:3], [])
+    CAP = {'fig_e2e_chain.png': 'End-to-end RF receiver with nodes N0-N6', 'fig_e2e_levels.png': 'Signal, noise, noise figure and SNR at each node',
+           'fig_e2e_image.png': 'Image rejection of the front-end filter', 'fig_e2e_link.png': 'Antenna level to CNR to missed alerts'}
+    fh = ''.join('<figure><img src="sim/%s/_portal/fig/%s" alt="%s" loading="lazy"><figcaption>%s (click to enlarge)</figcaption></figure>' % (reg, f, html.escape(CAP.get(f, title)), html.escape(CAP.get(f, title))) for f in figs)
+    ph += '<details class="fill"%s><summary>%s</summary><div class="fillx simguide">%s%s</div></details>' % (' open' if title.startswith('P1.') else '', html.escape(title), fh, mdx(body))
+sections.insert(2, ['Signal at every block: what, where, how and why (P1–P12, RF nodes N0–N6)', ph])
 intro = mdx(re.sub(r'^# .*\n', '', head))
 
-for f in os.listdir(os.path.join(src, 'results')):
-    if f.endswith('.png'):
-        shutil.copy(os.path.join(src, 'results', f), out + '/fig/' + f)
+for root_, _, fs_ in os.walk(src):
+    for f in fs_:
+        if f.endswith('.png') and '_portal' not in root_:
+            shutil.copy(os.path.join(root_, f), out + '/fig/' + f)
 
 files = {}
 for root, _, fs in os.walk(src):

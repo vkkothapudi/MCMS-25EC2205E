@@ -12,6 +12,14 @@
 .eq{margin:10px 0;overflow-x:auto;font-size:1.05em}.eq.il{display:inline;margin:0}
 .simguide{padding:12px 16px}.simguide h2{font-size:16px;margin:14px 0 6px}
 .simfiles td button{font:600 12px/1 inherit;padding:5px 9px;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.simsec figure img{cursor:zoom-in}
+.zbox{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.92);display:flex;flex-direction:column}
+.zbox .zbar{display:flex;gap:8px;align-items:center;padding:8px 12px;color:#fff;font:600 14px/1.2 system-ui,sans-serif;flex-wrap:wrap}
+.zbox .zbar button{background:#fff;color:#0f172a;border:0;border-radius:6px;padding:6px 12px;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
+.zbox .zbar .zt{flex:1;min-width:160px;opacity:.9;font-weight:500}
+.zbox .zarea{flex:1;overflow:auto;cursor:grab;display:block;text-align:center}
+.zbox .zarea.drag{cursor:grabbing}
+.zbox .zarea img{display:inline-block;background:#fff;max-width:none;margin:12px auto;box-shadow:0 4px 30px rgba(0,0,0,.5)}
 </style></head><body>
 <title>MCMS PBL Project Pages</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -539,6 +547,27 @@ body.solo nav,body.solo .picker{display:none}
       try{ SIMKEY=await kek(pw,X.salt,X.iter); }catch(x){ m.textContent='This browser cannot unlock the section.'; return; }
       if(!(await tryOpen())){ SIMKEY=null; m.textContent='Wrong password. Try again.'; } });
   }
+
+  function zoomOpen(img){
+    const cap=(img.closest('figure')?.querySelector('figcaption')?.textContent||img.alt||'').replace(' (click to enlarge)','');
+    const box=document.createElement('div'); box.className='zbox'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Enlarged figure');
+    box.innerHTML='<div class="zbar"><span class="zt"></span><button type="button" data-z="out" aria-label="Zoom out">−</button><span class="zp">100%</span><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit to screen</button><button type="button" data-z="1">Actual size</button><button type="button" data-z="x">Close (Esc)</button></div><div class="zarea"><img alt=""></div>';
+    box.querySelector('.zt').textContent=cap; const im=box.querySelector('img'); im.src=img.src; im.alt=img.alt||'';
+    const area=box.querySelector('.zarea'), pct=box.querySelector('.zp'); let sc=1;
+    const set=v=>{ sc=Math.max(.1,Math.min(6,v)); im.style.width=(im.naturalWidth*sc)+'px'; pct.textContent=Math.round(sc*100)+'%'; };
+    const fit=()=>set(Math.min((area.clientWidth-24)/im.naturalWidth,(area.clientHeight-24)/im.naturalHeight,1.5));
+    const close=()=>{ box.remove(); document.removeEventListener('keydown',key); img.focus&&img.focus(); };
+    const key=e=>{ if(e.key==='Escape') close(); else if(e.key==='+'||e.key==='=') set(sc*1.25); else if(e.key==='-') set(sc/1.25); };
+    box.querySelector('.zbar').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const z=b.dataset.z;
+      if(z==='in') set(sc*1.25); else if(z==='out') set(sc/1.25); else if(z==='fit') fit(); else if(z==='1') set(1); else close(); });
+    area.addEventListener('wheel',e=>{ if(e.ctrlKey||e.metaKey){ e.preventDefault(); set(sc*(e.deltaY<0?1.15:1/1.15)); } },{passive:false});
+    let dr=null; area.addEventListener('pointerdown',e=>{ dr={x:e.clientX,y:e.clientY,l:area.scrollLeft,t:area.scrollTop}; area.classList.add('drag'); area.setPointerCapture(e.pointerId); });
+    area.addEventListener('pointermove',e=>{ if(dr){ area.scrollLeft=dr.l-(e.clientX-dr.x); area.scrollTop=dr.t-(e.clientY-dr.y); } });
+    area.addEventListener('pointerup',()=>{ dr=null; area.classList.remove('drag'); });
+    document.addEventListener('keydown',key); document.body.appendChild(box);
+    const go=()=>fit(); if(im.complete) go(); else im.onload=go;
+    box.querySelector('[data-z="x"]').focus();
+  }
   function simShow(pane,o,d){
     const kb=n=>n<1024?n+' B':(n/1024).toFixed(1)+' kB';
     pane.innerHTML=`<section class="simsec"><h3>Simulate your project without hardware</h3>
@@ -548,8 +577,10 @@ body.solo nav,body.solo .picker{display:none}
       ${d.sections.map(([t,h])=>`<section class="simsec"><h3>${esc(t)}</h3>${h}</section>`).join('')}
       <section class="simsec"><h3>All kit files</h3><p class="rnote">Download a single file if you only need one.</p>
       <div class="tbl"><table class="sv simfiles"><thead><tr><th scope="col">File</th><th scope="col" class="cy">Size</th><th scope="col" class="ct">Get it</th></tr></thead><tbody>${d.list.map(([f,n])=>`<tr><td><code>${esc(f)}</code></td><td>${kb(n)}</td><td><button type="button" data-simf="${esc(f)}">Download</button></td></tr>`).join('')}</tbody></table></div><div class="kitmsg simfmsg" role="status"></div></section>`;
+    pane.querySelectorAll('img[data-fig]').forEach(im=>{ const b=d.figdata&&d.figdata[im.dataset.fig]; if(b) im.src=URL.createObjectURL(new Blob([ub(b)],{type:'image/png'})); });
     eqRender(pane);
     pane.addEventListener('click',async e=>{
+      const zi=e.target.closest('.simsec figure img'); if(zi){ zoomOpen(zi); return; }
       const b=e.target.closest('[data-simg],[data-simf]'); if(!b) return;
       const msg=b.hasAttribute('data-simf')?pane.querySelector('.simfmsg'):pane.querySelector('.simdl .kitmsg');
       b.disabled=true; msg.textContent='Preparing…';
