@@ -20,6 +20,12 @@
 .zbox .zarea{flex:1;overflow:auto;cursor:grab;display:block;text-align:center}
 .zbox .zarea.drag{cursor:grabbing}
 .zbox .zarea img{display:inline-block;background:#fff;max-width:none;margin:12px auto;box-shadow:0 4px 30px rgba(0,0,0,.5)}
+.t-fnd{--tc:#15803d}
+.fndsum td,.fndsum th{vertical-align:top}
+.fndsum button{font:600 12px/1 inherit;padding:6px 10px;border-radius:6px;border:1px solid #94a3b8;background:#fff;color:#0f172a;cursor:pointer}
+.fndwork{border:1px solid #cbd5e1;border-radius:10px;padding:4px 18px 14px;background:#fff;margin-top:10px}
+.fndwork h1{font-size:20px;margin:14px 0 6px}.fndwork h2{font-size:17px;margin:16px 0 6px}.fndwork h3{font-size:15px;margin:12px 0 4px}
+.fndmeta{font-size:13px;color:#475569}
 </style></head><body>
 <title>MCMS PBL Project Pages</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -478,6 +484,7 @@ body.solo nav,body.solo .picker{display:none}
   const TABS=[['overview','Overview',['The product','Idea','Targets and applications','Uses by sector']],
     ['design','Design and 3D',['Block diagram and 3D concept','Inside the product: components and circuit board','Build','Equipment you will need']],
     ['plan','Build plan',['Implementation steps','Milestones from idea to product','Week-by-week plan']],
+    ['fnd','Student Findings of Project',[]],
     ['survey','Survey and literature',['Survey of published work','Literature library, 2016 to now']],
     ['litgap','Literature, gaps and trends',[]],
     ['sim','Simulation (no hardware)',[]],
@@ -524,6 +531,35 @@ body.solo nav,body.solo .picker{display:none}
     f.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const k=b.dataset.k; f.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); pane.querySelectorAll('tbody tr[data-k]').forEach(tr=>tr.hidden=!!k&&tr.dataset.k!==k);});
   }
 
+
+  let FNDIDX=null;
+  async function fndFill(pane,o){
+    if(!pane||!o) return;
+    const H='<section><h3>Student Findings of Project</h3>';
+    pane.innerHTML=H+'<p class="rnote">Loading…</p></section>';
+    if(!FNDIDX){ try{ const r=await fetch('fnd/index.json',{cache:'no-cache'}); FNDIDX=r.ok?await r.json():{}; }catch(e){ FNDIDX={}; } }
+    if(cur!==o) return;
+    const f=FNDIDX[o.reg];
+    const none=H+'<p class="rnote">No findings have been added yet. When you submit your weekly work (briefs, search logs, measurement notes, results), your instructor adds it here as your assignment record.</p></section>';
+    if(!f||!o._k){ pane.innerHTML=none; return; }
+    let d=null; try{ const r=await fetch(f,{cache:'no-cache'}); d=JSON.parse(new TextDecoder().decode(await open(o._k,await r.json()))); }catch(e){}
+    if(cur!==o) return;
+    if(!d||!d.items||!d.items.length){ pane.innerHTML=none; return; }
+    const kb=n=>n<1024?n+' B':(n/1024).toFixed(0)+' kB';
+    pane.innerHTML=`<section class="simsec"><h3>Student Findings of Project</h3>
+      <p class="rnote">The work ${esc(o.student||'the student')} has submitted for <b>${esc(o.name)}</b>, recorded as assignments. Only the student and the faculty can open this tab. Newest first.</p>
+      <div class="tbl"><table class="sv fndsum"><thead><tr><th scope="col">No.</th><th scope="col">Assignment</th><th scope="col">Week</th><th scope="col">Submitted</th><th scope="col">Original file</th></tr></thead><tbody>
+      ${d.items.map((it,i)=>[it,i]).reverse().map(([it,i])=>`<tr><td>${i+1}</td><td><a href="#fnd-${esc(it.id)}" data-fndgo="${esc(it.id)}">${esc(it.title)}</a><div class="fndmeta">${it.words} words${it.note?' · '+esc(it.note):''}</div></td><td>${esc(it.week||'—')}</td><td>${esc(it.date)}</td><td><button type="button" data-fnddl="${i}">Download</button><div class="fndmeta">${esc(it.file)} · ${kb(it.size)}</div></td></tr>`).join('')}
+      </tbody></table></div><div class="kitmsg fndmsg" role="status"></div></section>
+      ${d.items.map((it,i)=>[it,i]).reverse().map(([it,i])=>`<section class="simsec" id="fnd-${esc(it.id)}"><h3>Assignment ${i+1}. ${esc(it.title)}</h3><p class="fndmeta">${esc(it.week||'')}${it.week?' · ':''}Submitted ${esc(it.date)} · ${esc(it.file)}</p>
+        <details class="fill"${i===d.items.length-1?' open':''}><summary>Read the submitted work</summary><div class="fndwork">${it.html}</div></details></section>`).join('')}`;
+    pane.addEventListener('click',async e=>{
+      const g=e.target.closest('[data-fndgo]'); if(g){ e.preventDefault(); const s=pane.querySelector('#fnd-'+CSS.escape(g.dataset.fndgo)); if(s){ const det=s.querySelector('details'); if(det) det.open=true; s.scrollIntoView({behavior:'smooth',block:'start'}); } return; }
+      const b=e.target.closest('[data-fnddl]'); if(!b) return;
+      const it=d.items[+b.dataset.fnddl], m=pane.querySelector('.fndmsg');
+      await saveFile(it.file,new Blob([ub(it.doc)],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),m);
+    });
+  }
   let KATEX=null;
   function katexLoad(){ if(KATEX) return KATEX; KATEX=new Promise((res,rej)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css';document.head.appendChild(l);const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js';sc.onload=()=>res(window.katex);sc.onerror=rej;document.head.appendChild(sc);}); return KATEX; }
   function eqRender(root){ const els=[...root.querySelectorAll('.eq')]; if(!els.length) return; els.forEach(e=>{e.textContent=e.dataset.tex;});
@@ -610,6 +646,7 @@ body.solo nav,body.solo .picker{display:none}
     show(curTab);
     litFill(panes.litgap,cur);
     simFill(panes.sim,cur);
+    fndFill(panes.fnd,cur);
     const cp=art.querySelector('#copytex'); if(cp) cp.addEventListener('click',async()=>{const t=art.querySelector('#tex').textContent;try{await navigator.clipboard.writeText(t);cp.textContent='Copied';}catch(e){const r=document.createRange();r.selectNodeContents(art.querySelector('#tex'));const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected: press Ctrl+C';}setTimeout(()=>cp.textContent='Copy LaTeX (IEEEtran)',2500);});
   }
   const ACR={FM:'Frequency modulation',AM:'Amplitude modulation',RDS:'Radio Data System',SDR:'Software-defined radio',MCU:'Microcontroller unit',RF:'Radio frequency',BER:'Bit error rate',SNR:'Signal-to-noise ratio',FSK:'Frequency-shift keying',BPSK:'Binary phase-shift keying',QPSK:'Quadrature phase-shift keying',OFDM:'Orthogonal frequency-division multiplexing',OOK:'On-off keying',DSSS:'Direct-sequence spread spectrum',FEC:'Forward error correction',CRC:'Cyclic redundancy check',GNSS:'Global navigation satellite system',GPS:'Global Positioning System',NavIC:'Navigation with Indian Constellation',IMU:'Inertial measurement unit',BLE:'Bluetooth Low Energy',CSI:'Channel state information',FMCW:'Frequency-modulated continuous wave',UWB:'Ultra-wideband',AIS:'Automatic Identification System',ADS:'Automatic dependent surveillance',TDR:'Time-domain reflectometry',ISI:'Inter-symbol interference',PLC:'Power-line communication',ATC:'Air-traffic control',VHF:'Very high frequency',VLF:'Very low frequency',LoRa:'Long Range (chirp spread spectrum)',PCB:'Printed circuit board',FPGA:'Field-programmable gate array',ADC:'Analogue-to-digital converter',LNA:'Low-noise amplifier',ECG:'Electrocardiogram',UAV:'Unmanned aerial vehicle',TLE:'Two-line element set',CAP:'Common Alerting Protocol',DF:'Direction finding',S4:'Amplitude scintillation index','C/N0':'Carrier-to-noise density ratio',ACM:'Adaptive coding and modulation',IoT:'Internet of Things',ISM:'Industrial, scientific and medical band',WPC:'Wireless Planning and Coordination wing (India)'};
