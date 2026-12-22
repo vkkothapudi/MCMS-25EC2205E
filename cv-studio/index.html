@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume and CV studio</title>
+<meta name="claude:search" content="A resume and CV builder for engineering students. Fill in your details once and a one-page resume, a designed two-page CV, a cover letter, a recommendation-letter draft, a statement of purpose and a motivation letter update together, with a live preview and Word downloads. Below the studio is a guide to writing each section, a year-by-year plan and a checklist of gaps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1d1f22);--ink:light-dark(#111,#eceef0);--mute:light-dark(#555b63,#a3a9b1);--line:light-dark(#cfd2d6,#33373c);--acc:#ff4f00;--soft:light-dark(#f4f5f6,#24272b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#111;color:#f3f3f3;padding:28px 0 22px}
+header h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.02em}
+header p{margin:10px 0 0;max-width:70ch;color:#c9cbce}
+header b{color:var(--acc);font-weight:600}
+nav.scroll{display:flex;gap:6px;margin-top:16px;white-space:nowrap}
+nav a{color:#f3f3f3;text-decoration:none;border:1px solid #3a3d41;border-radius:99px;padding:6px 12px;font-size:14px}
+nav a:hover{border-color:var(--acc)}
+</style>
+<header><div class="wrap">
+  <h1>Resume and CV studio</h1>
+  <p>Fill in your details once. <b>Six documents</b> update together: a one-page resume, a designed CV, a cover letter, a recommendation draft for your referee, a statement of purpose and a motivation letter. Check each one in the preview, then download it as a Word file.</p>
+  <nav class="scroll" aria-label="Sections"><a href="#studio">Studio</a><a href="#which">Resume or CV</a><a href="#model">A strong CV</a><a href="#letters">Letters</a><a href="#plan">Year by year</a><a href="#gaps">Your gaps</a><a href="#howto">Each section</a><a href="#mistakes">Mistakes</a></nav>
+</div></header>
+
+<style>
+#studio{padding:18px 0 28px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.bar .st{flex:1;min-width:180px;color:var(--mute);font-size:14px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;font-weight:500}
+.btn:hover{border-color:var(--ink)}.btn.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.form details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.form summary{cursor:pointer;padding:12px 14px;font-weight:600;display:flex;justify-content:space-between;gap:8px;min-height:44px;align-items:center}
+.form summary small{color:var(--mute);font-weight:400}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:2px 14px 14px}
+@media(max-width:520px){.fg{grid-template-columns:minmax(0,1fr)}}
+.fg label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--mute)}
+.fg label.w{grid-column:1/-1}
+.fg input,.fg textarea,.fg select{border:1px solid var(--line);background:var(--soft);border-radius:7px;padding:9px 10px;font-size:16px;color:var(--ink)}
+.fg textarea{min-height:84px;resize:vertical}
+.fg .tip{grid-column:1/-1;font-size:13.5px;color:var(--mute);margin:0}
+.fg label.ok input,.fg label.ok textarea,.fg label.ok select{border-color:light-dark(#7aa37a,#4f7a4f)}
+.ph-row{display:flex;gap:10px;align-items:center}.ph-row img{width:56px;height:70px;object-fit:cover;border-radius:4px}
+.side{position:sticky;top:10px}
+@media(max-width:900px){.side{position:static}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tabs button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 10px;min-height:44px;cursor:pointer;font-size:14px;text-align:left}
+.tabs button small{display:block;color:var(--mute);font-size:12px}
+.tabs button[aria-selected=true]{background:#111;color:#fff;border-color:#111}
+.tabs button[aria-selected=true] small{color:#bbb}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.msg{font-size:14px;color:var(--mute);min-height:1.4em}
+.paper{background:#fff;color:#1f2933;border-radius:6px;box-shadow:0 2px 18px rgba(0,0,0,.18);aspect-ratio:210/297;overflow:auto;position:relative}
+.paper .pg{width:794px;transform-origin:0 0;padding:0;font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.35}
+.pg p{margin:0}.pg .ph{background:#fff36b;color:#3d3200}
+.pg table{border-collapse:collapse;width:100%;table-layout:fixed}.pg td{vertical-align:top}
+</style>
+<main id="studio"><div class="wrap">
+  <div class="bar">
+    <span class="st" id="st" role="status">Your details are kept in this browser only.</span>
+    <button class="btn" type="button" id="b-save">Save a backup file</button>
+    <label class="btn" for="b-load" style="display:inline-flex;align-items:center">Load a backup file</label><input type="file" id="b-load" accept=".json,application/json" hidden>
+    <button class="btn" type="button" id="b-ex">Show an example</button>
+    <button class="btn" type="button" id="b-clear">Clear my details</button>
+  </div>
+  <div class="grid">
+    <div class="form" id="form"></div>
+    <div class="side">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="acts"><button class="btn go" type="button" id="b-dl">Download this document (.docx)</button><button class="btn" type="button" id="b-all">Download all six (.zip)</button><button class="btn" type="button" id="b-copy">Copy as text</button></div>
+      <div class="msg" id="msg" role="status"></div>
+      <div class="paper" id="paper"><div class="pg" id="pg"></div></div>
+      <p class="msg">Yellow text is a gap still to fill. In Word, check the layout, then use <b>File → Save as → PDF</b> to send it.</p>
+    </div>
+  </div>
+</div></main>
+
+<style>
+.guide{padding:30px 0;border-top:1px solid var(--line)}
+.guide:nth-of-type(even){background:var(--card)}
+.guide h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+.guide .lead{color:var(--mute);max-width:72ch;margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.cards>div{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--bg)}
+.guide:nth-of-type(odd) .cards>div{background:var(--card)}
+.cards h3{font-size:18px;margin-bottom:6px}.cards ul,.cards ol{margin:6px 0 0;padding-left:20px}
+.cards .meta{color:var(--mute);font-size:14px;margin:0 0 6px}
+.cards .tip{font-size:14px;margin:8px 0 0}.cards .tip b{color:var(--acc)}
+.tl{display:grid;gap:10px}
+.tl>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;border-left:4px solid var(--line);padding:8px 14px}
+.tl>div b{display:block}.tl>div span{color:var(--mute);font-size:14px}
+.tl ul{margin:0;padding-left:18px}
+@media(max-width:600px){.tl>div{grid-template-columns:minmax(0,1fr)}}
+.prog{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.prog .tr{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--acc);width:0}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+legend{font-weight:600;padding:0 6px}
+fieldset label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;min-height:44px}
+fieldset input{width:20px;height:20px;margin-top:2px;accent-color:var(--acc)}
+.fill{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--bg)}
+.fill summary{padding:12px 14px;cursor:pointer;font-weight:600;min-height:44px}
+.fill .x{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 14px 14px}
+@media(max-width:700px){.fill .x{grid-template-columns:minmax(0,1fr)}}
+.fill h4{margin:0 0 4px;font-size:14px}.fill p{margin:0}
+.miss{columns:2 280px;padding-left:20px}.miss li{margin-bottom:6px;break-inside:avoid}
+footer{padding:22px 0 40px;color:var(--mute);font-size:14px}
+</style>
+<section class="guide" id="which"><div class="wrap">
+  <h2>Resume or CV: which one, and when</h2>
+  <p class="lead">Keep both, from the same facts. Send the one the reader expects.</p>
+  <div class="cards">
+    <div><h3>Resume</h3><ul><li>One page, for jobs and internships.</li><li>Only what matters for that role, newest first.</li><li>Change it for every application.</li></ul></div>
+    <div><h3>CV (curriculum vitae)</h3><ul><li>Your full record: research, papers, patents, talks, service.</li><li>For M.Tech., M.S., Ph.D., fellowships and research jobs.</li><li>Grows every trimester: add, never delete.</li></ul></div>
+    <div><h3>Online profile</h3><ul><li>LinkedIn and GitHub are what recruiters check first.</li><li>Same facts as your CV, with photos and demo videos.</li><li>Pin your best project repository to your GitHub profile.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="guide" id="model"><div class="wrap">
+  <h2>What a strong CV and cover letter look like</h2>
+  <p class="lead">The designed CV and the cover letter in the studio follow strong applications by KL University ECE students to an IEEE conference student programme. These are the features worth copying.</p>
+  <div class="cards">
+    <div><h3>The CV</h3><ol><li>A header band with a one-line field tagline, your name, an IEEE Student Member badge with your number and societies, degree, contacts and a formal photo.</li><li>Two columns: a sidebar for tools, education, certifications and strengths; a main column for the profile and experience.</li><li>A profile paragraph naming your CGPA, best project, tools and interests, then keyword tags.</li><li>Each project with a meta line (years · status · course · supervisor), then bullets with numbers, the targets and the next phase.</li><li>Leadership and IEEE roles with dates and what you are responsible for.</li><li>An IEEE event timeline on page 2: date, type, title, speaker or chapter.</li><li>Referees with designation, e-mail and phone, and a signed declaration.</li></ol></div>
+    <div><h3>The cover letter</h3><ol><li>The same header as the CV, so the set looks like one package.</li><li>A To block, the date, and a shaded subject line naming the exact programme.</li><li>Paragraph 1: who you are, year, branch, CGPA, IEEE membership, and why this programme.</li><li>Paragraph 2: your main project, with the design, tools and measured numbers.</li><li>Paragraph 3: programmes, workshops and roles, and what each taught you.</li><li>Paragraph 4: what you will gain from this specific event or employer.</li><li>Paragraph 5: commitment, then “My CV and my supervisor’s recommendation letter are enclosed.”</li></ol></div>
+  </div>
+</div></section>
+
+<section class="guide" id="letters"><div class="wrap">
+  <h2>Cover letter, recommendation, SOP and motivation letter</h2>
+  <p class="lead">Each letter has one reader and one job. Write a new one for every application.</p>
+  <div class="cards" id="lettercards"></div>
+</div></section>
+
+<section class="guide" id="plan"><div class="wrap">
+  <h2>Build your CV year by year</h2>
+  <p class="lead">A CV is built a little every trimester, not the night before a deadline.</p>
+  <div class="tl" id="tl"></div>
+  <div class="cards" style="margin-top:14px"><div><h3>At the end of every course: a 30-minute update</h3><ol><li>Add the course and grade; add the CGPA when the trimester closes.</li><li>Add each project, lab or report as a bullet with one number in it.</li><li>Push the code and a README with photos to GitHub; link it from the CV.</li><li>Add new tools to Skills only if you used them yourself.</li><li>Save certificates in one folder; add each to Certifications.</li><li>Update LinkedIn the same day.</li><li>Ask the faculty member for one line of feedback, and whether they would act as a referee.</li></ol></div></div>
+</div></section>
+
+<section class="guide" id="gaps"><div class="wrap">
+  <h2>Find and fill your gaps</h2>
+  <p class="lead">Tick what you already have. Every unticked line is a gap; the year-by-year plan says when to close it. Ticks stay in this browser.</p>
+  <div class="prog"><div class="tr"><i id="pbar"></i></div><b id="pct">0 of 16</b></div>
+  <div class="cards" id="chk"></div>
+</div></section>
+
+<section class="guide" id="howto"><div class="wrap">
+  <h2>How to fill each section</h2>
+  <p class="lead">What goes in, a model line, and what to leave out.</p>
+  <div id="fills"></div>
+</div></section>
+
+<section class="guide" id="mistakes"><div class="wrap">
+  <h2>Mistakes that get resumes rejected</h2>
+  <ul class="miss"><li>More than one page for an internship or campus job.</li><li>Placeholders or yellow highlights left in the file.</li><li>No numbers: every project needs a measured result.</li><li>Skills you cannot explain in an interview.</li><li>Broken GitHub or LinkedIn links.</li><li>Tables, text boxes or two columns in the resume (use the one-page resume, not the designed CV, for job portals).</li><li>Spelling mistakes and mixed fonts or date formats.</li><li>A generic objective instead of a specific summary.</li><li>Sending a .docx when a PDF was asked for.</li><li>A file named “resume.docx”: use Firstname_Lastname_Resume.pdf.</li><li>Photo, date of birth or father’s name on a resume for industry.</li><li>Calling a paper “published” when it is only submitted.</li></ul>
+</div></section>
+<footer><div class="wrap">Resume and CV studio · Department of ECE, KL University. Your details never leave your browser unless you download or back them up.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+{
+/* ---------------- fields ---------------- */
+const FG=[
+ ['About you',1,[['name','Full name'],['reg','Registration number'],['branch','Branch','Electronics and Communication Engineering'],['degree','Degree','B.Tech.'],['years','Programme years','2025 – 2029 (expected)'],['grad_year','Graduation year','2029'],['study_year','Year of study','second'],['cgpa','CGPA (out of 10)'],['cgpa_upto','CGPA up to trimester no.'],['phone','Mobile number'],['email','E-mail'],['linkedin','LinkedIn URL'],['github','GitHub URL'],['city','City, state','Vaddeswaram, Andhra Pradesh'],['tagline','CV tagline: your fields, separated by ·'],['pronoun','Pronoun (for the recommendation letter)','','sel'],['photo','Formal photograph (CV only)','','photo'],['ieee_no','IEEE membership number'],['ieee_soc','IEEE societies (e.g. ComSoc, AP-S)'],['langs','Languages','English, Telugu'],['address','Permanent address (CV only)','','t'],['place','Place for the declaration','Vaddeswaram'],['date','Date on the CV and letters']]],
+ ['What you are looking for',0,[['seek_role','Looking for (e.g. summer internship)'],['target_area','Area (e.g. RF, embedded, wireless)'],['summary','Your own summary (leave blank to use the generated one)','','t']]],
+ ['Education',0,[['courses','Relevant coursework','','t'],['inter_college','Intermediate / Diploma: college, city'],['inter_board','Intermediate board'],['inter_score','Intermediate score'],['inter_year','Intermediate year'],['ssc_school','SSC: school, city'],['ssc_board','SSC board'],['ssc_score','SSC score'],['ssc_year','SSC year']]],
+ ...[1,2,3].map(n=>['Project '+n+(n===1?' (your strongest)':''),0,[['p'+n+'_title','Title'],['p'+n+'_dates','Dates (e.g. Jul 2026 – Oct 2026)'],['p'+n+'_status','Status (Ongoing / Completed)'],['p'+n+'_context','Course, club or hackathon'],['p'+n+'_mentor','Mentor or supervisor'],['p'+n+'_tools','Tools used'],['p'+n+'_bullets','Bullets: one per line, action verb + what you built + tools + a number','','t'],['p'+n+'_link','GitHub or demo link']]]),
+ ...[1,2].map(n=>['Internship or experience '+n,0,[['e'+n+'_role','Role'],['e'+n+'_org','Organisation, city'],['e'+n+'_dates','Dates'],['e'+n+'_bullets','Bullets: one per line','','t']]]),
+ ['Publications and patents',0,[['pubs','Papers, one per line, IEEE style with status','','t'],['patents','Patents or design filings, one per line','','t']]],
+ ['Skills and strengths',0,[['sk_hw','Hardware and lab (comma separated)','','t'],['sk_sw','Software and tools (comma separated)','','t'],['sk_dom','Domain knowledge (comma separated)','','t'],['strengths','Strengths with evidence, one per line','','t']]],
+ ['Certifications, activities and awards',0,[['certs','Certifications, one per line (name, issuer, year)','','t'],['lead','Leadership, IEEE and club roles, one per line','','t'],['events','Events for the CV timeline, one per line: date | type | title | organiser','','t'],['awards','Awards, one per line','','t']]],
+ ['Referees',0,[['r1_name','Referee 1 name (e.g. Dr. …)'],['r1_desig','Designation'],['r1_org','Department, organisation','Dept. of ECE, KL University'],['r1_grade','IEEE grade (optional)'],['r1_email','E-mail'],['r1_phone','Phone'],['r2_name','Referee 2 name'],['r2_desig','Designation'],['r2_org','Department, organisation'],['r2_email','E-mail']]],
+ ['Cover letter',0,[['cl_to','To (name or title)'],['cl_to_title','Their designation'],['cl_org','Organisation'],['cl_addr','Address'],['cl_prog','Programme or role you are applying for'],['cl_why','Why this programme / organisation (be specific)','','t'],['cl_learned','What your activities and roles taught you','','t'],['cl_gain','What you hope to gain from it','','t']]],
+ ['Recommendation draft (for referee 1)',0,[['lor_prog','Programme the letter is for'],['lor_time','How long the referee has known you (e.g. two years)'],['lor_rel','In what role (e.g. my PBL mentor)'],['lor_decision','A decision you made in your project, with its result','','t'],['lor_qual','Two qualities, each with evidence','','t'],['lor_cohort','Students the referee compares you with (e.g. 60)'],['lor_rank','Rank (e.g. top 5 %)']]],
+ ['Statement of purpose',0,[['sop_univ','University'],['sop_prog','Programme (e.g. M.S. in Electrical Engineering)'],['sop_moment','Opening: a moment that started your interest','','t'],['sop_other','Other experience: internships, roles, competitions','','t'],['sop_why','Why this university: two labs or professors and why','','t'],['sop_goals','Short- and long-term goals','','t'],['sop_close','Closing that links back to the opening','','t']]],
+ ['Motivation letter',0,[['ml_prog','Programme or scholarship'],['ml_org','University or organisation'],['ml_why','Why this programme','','t'],['ml_contrib','What you will contribute','','t'],['ml_back','Plans after the programme, and how you will give back','','t']]]];
+const KEYS=FG.flatMap(g=>g[2]); const DEF=Object.fromEntries(KEYS.filter(k=>k[2]).map(k=>[k[0],k[2]]));
+const LS='klcv-studio-v1';
+let S={v:{},photo:null,saved:0,doc:'Resume'};
+try{ const raw=localStorage.getItem(LS); if(raw) S=Object.assign(S,JSON.parse(raw)); }catch(e){}
+if(!Object.keys(S.v).length) S.v={...DEF};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------------- form ---------------- */
+$('form').innerHTML=FG.map(([t,open,fs],gi)=>`<details ${open?'open':''} data-g="${gi}"><summary><span>${esc(t)}</span><small data-c="${gi}"></small></summary><div class="fg">${fs.map(([k,l,d,ty])=>{
+  const id='f_'+k;
+  if(ty==='photo') return `<label class="w" data-w="${k}">${esc(l)}<span class="ph-row"><img id="phimg" alt="" hidden><input type="file" id="${id}" accept="image/jpeg,image/png"><button class="btn" type="button" id="phrm" hidden>Remove</button></span></label>`;
+  if(ty==='sel') return `<label data-w="${k}">${esc(l)}<select id="${id}" data-k="${k}"><option value="">Choose…</option><option>He</option><option>She</option><option>They</option></select></label>`;
+  return `<label class="${ty==='t'?'w':''}" data-w="${k}">${esc(l)}${ty==='t'?`<textarea id="${id}" data-k="${k}" rows="3"></textarea>`:`<input id="${id}" data-k="${k}" autocomplete="off">`}</label>`;}).join('')}</div></details>`).join('');
+const fillForm=()=>{ document.querySelectorAll('[data-k]').forEach(e=>{e.value=S.v[e.dataset.k]||'';}); const im=$('phimg'); if(S.photo){im.src='data:image/jpeg;base64,'+S.photo.b64;im.hidden=false;$('phrm').hidden=false;}else{im.hidden=true;$('phrm').hidden=true;} };
+
+/* ---------------- document model ---------------- */
+let USED=null;
+const V=k=>(S.v[k]||'').trim();
+const F=(k,ph)=>{ USED&&USED.add(k); const v=V(k); return v?{t:v}:{t:'['+(ph||k)+']',ph:1}; };
+const lines=k=>{ USED&&USED.add(k); return V(k).split(/\n+/).map(x=>x.trim().replace(/^[-•*]\s*/,'')).filter(Boolean); };
+const csv=k=>{ USED&&USED.add(k); return V(k).split(/[,\n]+/).map(x=>x.trim()).filter(Boolean); };
+const R=(...a)=>a.flat(Infinity).filter(x=>x!==''&&x!=null).map(x=>typeof x==='string'?{t:x}:x);
+const B=(r,o={})=>Object.assign({},...[{t:r.t}],r,o);
+const bold=(...a)=>R(...a).map(r=>B(r,{b:1})); const ital=(...a)=>R(...a).map(r=>B(r,{i:1}));
+const col=(c,...a)=>R(...a).map(r=>B(r,{c}));
+const sz=(s,...a)=>R(...a).map(r=>B(r,{s}));
+const P=(runs,o={})=>({k:'p',runs:R(runs),...o});
+const pron=()=>{ USED&&USED.add('pronoun'); const p=V('pronoun').toLowerCase(); return p==='she'?['She','her','her']:p==='they'?['They','their','them']:p==='he'?['He','his','him']:[{t:'[He/She]',ph:1},{t:'[his/her]',ph:1},{t:'[him/her]',ph:1}]; };
+const projects=()=>[1,2,3].filter(n=>n===1||V('p'+n+'_title'));
+const exps=()=>[1,2].filter(n=>V('e'+n+'_role')||V('e'+n+'_org'));
+const NAVY='1B2A4A', BLUE='2B579A', ORANGE='E8590C', GREY='5B6672';
+const contacts=(sep=' | ')=>{ const a=[F('phone','+91 phone'),F('email','e-mail'),F('linkedin','linkedin.com/in/your-name')]; if(V('github')) a.push(F('github')); a.push(F('city','City')); return a.flatMap((x,i)=>i?[{t:sep},x]:[x]); };
+const nameOrPh=()=>F('name','Your Name');
+const summaryRuns=()=>{ if(V('summary')) return R(F('summary'));
+  return R(F('degree','B.Tech.'),' ',F('branch','branch'),' student at KL University (CGPA ',F('cgpa','x.xx'),') who builds ',F('target_area','your area'),' systems. Built ',F('p1_title','your main project'),'. Looking for a ',F('seek_role','summer internship'),' in ',F('target_area','your area'),'.'); };
+
+function docResume(){
+  const b=[];
+  const H=t=>b.push({k:'p',runs:R(t.toUpperCase()).map(r=>B(r,{b:1,c:BLUE,s:22})),border:BLUE,before:140,after:60});
+  b.push(P(sz(32,bold(col(BLUE,nameOrPh()))),{al:'c',after:40}));
+  b.push(P(sz(19,contacts()),{al:'c',after:80}));
+  H('Summary'); b.push(P(summaryRuns(),{al:'j'}));
+  H('Education');
+  b.push({k:'row',l:bold(F('degree','B.Tech.'),', ',F('branch','branch'),', KL University (KLEF), Vaddeswaram'),r:ital(F('years','years'))});
+  b.push(P(R('CGPA: ',F('cgpa','x.xx'),'/10 (up to Trimester ',F('cgpa_upto','n'),')',V('courses')?['. Coursework: ',F('courses')]:'')));
+  b.push({k:'row',l:R('Intermediate (MPC) / Diploma, ',F('inter_board','Board'),', ',F('inter_college','College, City')),r:R(F('inter_year','year'),'  ',F('inter_score','score'))});
+  b.push({k:'row',l:R('SSC (Class X), ',F('ssc_board','Board'),', ',F('ssc_school','School, City')),r:R(F('ssc_year','year'),'  ',F('ssc_score','score'))});
+  H('Projects');
+  projects().forEach(n=>{ const p='p'+n+'_';
+    b.push({k:'row',l:bold(F(p+'title','Project title')),r:ital(F(p+'dates','Month Year – Month Year')),before:60});
+    const meta=[V(p+'context')&&F(p+'context'),V(p+'mentor')&&R('Mentor: ',F(p+'mentor'))].filter(Boolean);
+    if(meta.length) b.push(P(ital(meta.flatMap((x,i)=>i?['. ',x]:[x]),'.')));
+    const L=lines(p+'bullets'); (L.length?L:['[Action verb + what you built + tools + a measured result]']).forEach(t=>b.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t)}));
+    if(V(p+'tools')) b.push(P(R(bold('Tools: '),F(p+'tools')),{ind:360}));
+    if(V(p+'link')) b.push(P(R(bold('Link: '),F(p+'link')),{ind:360}));
+  });
+  if(exps().length){ H('Experience'); exps().forEach(n=>{const e='e'+n+'_'; b.push({k:'row',l:bold(F(e+'role','Role'),', ',F(e+'org','Organisation')),r:ital(F(e+'dates','dates'))}); lines(e+'bullets').forEach(t=>b.push({k:'li',runs:R(t)}));}); }
+  const pubs=[...lines('pubs'),...lines('patents')]; if(pubs.length){ H('Publications and patents'); pubs.forEach(t=>b.push({k:'li',runs:R(t)})); }
+  H('Technical skills');
+  b.push(P(R(bold('Hardware and lab: '),csv('sk_hw').join(', ')||{t:'[hardware and lab skills]',ph:1})));
+  b.push(P(R(bold('Software and tools: '),csv('sk_sw').join(', ')||{t:'[software and tools]',ph:1})));
+  if(V('sk_dom')) b.push(P(R(bold('Domain: '),csv('sk_dom').join(', '))));
+  H('Certifications'); const c=lines('certs'); (c.length?[c.join(' · ')]:['[Certification: name, issuer, year]']).forEach(t=>b.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t)}));
+  H('Leadership and activities');
+  if(V('ieee_no')||V('ieee_soc')) b.push({k:'li',runs:R('IEEE Student Member',V('ieee_no')?[' (No. ',F('ieee_no'),')']:'',V('ieee_soc')?['; ',F('ieee_soc')]:'')});
+  const l=lines('lead'); (l.length?l:['[Role, e.g. event coordinator, IEEE Student Branch, year]']).forEach(t=>b.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t)}));
+  const a=lines('awards'); if(a.length){ H('Awards'); a.forEach(t=>b.push({k:'li',runs:R(t)})); }
+  return {blocks:b,margin:640};
+}
+
+function docCV(){
+  const sideH=t=>({k:'p',runs:R(t.toUpperCase()).map(r=>B(r,{b:1,c:NAVY,s:18,sp:40})),before:180,after:60});
+  const mainH=t=>({k:'p',runs:R(t.toUpperCase()).map(r=>B(r,{b:1,c:NAVY,s:20,sp:40})),before:200,after:60,border:'CBD2D9'});
+  const chips=k=>{const a=csv(k); return a.length?[P(sz(19,R(a.join('  ·  '))))]:[P(sz(19,[{t:'['+k.replace('sk_','')+' list]',ph:1}]))];};
+  const head={k:'tbl',w:[78,22],fill:[NAVY,NAVY],pad:200,cells:[[
+     P(sz(17,col('FFA94D',bold(V('tagline')?R(F('tagline')).map(r=>B(r,{t:r.t.toUpperCase()})):[{t:'[YOUR FIELDS · SEPARATED · BY DOTS]',ph:1}]))),{after:60}),
+     P(sz(40,col('FFFFFF',bold(nameOrPh()))),{after:60}),
+     P(sz(18,col('FFFFFF',R(bold('IEEE Student Member'),'  No. ',F('ieee_no','IEEE member no.'),V('ieee_soc')?[' · ',F('ieee_soc')]:''))),{after:40}),
+     P(sz(18,col('E5E7EB',R(F('degree','B.Tech.'),', ',F('branch','branch'),' · KL University, Vaddeswaram · Class of ',F('grad_year','year')))),{after:40}),
+     P(sz(17,col('E5E7EB',contacts('  ·  '))))],
+    [S.photo?{k:'img'}:P(sz(18,[{t:'[Photo]',ph:1}]),{al:'c',before:500})]]};
+  const L=[sideH('Tools and software'),...chips('sk_sw'),sideH('Hardware and lab'),...chips('sk_hw'),
+    sideH('Education'),P(sz(19,bold(F('degree','B.Tech.'),', ',F('branch','branch')))),P(sz(19,R('KL University (KLEF), Vaddeswaram'))),P(sz(19,R('CGPA ',F('cgpa','x.xx'),' (to date) · ',F('years','years')))),
+    P(sz(19,bold('Intermediate / Diploma')),{before:80}),P(sz(19,R(F('inter_college','College, City'),', ',F('inter_board','Board')))),P(sz(19,R(F('inter_score','score'),' · ',F('inter_year','year')))),
+    P(sz(19,bold('SSC')),{before:80}),P(sz(19,R(F('ssc_school','School, City'),', ',F('ssc_board','Board')))),P(sz(19,R(F('ssc_score','score'),' · ',F('ssc_year','year')))),
+    sideH('Relevant coursework'),P(sz(19,R(F('courses','Relevant courses')))),
+    sideH('Certifications'),...(lines('certs').length?lines('certs'):['[Certification: name, issuer, year]']).map(t=>({k:'li',runs:sz(19,t.startsWith('[')?[{t,ph:1}]:R(t))})),
+    sideH('Strengths'),...(lines('strengths').length?lines('strengths'):['[A strength of your own, with evidence]']).map(t=>({k:'li',runs:sz(19,t.startsWith('[')?[{t,ph:1}]:R(t))})),
+    sideH('Languages'),P(sz(19,R(F('langs','English, Telugu'))))];
+  const M=[mainH('Profile'),P(summaryRuns(),{al:'j'})];
+  const kw=csv('sk_dom'); if(kw.length) M.push(P(sz(18,col(BLUE,R(kw.join('   ·   ')))),{before:60}));
+  M.push(mainH('Research and project experience'));
+  projects().forEach(n=>{const p='p'+n+'_';
+    M.push(P(bold(col(BLUE,F(p+'title','Project title'))),{before:80}));
+    M.push(P(sz(18,ital(col(GREY,R(F(p+'dates','years'),' · ',F(p+'status','Ongoing'),' · ',F(p+'context','course or club'),' · Mentor: ',F(p+'mentor','Mentor name')))))));
+    const Ls=lines(p+'bullets'); (Ls.length?Ls:['[Action verb + what you built + tools + a measured result]']).forEach(t=>M.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t),dot:ORANGE}));
+    if(V(p+'tools')) M.push(P(sz(18,R(bold('Tools: '),F(p+'tools'))),{ind:300}));
+  });
+  if(exps().length){ M.push(mainH('Experience')); exps().forEach(n=>{const e='e'+n+'_'; M.push(P(R(bold(F(e+'role','Role')),', ',F(e+'org','Organisation'),' · ',ital(F(e+'dates','dates'))),{before:60})); lines(e+'bullets').forEach(t=>M.push({k:'li',runs:R(t),dot:ORANGE}));}); }
+  const pubs=[...lines('pubs'),...lines('patents')]; M.push(mainH('Publications and patents'));
+  (pubs.length?pubs:['[Your name], [Mentor], “Title,” submitted to [conference], [year].']).forEach(t=>M.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t),dot:ORANGE}));
+  M.push(mainH('Leadership and IEEE roles'));
+  M.push(P(R(bold('Student Member, IEEE'),V('ieee_no')?[' · No. ',F('ieee_no')]:'',V('ieee_soc')?[' · ',F('ieee_soc')]:'')));
+  (lines('lead').length?lines('lead'):['[Role, IEEE Student Branch, from – to: what you are responsible for, with one number]']).forEach(t=>M.push({k:'li',runs:t.startsWith('[')?[{t,ph:1}]:R(t),dot:ORANGE}));
+  const ev=lines('events'); if(ev.length){ M.push(mainH('IEEE and technical events')); ev.forEach(t=>{const [d,ty,ti,by]=t.split('|').map(x=>x.trim()); M.push(P(sz(19,R(bold(d||''),ty?['  ',col(ORANGE,ty)]:'',ti?['  ',ti]:'',by?['  · ',ital(by)]:''))));}); }
+  const aw=lines('awards'); if(aw.length){ M.push(mainH('Awards')); aw.forEach(t=>M.push({k:'li',runs:R(t),dot:ORANGE})); }
+  M.push(mainH('Referees'));
+  const ref=n=>[P(bold(F('r'+n+'_name','Referee name'))),P(sz(19,R(F('r'+n+'_desig','Designation')))),P(sz(19,R(F('r'+n+'_org','Department, organisation')))),...(n===1&&V('r1_grade')?[P(sz(19,R(F('r1_grade'))))]:[]),P(sz(19,R(F('r'+n+'_email','e-mail')))),...(n===1?[P(sz(19,R(F('r1_phone','phone'))))]:[])];
+  M.push({k:'tbl',w:[50,50],cells:[ref(1),ref(2)]});
+  M.push(mainH('Declaration'));
+  M.push(P(R('I hereby declare that the information given above is true to the best of my knowledge and belief.'),{al:'j'}));
+  M.push({k:'row',l:R('Place: ',F('place','Place'),'    Date: ',F('date','date')),r:bold(nameOrPh()),before:200});
+  const body={k:'tbl',w:[32,68],fill:['F1F5F9',null],pad:160,cells:[L,M]};
+  return {blocks:[head,body],margin:400};
+}
+
+const letterHead=()=>[P(sz(30,bold(col(NAVY,nameOrPh()))),{after:20}),P(sz(18,col(GREY,R(F('degree','B.Tech.'),', ',F('branch','branch'),' · KL University, Vaddeswaram')))),P(sz(18,col(GREY,contacts('  ·  '))),{border:NAVY,after:240})];
+const sign=extra=>[P(R('Yours sincerely,'),{before:240}),P(bold(nameOrPh()),{before:480}),P(sz(19,R(F('degree','B.Tech.'),', ',F('branch','branch'),', KL University',V('ieee_no')?[' · IEEE No. ',F('ieee_no')]:''))),...(extra||[])];
+const para=(...a)=>P(R(...a),{al:'j',after:160});
+function docCover(){
+  const [He,his,him]=pron();
+  const L=lines('lead');
+  return {blocks:[...letterHead(),
+    {k:'row',l:R('To,'),r:R(F('date','date'))},P(bold(F('cl_to','Name or title'))),P(R(F('cl_to_title','Designation'))),P(R(F('cl_org','Organisation'))),P(R(F('cl_addr','Address')),{after:200}),
+    P(R(bold('Subject: '),'Application for ',F('cl_prog','the programme or role')),{shade:'E8EEF5',after:200}),
+    P(R('Dear ',V('cl_to')?F('cl_to'):'Sir or Madam',','),{after:160}),
+    para('I am ',nameOrPh(),', a ',F('study_year','second'),'-year ',F('degree','B.Tech.'),' student of ',F('branch','branch'),' at KL University, Vaddeswaram, with a CGPA of ',F('cgpa','x.xx'),V('ieee_no')?[', and a Student Member of IEEE (No. ',F('ieee_no'),')']:'','. I am writing to apply for ',F('cl_prog','the programme'),' at ',F('cl_org','the organisation'),' because ',F('cl_why','why this programme, specifically'),'.'),
+    para('In my project ',bold(F('p1_title','project title')),', ',(lines('p1_bullets')[0]||{t:'[what you built, the tools and a measured number]',ph:1}),(lines('p1_bullets')[1]?[' ',lines('p1_bullets')[1]]:''),V('p1_mentor')?[' The work is supervised by ',F('p1_mentor'),'.']:''),
+    para(L.length?['Beyond my coursework, I have taken part in: ',L.join('; '),'. ']:'',F('cl_learned','what these activities taught you')),
+    para('From ',F('cl_org','the organisation'),', I hope to ',F('cl_gain','what you will gain'),'.'),
+    para('I can commit to all the requirements of the programme. My CV',V('r1_name')?[' and ',F('r1_name'),'’s recommendation letter are']:' is',' enclosed. Thank you for considering my application.'),
+    ...sign([P(sz(18,col(GREY,R('Enclosures: CV',V('r1_name')?', letter of recommendation':''))),{before:160})])],margin:1000};
+}
+function docLOR(){
+  const [He,his,him]=pron();
+  return {blocks:[P(sz(18,ital(col('9A3412',[{t:'Draft for your referee to rewrite and sign on letterhead. Delete this line.',ph:1}]))),{after:160}),
+    P(sz(30,bold(col(NAVY,F('r1_name','Referee name')))),{after:20}),P(sz(19,col(GREY,R(F('r1_desig','Designation'),V('r1_grade')?[', ',F('r1_grade')]:'',' · ',F('r1_org','Department, organisation'))))),P(sz(19,col(GREY,R(F('r1_email','e-mail'),' · ',F('r1_phone','phone')))),{border:NAVY,after:240}),
+    {k:'row',l:R('To the Selection Committee,'),r:R(F('date','date'))},P(R(F('lor_prog','Programme')),{after:200}),
+    P(R(bold('Subject: '),'Letter of recommendation for ',nameOrPh(),' (',F('reg','Reg. no.'),')'),{shade:'E8EEF5',after:200}),
+    para('I am pleased to recommend ',nameOrPh(),' for ',F('lor_prog','the programme'),'. I have known ',him,' for ',F('lor_time','two years'),' as ',his,' ',F('lor_rel','teacher and project mentor'),' at KL University, Vaddeswaram.'),
+    para(He,' built ',bold(F('p1_title','project title')),'. ',F('lor_decision','a decision the student made, and its result')),
+    para(F('lor_qual','two qualities, each with evidence the referee has seen')),
+    para('Among the ',F('lor_cohort','60'),' students I have taught or supervised, I place ',him,' in the ',F('lor_rank','top 5 %'),'.'),
+    para('I recommend ',nameOrPh(),' strongly and without reservation. Please contact me if you need any further information.'),
+    P(R('Sincerely,'),{before:240}),P(bold(F('r1_name','Referee name')),{before:480}),P(sz(19,R(F('r1_desig','Designation'),', ',F('r1_org','organisation'))))],margin:1000};
+}
+function docSOP(){
+  return {blocks:[P(sz(32,bold(col(NAVY,'Statement of purpose'))),{after:40}),P(sz(20,R(nameOrPh(),' · ',F('sop_prog','Programme'),', ',F('sop_univ','University'))),{border:NAVY,after:240}),
+    para(F('sop_moment','An opening moment that started your interest: what you saw, built or asked')),
+    para('That interest led me to study ',F('branch','branch'),' at KL University, where I hold a CGPA of ',F('cgpa','x.xx'),'. ',V('courses')?['Courses such as ',F('courses'),' gave me the foundation for the work I describe next.']:{t:'[Which courses gave you the foundation, and what they taught you.]',ph:1}),
+    para('In my project ',bold(F('p1_title','project title')),', ',lines('p1_bullets').slice(0,3).join(' ')||{t:'[the problem, your role, the obstacle you met and the result, with numbers]',ph:1}),
+    para(F('sop_other','Other experience: internships, roles, competitions, and what each changed in you')),
+    para('I want to study ',F('sop_prog','the programme'),' at ',F('sop_univ','the university'),' because ',F('sop_why','two labs or professors, and why their work fits yours'),'.'),
+    para(F('sop_goals','Short-term and long-term goals, and how this programme connects them')),
+    para(F('sop_close','A closing that links back to your opening moment')),
+    P(bold(nameOrPh()),{before:240})],margin:1200};
+}
+function docML(){
+  return {blocks:[...letterHead(),
+    {k:'row',l:R('To the Selection Committee,'),r:R(F('date','date'))},P(R(F('ml_prog','Programme')),{}),P(R(F('ml_org','University or organisation')),{after:200}),
+    P(R(bold('Subject: '),'Motivation letter for ',F('ml_prog','the programme')),{shade:'E8EEF5',after:200}),
+    P(R('Dear Members of the Selection Committee,'),{after:160}),
+    para(F('ml_why','Why this programme, answering its selection criteria')),
+    para('I am a ',F('study_year','second'),'-year ',F('degree','B.Tech.'),' student of ',F('branch','branch'),' at KL University (CGPA ',F('cgpa','x.xx'),'). In my project ',bold(F('p1_title','project title')),', ',lines('p1_bullets')[0]||{t:'[what you built, with a number]',ph:1},' My skills include ',csv('sk_sw').slice(0,5).join(', ')||{t:'[your main tools]',ph:1},'.'),
+    para(F('ml_contrib','What you will contribute to the programme and your classmates')),
+    para(F('ml_back','Your plans after the programme, and how you will give back')),
+    ...sign()],margin:1000};
+}
+const DOCS=[['Resume','One-page resume','for jobs and internships',docResume],['CV','Designed CV','2 pages, for research and higher studies',docCV],['Cover_Letter','Cover letter','sent with every application',docCover],['LOR_Draft','Recommendation draft','for referee 1 to edit and sign',docLOR],['SOP','Statement of purpose','for M.S., M.Tech., Ph.D.',docSOP],['Motivation_Letter','Motivation letter','for scholarships and Europe',docML]];
+const build=k=>{ USED=new Set(); const d=DOCS.find(x=>x[0]===k)[3](); const used=USED; USED=null; return {...d,used}; };
+
+/* ---------------- HTML renderer ---------------- */
+const hx=c=>'#'+c;
+function rh(runs){ return runs.map(r=>{ let s=''; if(r.b) s+='font-weight:700;'; if(r.i) s+='font-style:italic;'; if(r.c) s+='color:'+hx(r.c)+';'; if(r.s) s+='font-size:'+(r.s/2*1.333).toFixed(1)+'px;'; if(r.sp) s+='letter-spacing:.12em;';
+  return `<span${r.ph?' class="ph"':''}${s?` style="${s}"`:''}>${esc(r.t)}</span>`; }).join(''); }
+function bh(b){ if(b.k==='p'){ let s='margin:0;'; if(b.al) s+='text-align:'+({c:'center',r:'right',j:'justify'}[b.al])+';'; if(b.before) s+='margin-top:'+b.before/15+'px;'; if(b.after) s+='margin-bottom:'+b.after/15+'px;'; if(b.border) s+='border-bottom:1.5px solid '+hx(b.border)+';padding-bottom:2px;'; if(b.shade) s+='background:'+hx(b.shade)+';padding:3px 6px;'; if(b.ind) s+='padding-left:'+b.ind/15+'px;';
+    return `<p style="${s}">${rh(b.runs)||'&nbsp;'}</p>`; }
+  if(b.k==='li') return `<p style="margin:0 0 1px;padding-left:18px;text-indent:-12px"><span style="color:${b.dot?hx(b.dot):'inherit'}">•</span>&nbsp;${rh(b.runs)}</p>`;
+  if(b.k==='row') return `<p style="display:flex;justify-content:space-between;gap:12px;margin:${(b.before||0)/15}px 0 0"><span>${rh(b.l)}</span><span style="text-align:right;flex:none">${rh(b.r)}</span></p>`;
+  if(b.k==='img') return `<img alt="Photo" src="data:image/jpeg;base64,${S.photo.b64}" style="width:100%;max-width:110px;display:block;margin:0 auto;border:2px solid #fff">`;
+  if(b.k==='tbl') return `<table><tr>${b.cells.map((c,i)=>`<td style="width:${b.w[i]}%;${b.fill&&b.fill[i]?'background:'+hx(b.fill[i])+';':''}padding:${(b.pad||0)/15}px ${(b.pad||80)/15+4}px">${c.map(bh).join('')}</td>`).join('')}</tr></table>`;
+  return ''; }
+function renderHTML(d){ return `<div style="padding:${d.margin/15}px ${d.margin/15}px">${d.blocks.map(bh).join('')}</div>`; }
+
+/* ---------------- DOCX writer ---------------- */
+const xe=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const W=11906, Hh=16838;
+function rx(runs){ return runs.map(r=>`<w:r><w:rPr>${r.b?'<w:b/>':''}${r.i?'<w:i/>':''}${r.c?`<w:color w:val="${r.c}"/>`:''}${r.sp?'<w:spacing w:val="20"/>':''}${r.s?`<w:sz w:val="${r.s}"/><w:szCs w:val="${r.s}"/>`:''}${r.ph?'<w:highlight w:val="yellow"/>':''}</w:rPr><w:t xml:space="preserve">${xe(r.t)}</w:t></w:r>`).join(''); }
+function bx(b,cw){
+  if(b.k==='p'){ const pp=`<w:pPr><w:spacing w:before="${b.before||0}" w:after="${b.after||0}"/>${b.ind?`<w:ind w:left="${b.ind}"/>`:''}${b.border?`<w:pBdr><w:bottom w:val="single" w:sz="8" w:space="1" w:color="${b.border}"/></w:pBdr>`:''}${b.shade?`<w:shd w:val="clear" w:color="auto" w:fill="${b.shade}"/>`:''}${b.al?`<w:jc w:val="${({c:'center',r:'right',j:'both'}[b.al])}"/>`:''}</w:pPr>`;
+    return `<w:p>${pp}${rx(b.runs)}</w:p>`; }
+  if(b.k==='li') return `<w:p><w:pPr><w:spacing w:before="0" w:after="20"/><w:ind w:left="300" w:hanging="200"/></w:pPr>${rx([{t:'•',c:b.dot||null,b:1}])}<w:r><w:tab/></w:r>${rx(b.runs)}</w:p>`;
+  if(b.k==='row') return `<w:p><w:pPr><w:tabs><w:tab w:val="right" w:pos="${cw}"/></w:tabs><w:spacing w:before="${b.before||0}" w:after="0"/></w:pPr>${rx(b.l)}<w:r><w:tab/></w:r>${rx(b.r)}</w:p>`;
+  if(b.k==='img'){ const w=S.photo.w,h=S.photo.h, bw=1100000, bh2=1400000, s=Math.min(bw/w,bh2/h), cx=Math.round(w*s), cy=Math.round(h*s);
+    return `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="1" name="Photo"/><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic><pic:nvPicPr><pic:cNvPr id="1" name="photo.jpeg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rIdPhoto"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`; }
+  if(b.k==='tbl'){ const ws=b.w.map(p=>Math.round(cw*p/100)); const pad=b.pad||60;
+    return `<w:tbl><w:tblPr><w:tblW w:w="${cw}" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblBorders><w:top w:val="nil"/><w:left w:val="nil"/><w:bottom w:val="nil"/><w:right w:val="nil"/><w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders><w:tblCellMar><w:top w:w="${pad}" w:type="dxa"/><w:left w:w="${pad+60}" w:type="dxa"/><w:bottom w:w="${pad}" w:type="dxa"/><w:right w:w="${pad+60}" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>${ws.map(x=>`<w:gridCol w:w="${x}"/>`).join('')}</w:tblGrid><w:tr>${b.cells.map((c,i)=>`<w:tc><w:tcPr><w:tcW w:w="${ws[i]}" w:type="dxa"/>${b.fill&&b.fill[i]?`<w:shd w:val="clear" w:color="auto" w:fill="${b.fill[i]}"/>`:''}</w:tcPr>${c.map(x=>bx(x,ws[i]-2*(pad+60))).join('')||'<w:p/>'}${c.length&&c[c.length-1].k==='tbl'?'<w:p/>':''}</w:tc>`).join('')}</w:tr></w:tbl>`; }
+  return ''; }
+const NS='xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"';
+async function toDocx(d){
+  const m=d.margin, cw=W-2*m;
+  const body=d.blocks.map(b=>bx(b,cw)).join('');
+  const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document ${NS}><w:body>${body}<w:sectPr><w:pgSz w:w="${W}" w:h="${Hh}"/><w:pgMar w:top="${m}" w:right="${m}" w:bottom="${m}" w:left="${m}" w:header="400" w:footer="400" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const z=new JSZip();
+  const photo=/rIdPhoto/.test(doc)&&S.photo;
+  z.file('[Content_Types].xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="jpeg" ContentType="image/jpeg"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>`);
+  z.file('_rels/.rels',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`);
+  z.file('word/_rels/document.xml.rels',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rIdStyles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>${photo?'<Relationship Id="rIdPhoto" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/photo.jpeg"/>':''}</Relationships>`);
+  z.file('word/styles.xml',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri" w:eastAsia="Calibri"/><w:color w:val="1F2933"/><w:sz w:val="21"/><w:szCs w:val="21"/><w:lang w:val="en-IN"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="252" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>`);
+  z.file('word/document.xml',doc);
+  if(photo) z.file('word/media/photo.jpeg',S.photo.b64,{base64:true});
+  return z.generateAsync({type:'blob',mimeType:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+const plain=d=>d.blocks.map(function t(b){ if(b.k==='p'||b.k==='li') return (b.k==='li'?'• ':'')+b.runs.map(r=>r.t).join(''); if(b.k==='row') return b.l.map(r=>r.t).join('')+'    '+b.r.map(r=>r.t).join(''); if(b.k==='tbl') return b.cells.map(c=>c.map(t).join('\n')).join('\n\n'); return ''; }).join('\n');
+
+/* ---------------- studio wiring ---------------- */
+let DL=null; try{ window.claude?.use?.('downloads').then(d=>{DL=d;}).catch(()=>{}); }catch(e){}
+const fname=k=>((V('name')||'Your_Name').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,''))+'_'+k+'.docx';
+async function save(name,blob){ const m=$('msg');
+  try{ if(DL){ await DL.save({filename:name,data:blob}); m.textContent='Saved '+name+'.'; return; }
+    const u=URL.createObjectURL(blob),a=document.createElement('a'); a.href=u; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u),5000); m.textContent='Downloading '+name+'. If nothing happens, open this page in a browser tab.'; }
+  catch(x){ m.textContent=x&&x.code==='declined'?'Download cancelled.':'The file could not be saved here. Open the page in a browser, or use Copy as text.'; } }
+$('tabs').innerHTML=DOCS.map(([k,n,s])=>`<button role="tab" type="button" data-d="${k}" aria-selected="false">${n}<small data-p="${k}">${s}</small></button>`).join('');
+function fitPaper(){ const p=$('paper'), g=$('pg'); g.style.transform='scale('+(p.clientWidth/794)+')'; }
+new ResizeObserver(fitPaper).observe($('paper'));
+function refresh(){
+  const d=build(S.doc); $('pg').innerHTML=renderHTML(d);
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.d===S.doc));
+  DOCS.forEach(([k,,s])=>{ const u=[...build(k).used]; const n=u.filter(x=>x==='pronoun'?V('pronoun'):V(x)).length; const el=document.querySelector(`[data-p="${k}"]`); if(el) el.textContent=`${n} of ${u.length} details`; });
+  document.querySelectorAll('[data-w]').forEach(w=>w.classList.toggle('ok',w.dataset.w==='photo'?!!S.photo:!!V(w.dataset.w)));
+  FG.forEach(([,,fs],gi)=>{ const n=fs.filter(f=>f[0]==='photo'?S.photo:V(f[0])).length; const el=document.querySelector(`[data-c="${gi}"]`); if(el) el.textContent=n+' of '+fs.length; });
+  fitPaper();
+}
+let tm=null;
+const persist=()=>{ S.saved=Date.now(); try{ localStorage.setItem(LS,JSON.stringify(S)); $('st').textContent='Saved in this browser · '+new Date(S.saved).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}); }catch(e){ $('st').textContent='This browser cannot keep your details: use Save a backup file.'; } };
+$('form').addEventListener('input',e=>{ const k=e.target.dataset.k; if(!k) return; S.v[k]=e.target.value; clearTimeout(tm); tm=setTimeout(()=>{refresh();persist();},250); });
+$('form').addEventListener('change',async e=>{ if(e.target.id!=='f_photo'||!e.target.files[0]) return;
+  try{ const bm=await createImageBitmap(e.target.files[0]); const sc=Math.min(1,600/Math.max(bm.width,bm.height)); const c=document.createElement('canvas'); c.width=Math.round(bm.width*sc); c.height=Math.round(bm.height*sc); c.getContext('2d').drawImage(bm,0,0,c.width,c.height);
+    S.photo={b64:c.toDataURL('image/jpeg',.88).split(',')[1],w:c.width,h:c.height}; fillForm(); refresh(); persist(); }catch(x){ $('msg').textContent='That picture could not be read. Use a JPEG or PNG.'; } });
+document.addEventListener('click',e=>{ if(e.target.id==='phrm'){ S.photo=null; $('f_photo').value=''; fillForm(); refresh(); persist(); } });
+$('tabs').addEventListener('click',e=>{ const b=e.target.closest('[data-d]'); if(!b) return; S.doc=b.dataset.d; refresh(); persist(); });
+$('tabs').addEventListener('keydown',e=>{ if(!/Arrow(Left|Right)/.test(e.key)) return; const i=DOCS.findIndex(d=>d[0]===S.doc); S.doc=DOCS[(i+(e.key==='ArrowRight'?1:5))%6][0]; refresh(); document.querySelector(`[data-d="${S.doc}"]`).focus(); });
+$('b-dl').addEventListener('click',async()=>{ $('msg').textContent='Preparing…'; try{ await save(fname(S.doc),await toDocx(build(S.doc))); }catch(x){ $('msg').textContent='The document could not be made. Check your connection (the zip library loads from the web) and try again.'; } });
+$('b-all').addEventListener('click',async()=>{ $('msg').textContent='Preparing six documents…'; try{ const z=new JSZip(); for(const [k] of DOCS) z.file(fname(k),await toDocx(build(k))); await save(fname('Documents').replace('.docx','.zip'),await z.generateAsync({type:'blob'})); }catch(x){ $('msg').textContent='The zip could not be made. Try again.'; } });
+$('b-copy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText(plain(build(S.doc))); $('msg').textContent='Copied. Paste it into Word or Google Docs.'; }catch(x){ $('msg').textContent='Copying is blocked here. Select the text in the preview and copy it.'; } });
+$('b-save').addEventListener('click',()=>save(fname('backup').replace('.docx','.json'),new Blob([JSON.stringify(S)],{type:'application/json'})));
+$('b-load').addEventListener('change',async e=>{ const f=e.target.files[0]; if(!f) return; try{ const d=JSON.parse(await f.text()); if(!d||typeof d.v!=='object') throw 0; S=Object.assign({v:{},photo:null,saved:0,doc:'Resume'},d); fillForm(); refresh(); persist(); $('msg').textContent='Backup loaded.'; }catch(x){ $('msg').textContent='That file is not a studio backup.'; } e.target.value=''; });
+let pend=null;
+$('b-clear').addEventListener('click',e=>{ const b=e.target; if(pend){ clearTimeout(pend); pend=null; S={v:{...DEF},photo:null,saved:0,doc:S.doc}; try{localStorage.removeItem(LS);}catch(x){} fillForm(); refresh(); b.textContent='Clear my details'; $('st').textContent='Cleared.'; return; }
+  b.textContent='Press again to clear everything'; pend=setTimeout(()=>{ pend=null; b.textContent='Clear my details'; },4000); });
+const EX={name:'Sai Teja Reddy',reg:'2500040999',study_year:'second',cgpa:'8.72',cgpa_upto:'4',phone:'+91 90000 00000',email:'saiteja@kluniversity.in',linkedin:'linkedin.com/in/saiteja-example',github:'github.com/saiteja-example',tagline:'Wireless systems · Embedded hardware · Signal processing',pronoun:'He',ieee_no:'99999999',ieee_soc:'ComSoc, AP-S',seek_role:'summer research internship',target_area:'wireless and embedded',courses:'Signals and Systems, Analog Circuits, Modern Communication Systems',inter_college:'Sri Chaitanya Junior College, Vijayawada',inter_board:'BIEAP',inter_score:'96.4 %',inter_year:'2025',ssc_school:'Kendriya Vidyalaya, Guntur',ssc_board:'CBSE',ssc_score:'93.2 %',ssc_year:'2023',
+  p1_title:'LoRa soil-moisture network for small farms',p1_dates:'Jul 2026 – Nov 2026',p1_status:'Ongoing',p1_context:'Project-based learning, Modern Communication Systems',p1_mentor:'Dr. A. Kumar',p1_tools:'STM32, SX1276, KiCad, Python',p1_bullets:'Designed and built a four-node LoRa network that reports soil moisture every 15 minutes, using STM32 and SX1276 radios.\nMeasured 1.2 km range at SF9 with 98 % packet delivery over 500 test packets.\nCut node power to 42 µA average with duty cycling, for an estimated 14 months on two AA cells.',
+  sk_hw:'STM32, SX1276 LoRa, oscilloscope, spectrum analyser, soldering',sk_sw:'MATLAB, Python, KiCad, GNU Radio, Git',sk_dom:'LPWAN, link budgets, low-power design',strengths:'Builds and measures working hardware (four-node network deployed)',certs:'NPTEL Principles of Communication, Elite, 2026',lead:'Event coordinator, IEEE KL University Student Branch, Aug 2026 – Present: ran 3 workshops for 180 students',
+  r1_name:'Dr. A. Kumar',r1_desig:'Associate Professor',r1_email:'akumar@kluniversity.in',r1_phone:'+91 90000 00001',cl_to:'The Programme Coordinator',cl_org:'IEEE student programme',cl_prog:'the IEEE student travel grant',date:'22 December 2026'};
+$('b-ex').addEventListener('click',()=>{ S.v={...DEF,...EX}; fillForm(); refresh(); $('msg').textContent='Example student (made up) loaded. Press Clear my details before you type your own.'; });
+
+/* ---------------- guides ---------------- */
+const DG=[['Cover letter','1 page · sent with every resume or CV','Tells one reader why you, for this role, now. Never reuse one without changing the subject line, paragraph 1 and paragraph 4.',['To, date and subject','Who you are and why this opportunity','Your project, with numbers','Activities and what they taught you','Why this organisation, specifically','Commitment, enclosures, sign-off'],'name a real person, product or session; generic praise is ignored.'],
+ ['Letter of recommendation','1 page · written and signed by a faculty member','Ask a referee who knows your work, at least four weeks before the deadline. Many referees ask for a draft: the studio’s draft is that draft, and the referee must rewrite and sign it on letterhead.',['How the referee knows you, and for how long','What you built, with your own decisions and results','Two qualities with evidence','A ranking against other students','A clear closing recommendation'],'send your referee your CV, a project summary and the deadline in one e-mail.'],
+ ['Statement of purpose','800–1,000 words · M.S., M.Tech., Ph.D. admissions','The story of your growth as an engineer and why this programme is the next step. Specific beats impressive.',['An opening moment, not a quotation','Academic foundation','Your project: problem, role, obstacle, result','Other experience','Why this university: two labs or professors','Short- and long-term goals','A closing that links back'],'write a new “Why this university” paragraph for every application.'],
+ ['Motivation letter','1 page · European master’s, DAAD, Erasmus Mundus, exchanges','Shorter than an SOP. It is about fit, motivation, and what you will contribute and give back.',['Why this programme','Why you fit: project and skills','What you will contribute','Plans after the programme'],'read the programme’s selection criteria and answer each one.']];
+$('lettercards').innerHTML=DG.map(g=>`<div><h3>${g[0]}</h3><p class="meta">${g[1]}</p><p>${g[2]}</p><ol>${g[3].map(x=>`<li>${x}</li>`).join('')}</ol><p class="tip"><b>Remember:</b> ${g[4]}</p></div>`).join('');
+const TL=[['Year 1','Trimesters 1–3',['Education block: school scores, B.Tech. start, CGPA after each trimester.','Open GitHub and LinkedIn accounts; join one technical club.','Write down every workshop or certificate as you get it.']],
+ ['Year 2','Trimesters 4–6',['Add your first major project, with measured results.','Become an IEEE Student Member and join one technical society.','Submit a paper to a student conference; file a provisional patent if the idea is new.','Finish one certification and enter one hackathon or IEEE competition.']],
+ ['Year 3','Trimesters 7–9',['Summer internship or research stint (apply from November of Year 2).','Extend your work into a journal paper or a review.','Take a leadership role in the student branch, EPICS in IEEE or IEEE SIGHT.','Second and third projects from electives; start GATE, GRE or placement preparation.']],
+ ['Year 4','Trimesters 10–12',['Capstone project and industry internship; aim for a pre-placement offer.','Update every publication and patent with its final status and number.','Add test scores (GATE, GRE, IELTS) and line up two referees.','A one-page resume for each job; the full CV for higher studies and fellowships.']]];
+$('tl').innerHTML=TL.map(r=>`<div><div><b>${r[0]}</b><span>${r[1]}</span></div><ul>${r[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const CHK=[['Basics',['A professional e-mail and phone on the header','LinkedIn profile with photo, headline and your best project','GitHub with a README for your best project','CGPA and every finished course updated']],
+ ['Projects and research',['Project bullets with measured numbers','IEEE Student Member, in one technical society','A paper submitted, or a draft ready','A provisional patent or design application filed or drafted']],
+ ['Proof of skills',['At least one certification (NPTEL, MATLAB Onramp, industry)','One hackathon or IEEE competition entered','A second project from another course or club','Skills list matches what your projects used']],
+ ['Career-ready',['A summer internship or research stint','A leadership or volunteer role','Two referees who have agreed to recommend you','A one-page resume per job, and a full CV for higher studies']]];
+let T={}; try{ T=JSON.parse(localStorage.getItem('klcv-gaps-v1')||'{}'); }catch(e){}
+$('chk').innerHTML=CHK.map(([g,it],gi)=>`<fieldset><legend>${g}</legend>${it.map((t,ii)=>`<label><input type="checkbox" id="g_${gi}_${ii}" data-c="${gi}-${ii}"><span>${t}</span></label>`).join('')}</fieldset>`).join('');
+const gp=()=>{ const n=Object.values(T).filter(Boolean).length; $('pct').textContent=n+' of 16'; $('pbar').style.width=(n/16*100)+'%'; };
+document.querySelectorAll('[data-c]').forEach(c=>{ if(c.tagName==='INPUT') c.checked=!!T[c.dataset.c]; });
+$('chk').addEventListener('change',e=>{ const c=e.target.dataset.c; if(!c) return; T[c]=e.target.checked; try{ localStorage.setItem('klcv-gaps-v1',JSON.stringify(T)); }catch(x){} gp(); }); gp();
+const FL=[['Contact header','Name, phone, college e-mail, LinkedIn, GitHub, city.','One line, all links working. Use the same name everywhere.','Photo, date of birth, father’s name or full address on a resume for industry.'],
+ ['Summary','Two or three lines: who you are, what you build, what you want.','B.Tech. ECE student who builds working radio hardware; built a four-node LoRa network. Seeking a summer internship in wireless systems.','“Hard-working, passionate, team player” with no evidence.'],
+ ['Education','Degree, university, years, CGPA; Class XII and X with scores.','Most recent first. Update the CGPA every trimester; add relevant courses on the CV.','Leaving out the CGPA, or listing every school you went to.'],
+ ['Projects','Your strongest section until you have work experience.','Measured 1.2 km range at SF9 with 98 % packet delivery over 500 test packets.','“Worked on a project about …” with no tool, no number and no link.'],
+ ['Experience and internships','Internships, research stints, paid work.','Role, organisation, dates, then 2–4 bullets: what you did, the tool, the result.','Listing duties instead of results.'],
+ ['Publications and patents','Papers and patents in IEEE citation style, with status.','A. Student, B. Mentor, “Title,” submitted to IEEE conference name, 2027.','Calling a paper “published” when it is only submitted.'],
+ ['Skills','Tools and methods you have actually used, grouped.','Hardware: STM32, oscilloscope. Software: MATLAB, Python, KiCad.','Rating bars (“Python 80 %”) and skills you cannot show in an interview.'],
+ ['Certifications','Name, issuer, score, year.','NPTEL Principles of Communication (Elite, 2026).','Listing a course without finishing it.'],
+ ['Activities and leadership','IEEE membership, roles, competitions, outreach.','Event coordinator, IEEE Student Branch, 2026: ran 3 workshops for 180 students.','Long lists of events you only attended.'],
+ ['Awards','Prizes, scholarships, ranks, with the awarding body and year.','First prize, college hackathon, organiser, year.','Awards without context, or school sports on a senior resume.'],
+ ['References (CV)','Two referees with designation and e-mail.','Faculty mentor, Dept. of ECE, KL University, e-mail.','Naming referees who have not agreed, or “available on request”.']];
+$('fills').innerHTML=FL.map((f,i)=>`<details class="fill"${i===3?' open':''}><summary>${f[0]}</summary><div class="x"><div><h4>What goes here</h4><p>${f[1]}</p></div><div><h4>Write it like this</h4><p>${f[2]}</p></div><div><h4>Avoid</h4><p>${f[3]}</p></div></div></details>`).join('');
+
+fillForm(); refresh();
+if(S.saved) $('st').textContent='Restored from this browser · '+new Date(S.saved).toLocaleString([], {dateStyle:'medium',timeStyle:'short'});
+window.__studio={build,toDocx,DOCS};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
