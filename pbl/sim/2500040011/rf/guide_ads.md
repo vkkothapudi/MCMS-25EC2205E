@@ -7,23 +7,58 @@ The target result is `../results/fig_bpf_expected.png`. Your S21 and S11 should 
 1. Start ADS. Choose **File → New → Workspace**, name it `rdswake_rf_wrk`, and accept the default libraries.
 2. Choose **File → New → Schematic** and name the cell `fm_bpf`.
 
-## B. FM-band band-pass filter (lumped)
+## B. FM-band band-pass filter: place, wire, simulate
 
-1. From the **Lumped-Components** palette, place:
-   - **C1** = 130 pF, from node *in* to ground
-   - **L1**: use **INDQ** (inductor with Q) with L = 20 nH, Q = 50, F = 98 MHz, Mode = proportional to freq. Connect it from *in* to ground, in parallel with C1.
-   - **L2** = INDQ, 390 nH (Q = 50, F = 98 MHz), series, from *in* to node *n2*
-   - **C2** = 6.8 pF, series, from *n2* to *out*
-   - **C3** = 130 pF and **L3** = INDQ 20 nH (Q = 50), both from *out* to ground
-2. From the **Simulation-S_Param** palette, place:
-   - **Term** at *in*: Num = 1, Z = 50 Ohm
-   - **Term** at *out*: Num = 2, Z = 50 Ohm
-   - **S-PARAMETERS** controller: Start = 50 MHz, Stop = 200 MHz, Step = 0.25 MHz. Tick *Calculate Noise* if you want NF.
-3. Press **Simulate** (F7). In the Data Display window, add a rectangular plot of `dB(S(2,1))` and `dB(S(1,1))`.
-4. Place markers at 87.5, 98, 108 and 150 MHz. Compare with the table in the README: S21 at 98 MHz should be about −1.1 dB and S11 about −23 dB.
-5. **Tuning.** Choose **Simulate → Tuning**, select L2 and C2, and watch the passband move. Note in your report how ±5 % part tolerance shifts the band edges.
+The schematic you are building is in `fig_rf_bpf_schematic.png`.
 
-The circuit is also given as a netlist in `fm_bpf_ads.net`. Use it to check node connections. It uses fixed series resistances for the inductor loss instead of INDQ.
+**Basic actions in the ADS Schematic window**
+
+- **Place a part.** Pick the palette from the drop-down list at the top left (for example *Lumped-Components*). Click the part icon, then click on the canvas. You can also type the part name (for example `INDQ`) in the component search box and press Enter.
+- **Rotate before placing:** press **Ctrl+R**. Press **Esc** to stop placing.
+- **Ground:** use the **GROUND** icon on the toolbar.
+- **Wire:** click the **Insert Wire** icon on the toolbar. Click a pin, then click the next pin. Each red pin dot turns blue when it is connected.
+- **Edit values:** double-click a part, or click a value on the canvas and type over it.
+- **Name a node** (to check connections later): use **Insert → Wire/Pin Label** and click a wire.
+
+**B1. Place the parts.** Place them left to right, as in the figure:
+
+| Step | Part (palette) | Name | Value | Orientation |
+|---|---|---|---|---|
+| 1 | Term (Simulation-S_Param) | Term1 | Num = 1, Z = 50 Ohm | vertical, minus pin to ground |
+| 2 | C (Lumped-Components) | C1 | C = 130 pF | vertical (Ctrl+R) |
+| 3 | INDQ (Lumped-Components) | L1 | L = 20 nH, Q = 50, F = 98 MHz, Mode = proportional to freq | vertical |
+| 4 | INDQ | L2 | L = 390 nH, Q = 50, F = 98 MHz | horizontal |
+| 5 | C | C2 | C = 6.8 pF | horizontal |
+| 6 | INDQ | L3 | L = 20 nH, Q = 50, F = 98 MHz | vertical |
+| 7 | C | C3 | C = 130 pF | vertical |
+| 8 | Term | Term2 | Num = 2, Z = 50 Ohm | vertical, minus pin to ground |
+| 9 | GROUND (toolbar) | — | — | one under each of C1, L1, L3, C3, Term1 and Term2 (6 in total) |
+| 10 | S-PARAMETERS (Simulation-S_Param) | SP1 | Start = 50 MHz, Stop = 200 MHz, Step = 0.25 MHz | anywhere |
+
+**B2. Wire the nodes.** Every pin listed in a row must be wired together.
+
+| Node | Pins to wire together |
+|---|---|
+| in | Term1 (+), C1 top, L1 top, L2 left |
+| n2 | L2 right, C2 left |
+| out | C2 right, L3 top, C3 top, Term2 (+) |
+| ground | Term1 (−), C1 bottom, L1 bottom, L3 bottom, C3 bottom, Term2 (−), each to its own GROUND |
+
+Check: no red pin dots should remain. Label the wires `in`, `n2` and `out` (Wire/Pin Label) so you can find them later.
+
+**B3. Simulate.**
+
+1. Press **Simulate → Simulate** (F7). The Data Display window opens.
+2. Click the **Rectangular Plot** icon, place it, and add `dB(S(2,1))` and `dB(S(1,1))` (choose *dB* when asked).
+3. Use **Marker → New** and place markers at 87.5, 98, 108 and 150 MHz.
+4. Compare with the README table: about −1.1 dB for S21 and −23 dB for S11 at 98 MHz, and −27.8 dB for S21 at 150 MHz.
+5. Save the data display.
+
+**B4. Tune and check tolerance.**
+
+1. Choose **Simulate → Tuning**, then click the values of L2 and C2 on the schematic to add them.
+2. Move the sliders and watch the band shift.
+3. Try ±5 % on all parts and note how far the band edges move.
 
 ## C. Compare with the given Touchstone file
 
@@ -34,14 +69,26 @@ The circuit is also given as a netlist in `fm_bpf_ads.net`. Use it to check node
 
 1. Make a new schematic called `ant_match`.
 2. Set the source port **Term 1** to Z = 36.5 Ohm (a quarter-wave whip).
-3. Add a series **L = 36 nH** towards the receiver, then a shunt **C = 20 pF** to ground at the 50 Ohm side, then **Term 2** with Z = 50 Ohm.
-4. Simulate from 80 to 120 MHz and plot `dB(S(1,1))` and the Smith chart of `S(1,1)`. Expect a return-loss minimum near 98 MHz.
-5. Optional: use the **Smith Chart Utility** (Tools → Smith Chart) to design the match yourself, and compare with the values above.
+3. Place **L** (36 nH, horizontal) and **C** (20 pF, vertical) and **Term 2** (Z = 50 Ohm).
+4. Wire the nodes:
+   - Term 1 (+) to the L left pin
+   - the L right pin to the C top pin and Term 2 (+) (this is the 50 Ohm side)
+   - the C bottom pin, Term 1 (−) and Term 2 (−) to GROUND
+   
+   See `fig_rf_chain.png`.
+5. Simulate from 80 to 120 MHz and plot `dB(S(1,1))` and the Smith chart of `S(1,1)`. Expect a return-loss minimum near 98 MHz.
+6. Optional: use the **Smith Chart Utility** (Tools → Smith Chart) to design the match yourself, and compare with the values above.
 
 ## E. LNA and cascade
 
 1. If you choose a real LNA, download its S-parameter file from the vendor and place it as an **S2P** block after the filter. Otherwise use **System-Amps & Mixers → Amplifier2** with S21 = dbpolar(15,0) and NF = 1 dB as the target specification.
-2. Make the cascade: Term (36.5 Ohm) → L-match → band-pass filter → LNA → Term (50 Ohm).
+2. Make the cascade (`fig_rf_chain.png`).
+   - Turn `ant_match` and `fm_bpf` into blocks:
+     - Save a copy of each, then replace Term1 and Term2 with pins (toolbar **Insert Pin**): pin 1 at the input, pin 2 at the output.
+     - Remove the S-PARAMETERS controller from these copies.
+     - Choose **View → Create/Edit Schematic Symbol** and save.
+   - Make a new schematic `rx_frontend` and place, from left to right: Term1 (36.5 Ohm), `ant_match`, `fm_bpf`, the LNA, Term2 (50 Ohm).
+   - Wire each block's output pin to the next block's input pin, and ground the Term minus pins.
 3. Simulate S-parameters with noise. Plot `dB(S(2,1))` and `NF(2)` against frequency.
 4. Optional: use the **Budget** tab of the S-parameter controller (*Budget* analysis) to get the stage-by-stage gain and NF. Compare it with the Friis table in the README.
 
