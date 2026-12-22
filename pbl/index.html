@@ -520,14 +520,26 @@ body.solo nav,body.solo .picker{display:none}
   function katexLoad(){ if(KATEX) return KATEX; KATEX=new Promise((res,rej)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css';document.head.appendChild(l);const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js';sc.onload=()=>res(window.katex);sc.onerror=rej;document.head.appendChild(sc);}); return KATEX; }
   function eqRender(root){ const els=[...root.querySelectorAll('.eq')]; if(!els.length) return; els.forEach(e=>{e.textContent=e.dataset.tex;});
     katexLoad().then(k=>els.forEach(e=>{try{k.render(e.dataset.tex,e,{displayMode:!e.classList.contains('il'),throwOnError:false});}catch(x){}})).catch(()=>{}); }
-  const SIMKIT=new Map();
-  async function simKit(reg){ if(!SIMKIT.has(reg)){ const r=await fetch('sim/'+encodeURIComponent(reg)+'/_portal/kit.json'); if(!r.ok) throw new Error('kit'); SIMKIT.set(reg,await r.json()); } return SIMKIT.get(reg); }
+  const SIMKIT=new Map(); let SIMKEY=null, SIMIDX=null;
+  async function simIdx(){ if(!SIMIDX){ try{ const r=await fetch('sim/index.json',{cache:'no-cache'}); SIMIDX=r.ok?await r.json():{regs:[]}; }catch(e){ SIMIDX={regs:[]}; } } return SIMIDX; }
+  async function simDec(path){ const r=await fetch(path,{cache:'no-cache'}); if(!r.ok) throw new Error('fetch'); return JSON.parse(new TextDecoder().decode(await open(SIMKEY,await r.json()))); }
+  async function simKit(reg){ if(!SIMKIT.has(reg)) SIMKIT.set(reg,await simDec('sim/'+encodeURIComponent(reg)+'/_portal/kit.enc.json')); return SIMKIT.get(reg); }
   async function simFill(pane,o){
     if(!pane||!o) return;
-    pane.innerHTML='<section><h3>Simulation (no hardware)</h3><p class="rnote">Loading your simulation kit…</p></section>';
-    let d=null; try{ const r=await fetch('sim/'+encodeURIComponent(o.reg)+'/_portal/page.json',{cache:'no-cache'}); if(r.ok) d=await r.json(); }catch(e){}
-    if(cur!==o) return;
-    if(!d){ pane.innerHTML='<section><h3>Simulation (no hardware)</h3><p class="rnote">A software simulation kit for this project (GNU Radio Companion, MATLAB and Simulink, Keysight ADS and Cadence AWR Microwave Office) is being prepared. Check this tab again soon. Until then, start your simulation from the Build plan tab, week 4.</p></section>'; return; }
+    const H='<section><h3>Simulation (no hardware)</h3>';
+    pane.innerHTML=H+'<p class="rnote">Loading…</p></section>';
+    const X=await simIdx(); if(cur!==o) return;
+    if(!X.regs.includes(o.reg)){ pane.innerHTML=H+'<p class="rnote">A software simulation kit for this project (GNU Radio Companion, MATLAB and Simulink, Keysight ADS and Cadence AWR Microwave Office) is being prepared. Your instructor will unlock it here when it is ready.</p></section>'; return; }
+    const tryOpen=async()=>{ try{ const d=await simDec('sim/'+encodeURIComponent(o.reg)+'/_portal/page.enc.json'); if(cur===o) simShow(pane,o,d); return true; }catch(e){ return false; } };
+    if(SIMKEY && await tryOpen()) return;
+    pane.innerHTML=H+`<p class="rnote">This section is locked by the instructor. Enter the simulation password to open it.</p>
+      <form class="simlock" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;max-width:520px"><label for="simpw" style="font-weight:600">Simulation password</label><input id="simpw" type="password" autocomplete="off" style="flex:1;min-width:200px;padding:8px 10px;border:1px solid #94a3b8;border-radius:8px;font:inherit;background:#fff;color:#0f172a"><button type="submit" class="kitbtn g0" style="min-width:0;padding:9px 16px;background:#0e7490">Unlock</button></form><p class="rnote simlockmsg" role="status" style="margin-top:8px"></p></section>`;
+    const f=pane.querySelector('.simlock'), m=pane.querySelector('.simlockmsg');
+    f.addEventListener('submit',async e=>{ e.preventDefault(); const pw=f.querySelector('input').value; if(!pw) return; m.textContent='Checking…';
+      try{ SIMKEY=await kek(pw,X.salt,X.iter); }catch(x){ m.textContent='This browser cannot unlock the section.'; return; }
+      if(!(await tryOpen())){ SIMKEY=null; m.textContent='Wrong password. Try again.'; } });
+  }
+  function simShow(pane,o,d){
     const kb=n=>n<1024?n+' B':(n/1024).toFixed(1)+' kB';
     pane.innerHTML=`<section class="simsec"><h3>Simulate your project without hardware</h3>
       <div class="simdl"><h4>Download the simulation kit</h4><p class="rnote">Ready-made files for <b>${esc(d.project)}</b> (updated ${esc(d.updated)}). The GNU Radio flowgraphs and the MATLAB script have been run and give the results shown on this page. Unzip the kit and start with README.md.</p>
