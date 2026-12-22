@@ -16,15 +16,19 @@ def box(data):
     iv = os.urandom(12)
     return {'iv': b64(iv), 'ct': b64(AESGCM(key).encrypt(iv, data, None))}
 page = json.load(open(portal + '/page.json'))
+FIGS = {}
 def inline(h):
     def rep(m):
-        f = os.path.join(portal, 'fig', m.group(2))
-        return m.group(1) + 'data:image/png;base64,' + b64(open(f, 'rb').read())
-    h = re.sub(r'(src=")sim/[^"]+/_portal/fig/([^"]+)', rep, h)
+        name = m.group(1)
+        if name not in FIGS:
+            FIGS[name] = b64(open(os.path.join(portal, 'fig', name), 'rb').read())
+        return 'src="" data-fig="%s"' % name
+    h = re.sub(r'src="sim/[^"]+/_portal/fig/([^"]+)"', rep, h)
     h = re.sub(r'<a href="sim/[^"]+/_portal/fig/[^"]+" target="_blank" rel="noopener">(<img[^>]*>)</a>', r'\1', h)
     return h.replace(' (click to open full size)', '')
 page['intro'] = inline(page['intro'])
 page['sections'] = [[t, inline(h)] for t, h in page['sections']]
+page['figdata'] = FIGS
 pe = box(json.dumps(page).encode()); pe.update(salt=salt, iter=ITER)
 json.dump(pe, open(portal + '/page.enc.json', 'w'))
 json.dump(box(open(portal + '/kit.json', 'rb').read()), open(portal + '/kit.enc.json', 'w'))
