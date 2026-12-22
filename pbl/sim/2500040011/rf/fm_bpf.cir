@@ -1,0 +1,31 @@
+* RDS-Wake FM-band band-pass filter (3rd-order Chebyshev 0.1 dB, 50 ohm, E24 parts)
+* Inductor loss modelled as series R = 2*pi*98MHz*L/Q with Q = 50
+* S21(dB) = 20*log10(2*|V(out)|) because the source is 1 V behind 50 ohm
+V1 src 0 AC 1
+RS src in 50
+* shunt resonator 1
+C1 in 0 130p
+L1 in a1 20n
+RL1 a1 0 0.246
+* series resonator
+L2 in b1 390n
+RL2 b1 b2 4.80
+C2 b2 out 6.8p
+* shunt resonator 3
+C3 out 0 130p
+L3 out a3 20n
+RL3 a3 0 0.246
+RLOAD out 0 50
+.control
+ac lin 601 50meg 200meg
+let s21db = db(2*v(out))
+let s11 = (2*v(in) - 1)
+let s11db = db(s11)
+meas ac s21_98 find s21db at=98e6
+meas ac s21_875 find s21db at=87.5e6
+meas ac s21_108 find s21db at=108e6
+meas ac s21_150 find s21db at=150e6
+meas ac s11_98 find s11db at=98e6
+wrdata fm_bpf_ngspice.txt s21db s11db
+.endc
+.end
