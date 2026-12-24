@@ -67,6 +67,14 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);height:calc(100vh - env(saf
 nav input{width:100%;font:14px var(--f-body);padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 nav .count{font:12px var(--f-mono);color:var(--muted);margin:8px 2px 6px}
 nav ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+nav .allp{all:unset;box-sizing:border-box;display:block;width:100%;margin:10px 0 4px;padding:9px 11px;border-radius:6px;font:700 14px var(--f-display);color:var(--accent);border:1px solid var(--accent);text-align:center;cursor:pointer}
+nav .allp:hover,nav .allp[aria-pressed="true"]{background:var(--accent-soft)}
+.ov .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}.ov .stats div{flex:1 1 150px;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:10px 14px}.ov .stats b{display:block;font:700 24px var(--f-display);color:var(--ink)}.ov .stats span{font-size:12.5px;color:var(--muted)}
+.ov .ovbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.ov .ovbar input{flex:1 1 220px;font:14px var(--f-body);padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.ov .ovbar button{font:600 13px var(--f-body);padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}.ov .ovbar button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.ov table{min-width:900px}.ov td:nth-child(2){min-width:210px}.ov td.n{font:700 14px var(--f-mono);white-space:nowrap}.ov td .pj{font:700 15px var(--f-display);display:block}.ov td .pt{font-size:13px;color:var(--muted)}.ov td.r{font-family:var(--f-mono);white-space:nowrap}.ov td button{font:600 12.5px var(--f-body);padding:6px 10px;border-radius:6px;border:1px solid var(--accent);background:none;color:var(--accent);cursor:pointer;white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ov .ovmsg{font-size:13px;color:var(--muted);min-height:1.2em}
 nav button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;width:100%;padding:8px 10px;border-radius:6px;cursor:pointer}
 nav button:hover{background:var(--bg)}
 nav button[aria-selected="true"]{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
@@ -439,6 +447,7 @@ body.solo nav,body.solo .picker{display:none}
 <div class="shell">
   <nav aria-label="Projects">
     <input id="q" type="search" placeholder="Search name, reg. no. or project" aria-label="Search projects">
+    <button type="button" class="allp" id="allp" aria-pressed="false">All projects overview</button>
     <div class="count" id="count"></div>
     <ol id="list" role="tablist" aria-orientation="vertical"></ol>
   </nav>
@@ -2805,8 +2814,8 @@ ${tx(S.abstract.replace(/\s*\n\s*/g,' '))}
   function rcard(t,c,L){return `<div class="rcard" style="--rc:var(--${c})"><h4>${esc(t)}</h4><ul>${L.map(x=>`<li><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a></li>`).join('')}</ul></div>`}
   function chips(s){return `<div class="chips">${s.split(/,\s*|;\s*/).filter(x=>x&&x!=='—').map(x=>`<span class="chip">${esc(x)}</span>`).join('')||'<span class="chip">None specific</span>'}</div>`}
   function render(o){
-    cur=o;
-    document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.slug===o.slug));
+    cur=o; const ab=document.getElementById('allp'); if(ab) ab.setAttribute('aria-pressed','false');
+    document.querySelectorAll('nav button[data-slug]').forEach(b=>b.setAttribute('aria-selected',b.dataset.slug===o.slug));
     pick.value=o.slug;
     main.innerHTML=`<article class="sheet" style="--h:${HUES[o.n%HUES.length]}" aria-labelledby="h-${o.slug}">
       <div class="head">
@@ -2990,7 +2999,57 @@ ${tx(S.abstract.replace(/\s*\n\s*/g,' '))}
     tabify(); cvwire(o); cvwireForm(o); PED.wire(o); JED.wire(o); TED.wire(o); AED.wire(o); SED.wire(o); accWire(o); labsWire(o); confWire(o); schWire(o); coreWire(o); designWire(o); DED.wire(o);
     if(admin){try{ if(location.hash!=='#'+o.slug) history.replaceState(null,'','#'+o.slug);}catch(e){}}
   }
+  let OVS='n';
+  function overview(){
+    cur=null;
+    document.querySelectorAll('nav button[data-slug]').forEach(b=>b.setAttribute('aria-selected','false'));
+    const ab=document.getElementById('allp'); if(ab) ab.setAttribute('aria-pressed','true');
+    pick.value='all';
+    try{ if(location.hash!=='#all') history.replaceState(null,'','#all'); }catch(e){}
+    main.innerHTML=`<article class="sheet ov" style="--h:210" aria-labelledby="h-ov">
+      <div class="head"><div>
+        <div class="eyebrow">25EC2205E Modern Communication Systems · Project-Based Learning</div>
+        <h2 id="h-ov">All student projects</h2>
+        <p class="sub">KL University, Department of Electronics and Communication Engineering. Course instructor and project guide: Dr. Venkata Kishore Kothapudi.</p>
+      </div></div>
+      <div class="stats">
+        <div><b>${D.length}</b><span>projects</span></div>
+        <div><b>${new Set(D.map(o=>o.reg)).size}</b><span>students, one project each</span></div>
+        <div><b>${D.filter(o=>o.github).length}</b><span>GitHub repositories submitted</span></div>
+        <div><b>13 weeks</b><span>search, build, protect, publish</span></div>
+      </div>
+      <div class="ovbar">
+        <input type="search" id="ovq" placeholder="Search project, title, student or reg. no." aria-label="Search the project list">
+        <button type="button" data-s="n" aria-pressed="${OVS==='n'}">Sort by project no.</button>
+        <button type="button" data-s="reg" aria-pressed="${OVS==='reg'}">Sort by reg. no.</button>
+        <button type="button" id="ovcsv">Download list (.csv)</button>
+      </div>
+      <div class="ovmsg" id="ovmsg" role="status"></div>
+      <div class="tbl"><table>
+        <thead><tr><th scope="col">No.</th><th scope="col">Project</th><th scope="col">Student</th><th scope="col">Reg. no.</th><th scope="col">Communication techniques</th><th scope="col">Target conference</th><th scope="col"><span class="sr-only">Open</span></th></tr></thead>
+        <tbody id="ovb"></tbody>
+      </table></div>
+    </article>`;
+    const tb=main.querySelector('#ovb'), qq=main.querySelector('#ovq'), msg=main.querySelector('#ovmsg');
+    const rows=()=>{ const f=qq.value.toLowerCase().trim();
+      return D.filter(o=>!f||[o.n,o.name,o.title,o.student,o.reg].join(' ').toLowerCase().includes(f))
+              .sort((a,b)=>OVS==='n'?a.n-b.n:a.reg.localeCompare(b.reg)); };
+    const draw=()=>{ const R=rows();
+      tb.innerHTML=R.map(o=>`<tr><td class="n">${pad(o.n)}</td><td><span class="pj">${esc(o.name)}</span><span class="pt">${esc(o.title)}</span></td><td>${esc(o.student)}</td><td class="r">${esc(o.reg)}</td><td>${esc(o.how||'')}</td><td>${esc(o.conf||'')}</td><td><button type="button" data-open="${esc(o.slug)}">Open page</button></td></tr>`).join('')||'<tr><td colspan="7">No project matches that search.</td></tr>';
+      msg.textContent=qq.value.trim()?`${R.length} of ${D.length} projects shown.`:''; };
+    draw();
+    qq.addEventListener('input',draw);
+    main.querySelectorAll('.ovbar button[data-s]').forEach(b=>b.addEventListener('click',()=>{ OVS=b.dataset.s; main.querySelectorAll('.ovbar button[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b)); draw(); }));
+    tb.addEventListener('click',e=>{ const b=e.target.closest('button[data-open]'); if(b) go(b.dataset.open,true); });
+    main.querySelector('#ovcsv').addEventListener('click',()=>{
+      const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+      const lines=[['Project no.','Project','Title','Student','Reg. no.','Communication techniques','Target conference','Target journal'].map(q).join(',')]
+        .concat(rows().map(o=>[pad(o.n),o.name,o.title,o.student,o.reg,o.how,o.conf,o.journal].map(q).join(',')));
+      saveFile('MCMS_25EC2205E_PBL_projects.csv',new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv'}),msg);
+    });
+  }
   function go(slug,scroll){
+    if(admin&&(slug==='all'||!slug)){ overview(); if(scroll) window.scrollTo({top:0,behavior:'auto'}); return; }
     const o=D.find(x=>x.slug===slug)||D[0]; render(o);
     if(scroll) window.scrollTo({top:0,behavior:'auto'});
   }
@@ -3001,8 +3060,9 @@ ${tx(S.abstract.replace(/\s*\n\s*/g,' '))}
     e.preventDefault(); const n=bs[Math.max(0,Math.min(bs.length-1,i+(e.key==='ArrowDown'?1:-1)))]; n.focus(); go(n.dataset.slug,false);
   });
   pick.addEventListener('change',()=>go(pick.value,true));
+  document.getElementById('allp').addEventListener('click',()=>go('all',true));
   q.addEventListener('input',()=>renderList(q.value));
-  window.addEventListener('hashchange',()=>{if(!admin) return; const s=location.hash.slice(1); if(s&&(!cur||cur.slug!==s)) go(s,true)});
+  window.addEventListener('hashchange',()=>{if(!admin) return; const s=location.hash.slice(1); if(s==='all'){ if(cur) go('all',true); return; } if(s&&(!cur||cur.slug!==s)) go(s,true)});
   const ub=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0));
   let IDX=null;
   async function index(){ if(!IDX) IDX=await (await fetch('enc/index.json')).json(); return IDX; }
@@ -3044,7 +3104,7 @@ ${tx(S.abstract.replace(/\s*\n\s*/g,' '))}
     document.body.classList.toggle('solo',!admin);
     document.getElementById('pwd').value='';
     if(admin){
-      pick.innerHTML=D.map(o=>`<option value="${o.slug}">${esc(o.reg)} · ${esc(o.student)} · ${esc(o.name)}</option>`).join('');
+      pick.innerHTML='<option value="all">All projects overview</option>'+D.map(o=>`<option value="${o.slug}">${esc(o.reg)} · ${esc(o.student)} · ${esc(o.name)}</option>`).join('');
       renderList(''); go(location.hash.slice(1),false);
     } else render(D[0]);
   }
